@@ -1,0 +1,87 @@
+{
+ "layout_hash": "3a30b0464b2d53fc",
+ "encoding": "srgb8_scaled",
+ "scale": 2.5,
+ "texCoord": 1,
+ "decode": "linear = srgb_to_linear(texel.rgb) * scale; shaded = baseColor * linear",
+ "atlases": [
+  {
+   "file": "lightmap_0.png",
+   "w": 4096,
+   "h": 4096,
+   "bytes": 16542919
+  }
+ ],
+ "bake": {
+  "glb": "build/export/bake/stage.glb",
+  "layout_hash": "3a30b0464b2d53fc",
+  "files": [
+   "lightmap_0.npy"
+  ],
+  "res": 1.0,
+  "samples": 256,
+  "sun_w_m2": 3.2,
+  "sky_strength": 0.55,
+  "sky_ramp": [
+   [
+    0.0,
+    [
+     0.3,
+     0.28,
+     0.25
+    ]
+   ],
+   [
+    0.47,
+    [
+     0.62,
+     0.64,
+     0.66
+    ]
+   ],
+   [
+    0.52,
+    [
+     0.92,
+     0.95,
+     1.0
+    ]
+   ],
+   [
+    1.0,
+    [
+     0.42,
+     0.6,
+     0.95
+    ]
+   ]
+  ],
+  "lamp_w_per_cd": 11.700000000000001,
+  "emit": 1.0,
+  "device": "GPU (Metal)",
+  "seconds": {
+   "import_": 0.4,
+   "bake": 315.3,
+   "total": 316.6
+  },
+  "blender": "5.2.0 LTS"
+ },
+ "denoised": true,
+ "stats": [
+  {
+   "atlas": 0,
+   "size": [
+    4096,
+    4096
+   ],
+   "baked_pct": 62.0,
+   "mean": 0.4,
+   "p50": 0.2972,
+   "p99": 1.335,
+   "p999": 1.865,
+   "charts_without_texels": 7,
+   "clipped_pct": 0.036,
+   "denoise_s": 18.6
+  }
+ ]
+}

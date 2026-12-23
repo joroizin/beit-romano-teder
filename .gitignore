@@ -1,0 +1,10 @@
+# build results and release files (attach dist/ to a GitHub release, do not commit it)
+/build/
+/dist/
+# the map compiler (tools/build_sdhlt.sh)
+/tools/sdhlt/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store

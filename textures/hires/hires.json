@@ -1,0 +1,8549 @@
+{
+ "textures": {
+  "br_ac": {
+   "width": 204,
+   "height": 152,
+   "real_m": [
+    0.8,
+    0.6
+   ],
+   "px_per_m": 254.2,
+   "wad_size": [
+    64,
+    48
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": 346.2,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 12504,
+   "png_bytes": 72484,
+   "embed_bytes": 12504
+  },
+  "br_alu_door": {
+   "width": 408,
+   "height": 640,
+   "real_m": [
+    1.6,
+    2.5
+   ],
+   "px_per_m": 255.5,
+   "wad_size": [
+    96,
+    160
+   ],
+   "wad_px_per_m": 62.0,
+   "source_px_per_m": 562.2,
+   "photo_coverage": 0.78,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 39301,
+   "png_bytes": 290805,
+   "embed_bytes": 39301
+  },
+  "br_awn_burg": {
+   "width": 256,
+   "height": 256,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 3283,
+   "png_bytes": 14415,
+   "embed_bytes": 3283,
+   "seam": {
+    "x": 1.26,
+    "y": 1.11
+   }
+  },
+  "br_backbar": {
+   "width": 872,
+   "height": 384,
+   "real_m": [
+    3.4,
+    1.5
+   ],
+   "px_per_m": 256.2,
+   "wad_size": [
+    256,
+    112
+   ],
+   "wad_px_per_m": 75.0,
+   "source_px_per_m": 342.4,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 112269,
+   "png_bytes": 621991,
+   "embed_bytes": 112269,
+   "seam": {
+    "x": 0.01
+   }
+  },
+  "br_bar_arm": {
+   "width": 408,
+   "height": 32,
+   "real_m": [
+    1.6,
+    0.12
+   ],
+   "px_per_m": 260.8,
+   "wad_size": [
+    128,
+    16
+   ],
+   "wad_px_per_m": 103.3,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 2771,
+   "png_bytes": 1591,
+   "embed_bytes": 2771,
+   "seam": {
+    "x": 0.0
+   }
+  },
+  "br_bar_box": {
+   "width": 116,
+   "height": 280,
+   "real_m": [
+    0.45,
+    1.1
+   ],
+   "px_per_m": 256.2,
+   "wad_size": [
+    48,
+    112
+   ],
+   "wad_px_per_m": 104.2,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 4258,
+   "png_bytes": 32784,
+   "embed_bytes": 4258
+  },
+  "br_bark": {
+   "width": 152,
+   "height": 308,
+   "real_m": [
+    0.6,
+    1.2
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    64,
+    128
+   ],
+   "wad_px_per_m": 106.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 3593,
+   "png_bytes": 22863,
+   "embed_bytes": 3593,
+   "seam": {
+    "x": 1.46,
+    "y": 1.79
+   }
+  },
+  "br_beam": {
+   "width": 256,
+   "height": 64,
+   "real_m": [
+    2.0,
+    0.5
+   ],
+   "px_per_m": 128.0,
+   "wad_size": [
+    128,
+    32
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "far",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 1376,
+   "png_bytes": 4310,
+   "embed_bytes": 1376,
+   "seam": {
+    "x": 0.6,
+    "y": 0.63
+   }
+  },
+  "br_bikelane": {
+   "width": 512,
+   "height": 512,
+   "real_m": [
+    2.0,
+    2.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": 219.8,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 48803,
+   "png_bytes": 348913,
+   "embed_bytes": 48803,
+   "seam": {
+    "x": 0.99,
+    "y": 1.04
+   }
+  },
+  "br_blkdoor": {
+   "width": 232,
+   "height": 536,
+   "real_m": [
+    0.9,
+    2.1
+   ],
+   "px_per_m": 256.5,
+   "wad_size": [
+    64,
+    128
+   ],
+   "wad_px_per_m": 65.8,
+   "source_px_per_m": 1194.0,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 33703,
+   "png_bytes": 224638,
+   "embed_bytes": 33703
+  },
+  "br_blkdoor2": {
+   "width": 244,
+   "height": 524,
+   "real_m": [
+    0.95,
+    2.05
+   ],
+   "px_per_m": 256.2,
+   "wad_size": [
+    64,
+    128
+   ],
+   "wad_px_per_m": 64.9,
+   "source_px_per_m": 840.9,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 15139,
+   "png_bytes": 148292,
+   "embed_bytes": 15139
+  },
+  "br_boxes": {
+   "width": 204,
+   "height": 204,
+   "real_m": [
+    0.8,
+    0.8
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 4284,
+   "png_bytes": 10955,
+   "embed_bytes": 4284,
+   "seam": {
+    "x": 0.96,
+    "y": 36.1
+   }
+  },
+  "br_boxfan": {
+   "width": 192,
+   "height": 192,
+   "real_m": [
+    0.75,
+    0.75
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 85.3,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 8691,
+   "png_bytes": 22938,
+   "embed_bytes": 8691
+  },
+  "br_bulb": {
+   "width": 32,
+   "height": 32,
+   "real_m": [
+    0.1,
+    0.1
+   ],
+   "px_per_m": 320.0,
+   "wad_size": [
+    16,
+    16
+   ],
+   "wad_px_per_m": 160.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": false,
+   "est_bytes_jpeg_q85": 669,
+   "png_bytes": 629,
+   "embed_bytes": 669,
+   "seam": {
+    "x": 1.56,
+    "y": 2.08
+   }
+  },
+  "br_cable": {
+   "width": 32,
+   "height": 32,
+   "real_m": [
+    0.1,
+    0.1
+   ],
+   "px_per_m": 320.0,
+   "wad_size": [
+    16,
+    16
+   ],
+   "wad_px_per_m": 160.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": false,
+   "est_bytes_jpeg_q85": 643,
+   "png_bytes": 113,
+   "embed_bytes": 643,
+   "seam": {
+    "x": 0.0,
+    "y": 0.0
+   }
+  },
+  "br_cabletray": {
+   "width": 920,
+   "height": 128,
+   "real_m": [
+    3.6,
+    0.5
+   ],
+   "px_per_m": 255.8,
+   "wad_size": [
+    256,
+    32
+   ],
+   "wad_px_per_m": 67.5,
+   "source_px_per_m": 275.1,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 31818,
+   "png_bytes": 179777,
+   "embed_bytes": 31818,
+   "seam": {
+    "x": 1.14
+   }
+  },
+  "br_canopy_fas": {
+   "width": 1024,
+   "height": 64,
+   "real_m": [
+    8.0,
+    0.5
+   ],
+   "px_per_m": 128.0,
+   "wad_size": [
+    256,
+    16
+   ],
+   "wad_px_per_m": 32.0,
+   "source_px_per_m": 320.0,
+   "photo_coverage": 1.0,
+   "density_class": "far",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 6249,
+   "png_bytes": 62613,
+   "embed_bytes": 6249,
+   "seam": {
+    "x": 0.79
+   }
+  },
+  "br_cargo": {
+   "width": 408,
+   "height": 204,
+   "real_m": [
+    1.6,
+    0.8
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    128,
+    64
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 9620,
+   "png_bytes": 22514,
+   "embed_bytes": 9620
+  },
+  "br_ceil_dark": {
+   "width": 232,
+   "height": 232,
+   "real_m": [
+    1.2,
+    1.2
+   ],
+   "px_per_m": 193.3,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 53.3,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "mid",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 2758,
+   "png_bytes": 5531,
+   "embed_bytes": 2758,
+   "seam": {
+    "x": 1.36,
+    "y": 0.1
+   }
+  },
+  "br_ceiltile": {
+   "width": 460,
+   "height": 460,
+   "real_m": [
+    2.4,
+    2.4
+   ],
+   "px_per_m": 191.7,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 53.3,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "mid",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 13289,
+   "png_bytes": 63864,
+   "embed_bytes": 13289,
+   "seam": {
+    "x": 0.44,
+    "y": 0.59
+   }
+  },
+  "br_ceramic": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    0.5,
+    0.5
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    32,
+    32
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 1927,
+   "png_bytes": 9698,
+   "embed_bytes": 1927,
+   "seam": {
+    "x": 1.64,
+    "y": 1.47
+   }
+  },
+  "br_clothes": {
+   "width": 408,
+   "height": 204,
+   "real_m": [
+    1.6,
+    0.8
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    128,
+    64
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 10585,
+   "png_bytes": 2716,
+   "embed_bytes": 10585,
+   "seam": {
+    "x": 4.01
+   }
+  },
+  "br_col": {
+   "width": 256,
+   "height": 256,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 128.0,
+   "source_px_per_m": 388.5,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 20340,
+   "png_bytes": 123669,
+   "embed_bytes": 20340,
+   "seam": {
+    "x": 1.25,
+    "y": 0.99
+   }
+  },
+  "br_col1": {
+   "width": 256,
+   "height": 256,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 128.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": false,
+   "est_bytes_jpeg_q85": 21864,
+   "png_bytes": 128434,
+   "embed_bytes": 21864,
+   "seam": {
+    "x": 0.9,
+    "y": 0.86
+   }
+  },
+  "br_col_posters": {
+   "width": 128,
+   "height": 308,
+   "real_m": [
+    0.5,
+    1.2
+   ],
+   "px_per_m": 256.3,
+   "wad_size": [
+    64,
+    128
+   ],
+   "wad_px_per_m": 116.8,
+   "source_px_per_m": 849.7,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 17632,
+   "png_bytes": 85006,
+   "embed_bytes": 17632
+  },
+  "br_colbase": {
+   "width": 256,
+   "height": 256,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": 570.5,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": false,
+   "est_bytes_jpeg_q85": 24660,
+   "png_bytes": 141470,
+   "embed_bytes": 24660,
+   "seam": {
+    "x": 1.2,
+    "y": 0.88
+   }
+  },
+  "br_colbase_r": {
+   "width": 256,
+   "height": 256,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 3661,
+   "png_bytes": 36542,
+   "embed_bytes": 3661,
+   "seam": {
+    "x": 1.24,
+    "y": 1.55
+   }
+  },
+  "br_colfull": {
+   "width": 256,
+   "height": 980,
+   "real_m": [
+    1.0,
+    3.83
+   ],
+   "px_per_m": 255.9,
+   "wad_size": [
+    64,
+    128
+   ],
+   "wad_px_per_m": 46.2,
+   "source_px_per_m": 435.1,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 81550,
+   "png_bytes": 489047,
+   "embed_bytes": 81550,
+   "seam": {
+    "x": 1.21
+   }
+  },
+  "br_colfull_r": {
+   "width": 256,
+   "height": 980,
+   "real_m": [
+    1.0,
+    3.83
+   ],
+   "px_per_m": 255.9,
+   "wad_size": [
+    64,
+    128
+   ],
+   "wad_px_per_m": 46.2,
+   "source_px_per_m": 388.5,
+   "photo_coverage": 0.68,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": false,
+   "est_bytes_jpeg_q85": 56404,
+   "png_bytes": 367217,
+   "embed_bytes": 56404,
+   "seam": {
+    "x": 1.24
+   }
+  },
+  "br_cor_blue": {
+   "width": 408,
+   "height": 408,
+   "real_m": [
+    1.6,
+    1.6
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 40.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 4154,
+   "png_bytes": 15608,
+   "embed_bytes": 4154,
+   "seam": {
+    "x": 0.66,
+    "y": 0.65
+   }
+  },
+  "br_cor_cab": {
+   "width": 232,
+   "height": 460,
+   "real_m": [
+    0.9,
+    1.8
+   ],
+   "px_per_m": 256.7,
+   "wad_size": [
+    48,
+    96
+   ],
+   "wad_px_per_m": 53.3,
+   "source_px_per_m": 481.9,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 34807,
+   "png_bytes": 205592,
+   "embed_bytes": 34807
+  },
+  "br_corrugated": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "px_per_m": 128.0,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "far",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 3312,
+   "png_bytes": 6988,
+   "embed_bytes": 3312,
+   "seam": {
+    "x": 0.01,
+    "y": 1.98
+   }
+  },
+  "br_counter_top": {
+   "width": 204,
+   "height": 204,
+   "real_m": [
+    0.8,
+    0.8
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 9771,
+   "png_bytes": 35182,
+   "embed_bytes": 9771,
+   "seam": {
+    "x": 1.3,
+    "y": 0.72
+   }
+  },
+  "br_crates": {
+   "width": 152,
+   "height": 108,
+   "real_m": [
+    0.45,
+    0.32
+   ],
+   "px_per_m": 337.6,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 168.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 2597,
+   "png_bytes": 920,
+   "embed_bytes": 2597,
+   "seam": {
+    "x": 0.0,
+    "y": 14.66
+   }
+  },
+  "br_curtain": {
+   "width": 256,
+   "height": 716,
+   "real_m": [
+    1.0,
+    2.8
+   ],
+   "px_per_m": 255.9,
+   "wad_size": [
+    64,
+    128
+   ],
+   "wad_px_per_m": 54.1,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 13093,
+   "png_bytes": 2032,
+   "embed_bytes": 13093,
+   "seam": {
+    "x": 0.0
+   }
+  },
+  "br_cush_pat": {
+   "width": 616,
+   "height": 128,
+   "real_m": [
+    2.4,
+    0.5
+   ],
+   "px_per_m": 256.3,
+   "wad_size": [
+    128,
+    32
+   ],
+   "wad_px_per_m": 58.4,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 11521,
+   "png_bytes": 29782,
+   "embed_bytes": 11521,
+   "seam": {
+    "x": 0.06
+   }
+  },
+  "br_cushion": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    0.5,
+    0.5
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    32,
+    32
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 1314,
+   "png_bytes": 10141,
+   "embed_bytes": 1314,
+   "seam": {
+    "x": 1.56,
+    "y": 1.67
+   }
+  },
+  "br_desk": {
+   "width": 152,
+   "height": 152,
+   "real_m": [
+    0.6,
+    0.6
+   ],
+   "px_per_m": 253.3,
+   "wad_size": [
+    32,
+    32
+   ],
+   "wad_px_per_m": 53.3,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 2616,
+   "png_bytes": 21194,
+   "embed_bytes": 2616,
+   "seam": {
+    "x": 1.57,
+    "y": 1.53
+   }
+  },
+  "br_dir_a_l": {
+   "width": 308,
+   "height": 152,
+   "real_m": [
+    1.2,
+    0.6
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    128,
+    64
+   ],
+   "wad_px_per_m": 106.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 8170,
+   "png_bytes": 11680,
+   "embed_bytes": 8170
+  },
+  "br_dir_a_r": {
+   "width": 308,
+   "height": 152,
+   "real_m": [
+    1.2,
+    0.6
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    128,
+    64
+   ],
+   "wad_px_per_m": 106.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 8189,
+   "png_bytes": 11861,
+   "embed_bytes": 8189
+  },
+  "br_dir_b_l": {
+   "width": 308,
+   "height": 152,
+   "real_m": [
+    1.2,
+    0.6
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    128,
+    64
+   ],
+   "wad_px_per_m": 106.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": false,
+   "est_bytes_jpeg_q85": 8048,
+   "png_bytes": 11216,
+   "embed_bytes": 8048
+  },
+  "br_dir_b_r": {
+   "width": 308,
+   "height": 152,
+   "real_m": [
+    1.2,
+    0.6
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    128,
+    64
+   ],
+   "wad_px_per_m": 106.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": false,
+   "est_bytes_jpeg_q85": 8030,
+   "png_bytes": 11253,
+   "embed_bytes": 8030
+  },
+  "br_dir_bu_l": {
+   "width": 308,
+   "height": 152,
+   "real_m": [
+    1.2,
+    0.6
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    128,
+    64
+   ],
+   "wad_px_per_m": 106.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 9882,
+   "png_bytes": 16283,
+   "embed_bytes": 9882
+  },
+  "br_dir_bu_r": {
+   "width": 308,
+   "height": 152,
+   "real_m": [
+    1.2,
+    0.6
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    128,
+    64
+   ],
+   "wad_px_per_m": 106.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 9981,
+   "png_bytes": 16326,
+   "embed_bytes": 9981
+  },
+  "br_djfront": {
+   "width": 616,
+   "height": 152,
+   "real_m": [
+    2.4,
+    0.6
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    256,
+    64
+   ],
+   "wad_px_per_m": 106.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 19133,
+   "png_bytes": 36368,
+   "embed_bytes": 19133,
+   "seam": {
+    "x": 0.08
+   }
+  },
+  "br_djtop": {
+   "width": 408,
+   "height": 204,
+   "real_m": [
+    1.6,
+    0.8
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    128,
+    64
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 16667,
+   "png_bytes": 41310,
+   "embed_bytes": 16667
+  },
+  "br_door_graf": {
+   "width": 256,
+   "height": 616,
+   "real_m": [
+    1.0,
+    2.4
+   ],
+   "px_per_m": 256.3,
+   "wad_size": [
+    64,
+    160
+   ],
+   "wad_px_per_m": 65.3,
+   "source_px_per_m": 777.5,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 77053,
+   "png_bytes": 379330,
+   "embed_bytes": 77053
+  },
+  "br_dough": {
+   "width": 408,
+   "height": 204,
+   "real_m": [
+    1.6,
+    0.8
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    64,
+    32
+   ],
+   "wad_px_per_m": 40.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 4980,
+   "png_bytes": 34027,
+   "embed_bytes": 4980,
+   "seam": {
+    "x": 0.83
+   }
+  },
+  "br_drain": {
+   "width": 152,
+   "height": 152,
+   "real_m": [
+    0.6,
+    0.6
+   ],
+   "px_per_m": 253.3,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 106.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 4208,
+   "png_bytes": 14941,
+   "embed_bytes": 4208
+  },
+  "br_dumpster": {
+   "width": 460,
+   "height": 332,
+   "real_m": [
+    1.8,
+    1.3
+   ],
+   "px_per_m": 255.5,
+   "wad_size": [
+    64,
+    48
+   ],
+   "wad_px_per_m": 36.2,
+   "source_px_per_m": 762.9,
+   "photo_coverage": 0.85,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 26607,
+   "png_bytes": 191790,
+   "embed_bytes": 26607
+  },
+  "br_dumpster_t": {
+   "width": 152,
+   "height": 152,
+   "real_m": [
+    0.6,
+    0.6
+   ],
+   "px_per_m": 253.3,
+   "wad_size": [
+    32,
+    32
+   ],
+   "wad_px_per_m": 53.3,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 2258,
+   "png_bytes": 15522,
+   "embed_bytes": 2258,
+   "seam": {
+    "x": 1.67,
+    "y": 1.64
+   }
+  },
+  "br_exit": {
+   "width": 128,
+   "height": 64,
+   "real_m": [
+    0.4,
+    0.2
+   ],
+   "px_per_m": 320.0,
+   "wad_size": [
+    64,
+    32
+   ],
+   "wad_px_per_m": 160.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 2154,
+   "png_bytes": 3895,
+   "embed_bytes": 2154
+  },
+  "br_fac_bay": {
+   "width": 504,
+   "height": 424,
+   "real_m": [
+    3.95,
+    3.3
+   ],
+   "px_per_m": 128.0,
+   "wad_size": [
+    224,
+    224
+   ],
+   "wad_px_per_m": 62.0,
+   "source_px_per_m": 119.8,
+   "photo_coverage": 1.0,
+   "density_class": "far",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 45995,
+   "png_bytes": 362223,
+   "embed_bytes": 45995,
+   "seam": {
+    "x": 0.87,
+    "y": 0.72
+   }
+  },
+  "br_fac_win": {
+   "width": 252,
+   "height": 424,
+   "real_m": [
+    1.975,
+    3.3
+   ],
+   "px_per_m": 128.0,
+   "wad_size": [
+    112,
+    224
+   ],
+   "wad_px_per_m": 62.0,
+   "source_px_per_m": 123.0,
+   "photo_coverage": 1.0,
+   "density_class": "far",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 23328,
+   "png_bytes": 180959,
+   "embed_bytes": 23328,
+   "seam": {
+    "x": 0.99,
+    "y": 0.68
+   }
+  },
+  "br_film79": {
+   "width": 192,
+   "height": 372,
+   "real_m": [
+    0.75,
+    1.45
+   ],
+   "px_per_m": 256.3,
+   "wad_size": [
+    64,
+    128
+   ],
+   "wad_px_per_m": 86.8,
+   "source_px_per_m": 836.8,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 25825,
+   "png_bytes": 144963,
+   "embed_bytes": 25825
+  },
+  "br_firebox": {
+   "width": 232,
+   "height": 360,
+   "real_m": [
+    0.9,
+    1.4
+   ],
+   "px_per_m": 257.5,
+   "wad_size": [
+    64,
+    96
+   ],
+   "wad_px_per_m": 69.8,
+   "source_px_per_m": 265.8,
+   "photo_coverage": 0.85,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 24784,
+   "png_bytes": 150744,
+   "embed_bytes": 24784
+  },
+  "br_floor_dark": {
+   "width": 408,
+   "height": 408,
+   "real_m": [
+    1.6,
+    1.6
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 20991,
+   "png_bytes": 50469,
+   "embed_bytes": 20991,
+   "seam": {
+    "x": 24.47,
+    "y": 3.3
+   }
+  },
+  "br_fluor": {
+   "width": 308,
+   "height": 24,
+   "real_m": [
+    1.2,
+    0.1
+   ],
+   "px_per_m": 248.2,
+   "wad_size": [
+    64,
+    16
+   ],
+   "wad_px_per_m": 92.4,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 1933,
+   "png_bytes": 542,
+   "embed_bytes": 1933,
+   "seam": {
+    "x": 306.74
+   }
+  },
+  "br_fridge": {
+   "width": 152,
+   "height": 408,
+   "real_m": [
+    0.6,
+    1.6
+   ],
+   "px_per_m": 254.2,
+   "wad_size": [
+    32,
+    64
+   ],
+   "wad_px_per_m": 46.2,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 3308,
+   "png_bytes": 11092,
+   "embed_bytes": 3308
+  },
+  "br_g_ewall": {
+   "width": 664,
+   "height": 844,
+   "real_m": [
+    2.6,
+    3.3
+   ],
+   "px_per_m": 255.6,
+   "wad_size": [
+    160,
+    208
+   ],
+   "wad_px_per_m": 62.3,
+   "source_px_per_m": 364.5,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 146285,
+   "png_bytes": 1044907,
+   "embed_bytes": 146285
+  },
+  "br_g_ne_e": {
+   "width": 2048,
+   "height": 1388,
+   "real_m": [
+    4.6667,
+    3.1667
+   ],
+   "px_per_m": 438.6,
+   "wad_size": [
+    448,
+    304
+   ],
+   "wad_px_per_m": 96.0,
+   "source_px_per_m": 450.9,
+   "photo_coverage": 0.77,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 208690,
+   "png_bytes": 1807443,
+   "embed_bytes": 208690
+  },
+  "br_g_ne_ed": {
+   "width": 2048,
+   "height": 512,
+   "real_m": [
+    4.6667,
+    1.1667
+   ],
+   "px_per_m": 438.9,
+   "wad_size": [
+    448,
+    112
+   ],
+   "wad_px_per_m": 96.0,
+   "source_px_per_m": 395.2,
+   "photo_coverage": 0.94,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 291998,
+   "png_bytes": 1261824,
+   "embed_bytes": 291998
+  },
+  "br_g_ne_n1": {
+   "width": 1408,
+   "height": 940,
+   "real_m": [
+    2.75,
+    1.8333
+   ],
+   "px_per_m": 512.4,
+   "wad_size": [
+    272,
+    176
+   ],
+   "wad_px_per_m": 97.4,
+   "source_px_per_m": 666.6,
+   "photo_coverage": 0.29,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 66060,
+   "png_bytes": 540612,
+   "embed_bytes": 66060
+  },
+  "br_g_ne_n2": {
+   "width": 1560,
+   "height": 1380,
+   "real_m": [
+    3.5833,
+    3.1667
+   ],
+   "px_per_m": 435.6,
+   "wad_size": [
+    352,
+    304
+   ],
+   "wad_px_per_m": 97.1,
+   "source_px_per_m": 348.1,
+   "photo_coverage": 0.57,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 174639,
+   "png_bytes": 1472476,
+   "embed_bytes": 174639
+  },
+  "br_g_ne_pk1": {
+   "width": 1108,
+   "height": 852,
+   "real_m": [
+    2.1667,
+    1.6667
+   ],
+   "px_per_m": 511.3,
+   "wad_size": [
+    208,
+    160
+   ],
+   "wad_px_per_m": 96.0,
+   "source_px_per_m": 573.3,
+   "photo_coverage": 0.99,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 155692,
+   "png_bytes": 1300533,
+   "embed_bytes": 155692
+  },
+  "br_g_ne_pk2": {
+   "width": 1108,
+   "height": 512,
+   "real_m": [
+    2.1667,
+    1.0
+   ],
+   "px_per_m": 511.7,
+   "wad_size": [
+    208,
+    96
+   ],
+   "wad_px_per_m": 96.0,
+   "source_px_per_m": 765.6,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 94991,
+   "png_bytes": 848954,
+   "embed_bytes": 94991
+  },
+  "br_g_ne_s1": {
+   "width": 1196,
+   "height": 1620,
+   "real_m": [
+    2.3333,
+    3.1667
+   ],
+   "px_per_m": 512.1,
+   "wad_size": [
+    224,
+    304
+   ],
+   "wad_px_per_m": 96.0,
+   "source_px_per_m": 787.6,
+   "photo_coverage": 0.5,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 108254,
+   "png_bytes": 899392,
+   "embed_bytes": 108254
+  },
+  "br_g_ne_s2": {
+   "width": 1696,
+   "height": 2048,
+   "real_m": [
+    4.0,
+    4.8333
+   ],
+   "px_per_m": 423.9,
+   "wad_size": [
+    384,
+    464
+   ],
+   "wad_px_per_m": 96.0,
+   "source_px_per_m": 1013.7,
+   "photo_coverage": 0.2,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 136054,
+   "png_bytes": 1585956,
+   "embed_bytes": 136054
+  },
+  "br_g_ne_sd": {
+   "width": 1196,
+   "height": 596,
+   "real_m": [
+    2.3333,
+    1.1667
+   ],
+   "px_per_m": 511.7,
+   "wad_size": [
+    224,
+    112
+   ],
+   "wad_px_per_m": 96.0,
+   "source_px_per_m": 633.0,
+   "photo_coverage": 0.95,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 175407,
+   "png_bytes": 1189912,
+   "embed_bytes": 175407
+  },
+  "br_g_ne_tn": {
+   "width": 684,
+   "height": 1792,
+   "real_m": [
+    1.3333,
+    3.5
+   ],
+   "px_per_m": 512.5,
+   "wad_size": [
+    128,
+    336
+   ],
+   "wad_px_per_m": 96.0,
+   "source_px_per_m": 910.3,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 239513,
+   "png_bytes": 1935271,
+   "embed_bytes": 239513
+  },
+  "br_g_ne_ts": {
+   "width": 684,
+   "height": 1792,
+   "real_m": [
+    1.3333,
+    3.5
+   ],
+   "px_per_m": 512.5,
+   "wad_size": [
+    128,
+    336
+   ],
+   "wad_px_per_m": 96.0,
+   "source_px_per_m": 853.9,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 237848,
+   "png_bytes": 1953838,
+   "embed_bytes": 237848
+  },
+  "br_g_ne_w1": {
+   "width": 1108,
+   "height": 1792,
+   "real_m": [
+    2.1667,
+    3.5
+   ],
+   "px_per_m": 511.7,
+   "wad_size": [
+    208,
+    336
+   ],
+   "wad_px_per_m": 96.0,
+   "source_px_per_m": 755.1,
+   "photo_coverage": 0.17,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 91525,
+   "png_bytes": 784810,
+   "embed_bytes": 91525
+  },
+  "br_g_ne_w2": {
+   "width": 1280,
+   "height": 768,
+   "real_m": [
+    2.5,
+    1.5
+   ],
+   "px_per_m": 512.0,
+   "wad_size": [
+    240,
+    144
+   ],
+   "wad_px_per_m": 96.0,
+   "source_px_per_m": 480.0,
+   "photo_coverage": 0.18,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 46147,
+   "png_bytes": 370454,
+   "embed_bytes": 46147
+  },
+  "br_g_part": {
+   "width": 408,
+   "height": 896,
+   "real_m": [
+    1.6,
+    3.5
+   ],
+   "px_per_m": 255.5,
+   "wad_size": [
+    128,
+    336
+   ],
+   "wad_px_per_m": 87.6,
+   "source_px_per_m": 371.9,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 121529,
+   "png_bytes": 656970,
+   "embed_bytes": 121529
+  },
+  "br_g_peddoor": {
+   "width": 280,
+   "height": 564,
+   "real_m": [
+    1.1,
+    2.2
+   ],
+   "px_per_m": 255.5,
+   "wad_size": [
+    96,
+    160
+   ],
+   "wad_px_per_m": 79.7,
+   "source_px_per_m": 431.1,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": false,
+   "est_bytes_jpeg_q85": 69290,
+   "png_bytes": 366652,
+   "embed_bytes": 69290
+  },
+  "br_g_se_e": {
+   "width": 2048,
+   "height": 912,
+   "real_m": [
+    4.5,
+    2.0
+   ],
+   "px_per_m": 455.6,
+   "wad_size": [
+    432,
+    192
+   ],
+   "wad_px_per_m": 96.0,
+   "source_px_per_m": 622.9,
+   "photo_coverage": 0.22,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 97800,
+   "png_bytes": 643325,
+   "embed_bytes": 97800
+  },
+  "br_g_se_n": {
+   "width": 1364,
+   "height": 1152,
+   "real_m": [
+    2.6667,
+    2.25
+   ],
+   "px_per_m": 511.7,
+   "wad_size": [
+    256,
+    224
+   ],
+   "wad_px_per_m": 97.8,
+   "source_px_per_m": 1079.5,
+   "photo_coverage": 0.54,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 83463,
+   "png_bytes": 873654,
+   "embed_bytes": 83463
+  },
+  "br_g_se_s": {
+   "width": 1108,
+   "height": 1068,
+   "real_m": [
+    2.1667,
+    2.0833
+   ],
+   "px_per_m": 512.0,
+   "wad_size": [
+    208,
+    208
+   ],
+   "wad_px_per_m": 97.9,
+   "source_px_per_m": 1121.7,
+   "photo_coverage": 0.4,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 65150,
+   "png_bytes": 529365,
+   "embed_bytes": 65150
+  },
+  "br_g_shut137": {
+   "width": 768,
+   "height": 820,
+   "real_m": [
+    3.0,
+    3.2
+   ],
+   "px_per_m": 256.1,
+   "wad_size": [
+    256,
+    256
+   ],
+   "wad_px_per_m": 82.6,
+   "source_px_per_m": 691.0,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 202230,
+   "png_bytes": 1182657,
+   "embed_bytes": 202230
+  },
+  "br_g_shut152": {
+   "width": 616,
+   "height": 640,
+   "real_m": [
+    2.4,
+    2.5
+   ],
+   "px_per_m": 256.3,
+   "wad_size": [
+    144,
+    160
+   ],
+   "wad_px_per_m": 62.0,
+   "source_px_per_m": 350.2,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 110284,
+   "png_bytes": 697433,
+   "embed_bytes": 110284
+  },
+  "br_g_sw_c": {
+   "width": 1068,
+   "height": 1708,
+   "real_m": [
+    2.0833,
+    3.3333
+   ],
+   "px_per_m": 512.5,
+   "wad_size": [
+    208,
+    320
+   ],
+   "wad_px_per_m": 97.9,
+   "source_px_per_m": 498.6,
+   "photo_coverage": 0.6,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 187483,
+   "png_bytes": 1563863,
+   "embed_bytes": 187483
+  },
+  "br_g_sw_n": {
+   "width": 2048,
+   "height": 1808,
+   "real_m": [
+    4.25,
+    3.75
+   ],
+   "px_per_m": 482.0,
+   "wad_size": [
+    416,
+    368
+   ],
+   "wad_px_per_m": 98.0,
+   "source_px_per_m": 623.8,
+   "photo_coverage": 0.21,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 200516,
+   "png_bytes": 1553132,
+   "embed_bytes": 200516
+  },
+  "br_g_sw_s1": {
+   "width": 1108,
+   "height": 1920,
+   "real_m": [
+    2.1667,
+    3.75
+   ],
+   "px_per_m": 511.7,
+   "wad_size": [
+    208,
+    368
+   ],
+   "wad_px_per_m": 97.1,
+   "source_px_per_m": 909.4,
+   "photo_coverage": 0.29,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 105965,
+   "png_bytes": 817094,
+   "embed_bytes": 105965
+  },
+  "br_g_sw_s2": {
+   "width": 1820,
+   "height": 2048,
+   "real_m": [
+    5.3333,
+    6.0
+   ],
+   "px_per_m": 341.3,
+   "wad_size": [
+    464,
+    512
+   ],
+   "wad_px_per_m": 86.2,
+   "source_px_per_m": 756.5,
+   "photo_coverage": 0.16,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 163615,
+   "png_bytes": 2118487,
+   "embed_bytes": 163615
+  },
+  "br_g_sw_w": {
+   "width": 2048,
+   "height": 1708,
+   "real_m": [
+    4.5,
+    3.75
+   ],
+   "px_per_m": 455.3,
+   "wad_size": [
+    432,
+    368
+   ],
+   "wad_px_per_m": 97.1,
+   "source_px_per_m": 459.6,
+   "photo_coverage": 0.34,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 231099,
+   "png_bytes": 1818938,
+   "embed_bytes": 231099
+  },
+  "br_g_vshop": {
+   "width": 1000,
+   "height": 820,
+   "real_m": [
+    3.9,
+    3.2
+   ],
+   "px_per_m": 256.3,
+   "wad_size": [
+    256,
+    208
+   ],
+   "wad_px_per_m": 65.3,
+   "source_px_per_m": 439.1,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 255386,
+   "png_bytes": 1604391,
+   "embed_bytes": 255386
+  },
+  "br_g_white": {
+   "width": 408,
+   "height": 408,
+   "real_m": [
+    1.6,
+    1.6
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 40.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 4611,
+   "png_bytes": 24259,
+   "embed_bytes": 4611,
+   "seam": {
+    "x": 0.59,
+    "y": 1.55
+   }
+  },
+  "br_g_wleaf": {
+   "width": 536,
+   "height": 896,
+   "real_m": [
+    2.1,
+    3.5
+   ],
+   "px_per_m": 255.6,
+   "wad_size": [
+    208,
+    352
+   ],
+   "wad_px_per_m": 99.8,
+   "source_px_per_m": 278.2,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 173725,
+   "png_bytes": 899906,
+   "embed_bytes": 173725
+  },
+  "br_g_wleaf2": {
+   "width": 536,
+   "height": 896,
+   "real_m": [
+    2.1,
+    3.5
+   ],
+   "px_per_m": 255.6,
+   "wad_size": [
+    128,
+    352
+   ],
+   "wad_px_per_m": 78.3,
+   "source_px_per_m": 249.8,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 122730,
+   "png_bytes": 760440,
+   "embed_bytes": 122730
+  },
+  "br_g_wpier": {
+   "width": 272,
+   "height": 948,
+   "real_m": [
+    1.06,
+    3.7
+   ],
+   "px_per_m": 256.4,
+   "wad_size": [
+    96,
+    256
+   ],
+   "wad_px_per_m": 79.2,
+   "source_px_per_m": 405.5,
+   "photo_coverage": 0.71,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 53109,
+   "png_bytes": 365552,
+   "embed_bytes": 53109
+  },
+  "br_gal_pier": {
+   "width": 296,
+   "height": 768,
+   "real_m": [
+    1.15,
+    3.0
+   ],
+   "px_per_m": 256.7,
+   "wad_size": [
+    64,
+    192
+   ],
+   "wad_px_per_m": 59.7,
+   "source_px_per_m": 1013.2,
+   "photo_coverage": 0.78,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 53311,
+   "png_bytes": 372994,
+   "embed_bytes": 53311,
+   "seam": {
+    "x": 0.91
+   }
+  },
+  "br_gal_wall": {
+   "width": 296,
+   "height": 768,
+   "real_m": [
+    1.15,
+    3.0
+   ],
+   "px_per_m": 256.7,
+   "wad_size": [
+    64,
+    192
+   ],
+   "wad_px_per_m": 59.7,
+   "source_px_per_m": 1013.2,
+   "photo_coverage": 0.38,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 34637,
+   "png_bytes": 277107,
+   "embed_bytes": 34637,
+   "seam": {
+    "x": 1.04
+   }
+  },
+  "br_gal_win": {
+   "width": 820,
+   "height": 512,
+   "real_m": [
+    3.2,
+    2.0
+   ],
+   "px_per_m": 256.1,
+   "wad_size": [
+    224,
+    160
+   ],
+   "wad_px_per_m": 74.8,
+   "source_px_per_m": 381.9,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 102073,
+   "png_bytes": 658734,
+   "embed_bytes": 102073
+  },
+  "br_gate": {
+   "width": 512,
+   "height": 512,
+   "real_m": [
+    2.0,
+    2.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": false,
+   "est_bytes_jpeg_q85": 34927,
+   "png_bytes": 35530,
+   "embed_bytes": 34927,
+   "seam": {
+    "x": 0.1,
+    "y": 1.75
+   }
+  },
+  "br_gate_asph": {
+   "width": 820,
+   "height": 820,
+   "real_m": [
+    3.2,
+    3.2
+   ],
+   "px_per_m": 256.2,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 40.0,
+   "source_px_per_m": 773.5,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 157045,
+   "png_bytes": 1065131,
+   "embed_bytes": 157045,
+   "seam": {
+    "x": 0.97,
+    "y": 1.02
+   }
+  },
+  "br_gate_trz": {
+   "width": 512,
+   "height": 360,
+   "real_m": [
+    2.0,
+    1.4
+   ],
+   "px_per_m": 256.6,
+   "wad_size": [
+    128,
+    96
+   ],
+   "wad_px_per_m": 66.2,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 57385,
+   "png_bytes": 347871,
+   "embed_bytes": 57385,
+   "seam": {
+    "x": 0.94
+   }
+  },
+  "br_gingham": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    0.5,
+    0.5
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 128.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 6645,
+   "png_bytes": 800,
+   "embed_bytes": 6645,
+   "seam": {
+    "x": 0.0,
+    "y": 0.0
+   }
+  },
+  "br_gingham_b": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    0.5,
+    0.5
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 128.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 6604,
+   "png_bytes": 816,
+   "embed_bytes": 6604,
+   "seam": {
+    "x": 0.0,
+    "y": 0.0
+   }
+  },
+  "br_glass": {
+   "width": 256,
+   "height": 256,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    32,
+    32
+   ],
+   "wad_px_per_m": 32.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 3847,
+   "png_bytes": 39843,
+   "embed_bytes": 3847,
+   "seam": {
+    "x": 1.63,
+    "y": 1.58
+   }
+  },
+  "br_graf_ne1": {
+   "width": 616,
+   "height": 308,
+   "real_m": [
+    2.4,
+    1.2
+   ],
+   "px_per_m": 256.7,
+   "wad_size": [
+    192,
+    96
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": 947.5,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": false,
+   "est_bytes_jpeg_q85": 35649,
+   "png_bytes": 264322,
+   "embed_bytes": 35649
+  },
+  "br_graf_ne2": {
+   "width": 436,
+   "height": 256,
+   "real_m": [
+    1.7,
+    1.0
+   ],
+   "px_per_m": 256.2,
+   "wad_size": [
+    144,
+    96
+   ],
+   "wad_px_per_m": 90.2,
+   "source_px_per_m": 797.1,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": false,
+   "est_bytes_jpeg_q85": 28224,
+   "png_bytes": 187508,
+   "embed_bytes": 28224
+  },
+  "br_graf_sh": {
+   "width": 920,
+   "height": 768,
+   "real_m": [
+    3.6,
+    3.0
+   ],
+   "px_per_m": 255.8,
+   "wad_size": [
+    192,
+    160
+   ],
+   "wad_px_per_m": 53.3,
+   "source_px_per_m": 630.8,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 186899,
+   "png_bytes": 896524,
+   "embed_bytes": 186899
+  },
+  "br_graf_ybox": {
+   "width": 1344,
+   "height": 168,
+   "real_m": [
+    7.0,
+    0.875
+   ],
+   "px_per_m": 192.0,
+   "wad_size": [
+    512,
+    64
+   ],
+   "wad_px_per_m": 73.1,
+   "source_px_per_m": 224.3,
+   "photo_coverage": 1.0,
+   "density_class": "mid",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 71738,
+   "png_bytes": 478352,
+   "embed_bytes": 71738
+  },
+  "br_grass": {
+   "width": 392,
+   "height": 392,
+   "real_m": [
+    2.0,
+    2.0
+   ],
+   "px_per_m": 196.0,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": 156.1,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 44083,
+   "png_bytes": 292856,
+   "embed_bytes": 44083,
+   "seam": {
+    "x": 0.99,
+    "y": 1.07
+   }
+  },
+  "br_grille": {
+   "width": 856,
+   "height": 596,
+   "real_m": [
+    3.35,
+    2.33
+   ],
+   "px_per_m": 255.7,
+   "wad_size": [
+    192,
+    128
+   ],
+   "wad_px_per_m": 56.1,
+   "source_px_per_m": 261.8,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 137830,
+   "png_bytes": 881297,
+   "embed_bytes": 137830
+  },
+  "br_heater": {
+   "width": 56,
+   "height": 180,
+   "real_m": [
+    0.22,
+    0.7
+   ],
+   "px_per_m": 255.8,
+   "wad_size": [
+    32,
+    64
+   ],
+   "wad_px_per_m": 115.3,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 2089,
+   "png_bytes": 646,
+   "embed_bytes": 2089
+  },
+  "br_hifi": {
+   "width": 752,
+   "height": 312,
+   "real_m": [
+    3.6,
+    1.5
+   ],
+   "px_per_m": 208.4,
+   "wad_size": [
+    256,
+    112
+   ],
+   "wad_px_per_m": 72.9,
+   "source_px_per_m": 167.1,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 58253,
+   "png_bytes": 323495,
+   "embed_bytes": 58253
+  },
+  "br_jaffa_plas": {
+   "width": 820,
+   "height": 820,
+   "real_m": [
+    6.4,
+    6.4
+   ],
+   "px_per_m": 128.1,
+   "wad_size": [
+    256,
+    256
+   ],
+   "wad_px_per_m": 40.0,
+   "source_px_per_m": 104.5,
+   "photo_coverage": 1.0,
+   "density_class": "far",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 128022,
+   "png_bytes": 831649,
+   "embed_bytes": 128022,
+   "seam": {
+    "x": 0.91,
+    "y": 1.1
+   }
+  },
+  "br_jaffa_upper": {
+   "width": 504,
+   "height": 424,
+   "real_m": [
+    3.95,
+    3.3
+   ],
+   "px_per_m": 128.0,
+   "wad_size": [
+    224,
+    224
+   ],
+   "wad_px_per_m": 62.0,
+   "source_px_per_m": 114.2,
+   "photo_coverage": 1.0,
+   "density_class": "far",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 48235,
+   "png_bytes": 373578,
+   "embed_bytes": 48235,
+   "seam": {
+    "x": 0.78,
+    "y": 0.79
+   }
+  },
+  "br_kerb": {
+   "width": 256,
+   "height": 128,
+   "real_m": [
+    1.0,
+    0.5
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    64,
+    32
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 7210,
+   "png_bytes": 40519,
+   "embed_bytes": 7210,
+   "seam": {
+    "x": 0.83,
+    "y": 0.93
+   }
+  },
+  "br_kerb_dark": {
+   "width": 256,
+   "height": 128,
+   "real_m": [
+    1.0,
+    0.5
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    64,
+    32
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 6553,
+   "png_bytes": 38721,
+   "embed_bytes": 6553,
+   "seam": {
+    "x": 1.01,
+    "y": 1.09
+   }
+  },
+  "br_kerb_rw": {
+   "width": 512,
+   "height": 128,
+   "real_m": [
+    2.0,
+    0.5
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    128,
+    32
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 5758,
+   "png_bytes": 38538,
+   "embed_bytes": 5758,
+   "seam": {
+    "x": 91.1
+   }
+  },
+  "br_kit_shelf": {
+   "width": 408,
+   "height": 408,
+   "real_m": [
+    1.6,
+    1.6
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": 521.3,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 39070,
+   "png_bytes": 256855,
+   "embed_bytes": 39070
+  },
+  "br_lane_bar": {
+   "width": 564,
+   "height": 692,
+   "real_m": [
+    2.2,
+    2.7
+   ],
+   "px_per_m": 256.3,
+   "wad_size": [
+    128,
+    160
+   ],
+   "wad_px_per_m": 58.7,
+   "source_px_per_m": 446.7,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 94572,
+   "png_bytes": 689958,
+   "embed_bytes": 94572
+  },
+  "br_lane_wall": {
+   "width": 1280,
+   "height": 564,
+   "real_m": [
+    5.0,
+    2.2
+   ],
+   "px_per_m": 256.2,
+   "wad_size": [
+    256,
+    112
+   ],
+   "wad_px_per_m": 51.1,
+   "source_px_per_m": 312.4,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 338932,
+   "png_bytes": 1793507,
+   "embed_bytes": 338932
+  },
+  "br_liftdoor": {
+   "width": 204,
+   "height": 588,
+   "real_m": [
+    0.8,
+    2.3
+   ],
+   "px_per_m": 255.3,
+   "wad_size": [
+    48,
+    128
+   ],
+   "wad_px_per_m": 57.8,
+   "source_px_per_m": 360.5,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 17165,
+   "png_bytes": 163315,
+   "embed_bytes": 17165
+  },
+  "br_lintel": {
+   "width": 788,
+   "height": 144,
+   "real_m": [
+    4.1,
+    0.75
+   ],
+   "px_per_m": 192.1,
+   "wad_size": [
+    256,
+    48
+   ],
+   "wad_px_per_m": 63.2,
+   "source_px_per_m": 198.8,
+   "photo_coverage": 1.0,
+   "density_class": "mid",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 9722,
+   "png_bytes": 94708,
+   "embed_bytes": 9722,
+   "seam": {
+    "x": 1.07
+   }
+  },
+  "br_louvre": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "px_per_m": 128.0,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "far",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 3947,
+   "png_bytes": 3302,
+   "embed_bytes": 3947,
+   "seam": {
+    "x": 2.01,
+    "y": 0.18
+   }
+  },
+  "br_mailbox": {
+   "width": 104,
+   "height": 104,
+   "real_m": [
+    0.4,
+    0.4
+   ],
+   "px_per_m": 260.0,
+   "wad_size": [
+    32,
+    32
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 1289,
+   "png_bytes": 541,
+   "embed_bytes": 1289
+  },
+  "br_menu": {
+   "width": 308,
+   "height": 232,
+   "real_m": [
+    1.2,
+    0.9
+   ],
+   "px_per_m": 257.2,
+   "wad_size": [
+    128,
+    96
+   ],
+   "wad_px_per_m": 106.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 7842,
+   "png_bytes": 15509,
+   "embed_bytes": 7842
+  },
+  "br_mesh": {
+   "width": 256,
+   "height": 256,
+   "real_m": [
+    0.905,
+    0.905
+   ],
+   "px_per_m": 282.9,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 141.4,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 27568,
+   "png_bytes": 81227,
+   "embed_bytes": 27568,
+   "seam": {
+    "x": 0.39,
+    "y": 0.38
+   }
+  },
+  "br_mesh_win": {
+   "width": 408,
+   "height": 616,
+   "real_m": [
+    1.6,
+    2.4
+   ],
+   "px_per_m": 255.8,
+   "wad_size": [
+    96,
+    160
+   ],
+   "wad_px_per_m": 63.2,
+   "source_px_per_m": 318.6,
+   "photo_coverage": 0.83,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 91704,
+   "png_bytes": 452755,
+   "embed_bytes": 91704
+  },
+  "br_metal_blk": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    0.5,
+    0.5
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    32,
+    32
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 1056,
+   "png_bytes": 3317,
+   "embed_bytes": 1056,
+   "seam": {
+    "x": 0.81,
+    "y": 4.1
+   }
+  },
+  "br_mirror": {
+   "width": 616,
+   "height": 256,
+   "real_m": [
+    2.4,
+    1.0
+   ],
+   "px_per_m": 256.3,
+   "wad_size": [
+    128,
+    64
+   ],
+   "wad_px_per_m": 58.4,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": false,
+   "est_bytes_jpeg_q85": 7797,
+   "png_bytes": 1268,
+   "embed_bytes": 7797
+  },
+  "br_mural": {
+   "width": 724,
+   "height": 768,
+   "real_m": [
+    2.83,
+    3.0
+   ],
+   "px_per_m": 255.9,
+   "wad_size": [
+    208,
+    224
+   ],
+   "wad_px_per_m": 74.1,
+   "source_px_per_m": 653.3,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 205240,
+   "png_bytes": 1039571,
+   "embed_bytes": 205240
+  },
+  "br_nb_ochre": {
+   "width": 504,
+   "height": 424,
+   "real_m": [
+    3.95,
+    3.3
+   ],
+   "px_per_m": 128.0,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 35.5,
+   "source_px_per_m": 229.5,
+   "photo_coverage": 1.0,
+   "density_class": "far",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 30057,
+   "png_bytes": 273018,
+   "embed_bytes": 30057,
+   "seam": {
+    "x": 0.56,
+    "y": 0.74
+   }
+  },
+  "br_nb_white": {
+   "width": 504,
+   "height": 424,
+   "real_m": [
+    3.95,
+    3.3
+   ],
+   "px_per_m": 128.0,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 35.5,
+   "source_px_per_m": 114.9,
+   "photo_coverage": 1.0,
+   "density_class": "far",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 51105,
+   "png_bytes": 337334,
+   "embed_bytes": 51105,
+   "seam": {
+    "x": 0.7,
+    "y": 0.76
+   }
+  },
+  "br_ne_door": {
+   "width": 232,
+   "height": 512,
+   "real_m": [
+    0.9,
+    2.0
+   ],
+   "px_per_m": 256.9,
+   "wad_size": [
+    64,
+    128
+   ],
+   "wad_px_per_m": 67.5,
+   "source_px_per_m": 657.8,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 28791,
+   "png_bytes": 195329,
+   "embed_bytes": 28791
+  },
+  "br_neon_sale": {
+   "width": 360,
+   "height": 88,
+   "real_m": [
+    1.4,
+    0.35
+   ],
+   "px_per_m": 254.3,
+   "wad_size": [
+    128,
+    32
+   ],
+   "wad_px_per_m": 91.4,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 6567,
+   "png_bytes": 14632,
+   "embed_bytes": 6567
+  },
+  "br_nuw_back": {
+   "width": 1128,
+   "height": 280,
+   "real_m": [
+    4.4,
+    1.1
+   ],
+   "px_per_m": 255.5,
+   "wad_size": [
+    256,
+    64
+   ],
+   "wad_px_per_m": 58.2,
+   "source_px_per_m": 308.2,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 113201,
+   "png_bytes": 575097,
+   "embed_bytes": 113201
+  },
+  "br_nuw_bins": {
+   "width": 308,
+   "height": 152,
+   "real_m": [
+    1.2,
+    0.6
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    128,
+    64
+   ],
+   "wad_px_per_m": 106.7,
+   "source_px_per_m": 825.3,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 13498,
+   "png_bytes": 87278,
+   "embed_bytes": 13498
+  },
+  "br_oct_32": {
+   "width": 280,
+   "height": 280,
+   "real_m": [
+    1.1,
+    1.1
+   ],
+   "px_per_m": 254.5,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 58.2,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 12143,
+   "png_bytes": 24489,
+   "embed_bytes": 12143
+  },
+  "br_oct_34": {
+   "width": 280,
+   "height": 280,
+   "real_m": [
+    1.1,
+    1.1
+   ],
+   "px_per_m": 254.5,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 58.2,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 11680,
+   "png_bytes": 22746,
+   "embed_bytes": 11680
+  },
+  "br_oct_c": {
+   "width": 280,
+   "height": 280,
+   "real_m": [
+    1.1,
+    1.1
+   ],
+   "px_per_m": 254.5,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 58.2,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 8249,
+   "png_bytes": 17895,
+   "embed_bytes": 8249
+  },
+  "br_op_bauh": {
+   "width": 908,
+   "height": 1224,
+   "real_m": [
+    7.1,
+    9.55
+   ],
+   "px_per_m": 128.0,
+   "wad_size": [
+    208,
+    288
+   ],
+   "wad_px_per_m": 29.7,
+   "source_px_per_m": 155.0,
+   "photo_coverage": 1.0,
+   "density_class": "far",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 296635,
+   "png_bytes": 1910325,
+   "embed_bytes": 296635
+  },
+  "br_op_corner": {
+   "width": 488,
+   "height": 1064,
+   "real_m": [
+    3.8,
+    8.3
+   ],
+   "px_per_m": 128.3,
+   "wad_size": [
+    160,
+    336
+   ],
+   "wad_px_per_m": 41.3,
+   "source_px_per_m": 252.2,
+   "photo_coverage": 1.0,
+   "density_class": "far",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 150302,
+   "png_bytes": 953568,
+   "embed_bytes": 150302
+  },
+  "br_op_golb": {
+   "width": 960,
+   "height": 1000,
+   "real_m": [
+    7.5,
+    7.8
+   ],
+   "px_per_m": 128.1,
+   "wad_size": [
+    304,
+    320
+   ],
+   "wad_px_per_m": 40.8,
+   "source_px_per_m": 254.2,
+   "photo_coverage": 1.0,
+   "density_class": "far",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 231634,
+   "png_bytes": 1565961,
+   "embed_bytes": 231634
+  },
+  "br_op_green": {
+   "width": 728,
+   "height": 1064,
+   "real_m": [
+    5.7,
+    8.3
+   ],
+   "px_per_m": 128.0,
+   "wad_size": [
+    240,
+    336
+   ],
+   "wad_px_per_m": 41.3,
+   "source_px_per_m": 252.0,
+   "photo_coverage": 1.0,
+   "density_class": "far",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 224336,
+   "png_bytes": 1422679,
+   "embed_bytes": 224336
+  },
+  "br_oven_in": {
+   "width": 204,
+   "height": 204,
+   "real_m": [
+    0.8,
+    0.8
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 6101,
+   "png_bytes": 5005,
+   "embed_bytes": 6101,
+   "seam": {
+    "x": 0.94,
+    "y": 6.65
+   }
+  },
+  "br_p_cond": {
+   "width": 768,
+   "height": 300,
+   "real_m": [
+    3.0,
+    1.17
+   ],
+   "px_per_m": 256.2,
+   "wad_size": [
+    160,
+    64
+   ],
+   "wad_px_per_m": 54.0,
+   "source_px_per_m": 275.1,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 72259,
+   "png_bytes": 435889,
+   "embed_bytes": 72259
+  },
+  "br_p_leafb": {
+   "width": 180,
+   "height": 664,
+   "real_m": [
+    0.7,
+    2.6
+   ],
+   "px_per_m": 256.3,
+   "wad_size": [
+    48,
+    176
+   ],
+   "wad_px_per_m": 68.1,
+   "source_px_per_m": 254.8,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 48973,
+   "png_bytes": 263237,
+   "embed_bytes": 48973
+  },
+  "br_p_leafw": {
+   "width": 448,
+   "height": 680,
+   "real_m": [
+    1.75,
+    2.65
+   ],
+   "px_per_m": 256.3,
+   "wad_size": [
+    112,
+    176
+   ],
+   "wad_px_per_m": 65.2,
+   "source_px_per_m": 259.3,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 108069,
+   "png_bytes": 626043,
+   "embed_bytes": 108069
+  },
+  "br_p_ocol": {
+   "width": 152,
+   "height": 152,
+   "real_m": [
+    0.6,
+    0.6
+   ],
+   "px_per_m": 253.3,
+   "wad_size": [
+    32,
+    32
+   ],
+   "wad_px_per_m": 53.3,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 1974,
+   "png_bytes": 14236,
+   "embed_bytes": 1974,
+   "seam": {
+    "x": 1.37,
+    "y": 1.21
+   }
+  },
+  "br_p_orange": {
+   "width": 436,
+   "height": 472,
+   "real_m": [
+    3.4,
+    3.7
+   ],
+   "px_per_m": 127.9,
+   "wad_size": [
+    208,
+    224
+   ],
+   "wad_px_per_m": 60.9,
+   "source_px_per_m": 646.3,
+   "photo_coverage": 1.0,
+   "density_class": "far",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 80250,
+   "png_bytes": 459742,
+   "embed_bytes": 80250
+  },
+  "br_p_wall": {
+   "width": 920,
+   "height": 864,
+   "real_m": [
+    4.8,
+    4.5
+   ],
+   "px_per_m": 191.8,
+   "wad_size": [
+    224,
+    208
+   ],
+   "wad_px_per_m": 46.4,
+   "source_px_per_m": 273.1,
+   "photo_coverage": 1.0,
+   "density_class": "mid",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 323678,
+   "png_bytes": 1820102,
+   "embed_bytes": 323678
+  },
+  "br_paint_blue": {
+   "width": 256,
+   "height": 256,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 2312,
+   "png_bytes": 9350,
+   "embed_bytes": 2312,
+   "seam": {
+    "x": 2.63,
+    "y": 1.61
+   }
+  },
+  "br_paint_green": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    0.5,
+    0.5
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    32,
+    32
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 1957,
+   "png_bytes": 14963,
+   "embed_bytes": 1957,
+   "seam": {
+    "x": 1.51,
+    "y": 1.53
+   }
+  },
+  "br_paint_mint": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    0.5,
+    0.5
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    32,
+    32
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 2318,
+   "png_bytes": 17035,
+   "embed_bytes": 2318,
+   "seam": {
+    "x": 1.45,
+    "y": 1.42
+   }
+  },
+  "br_parapet": {
+   "width": 420,
+   "height": 420,
+   "real_m": [
+    3.2,
+    3.2
+   ],
+   "px_per_m": 131.2,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 40.0,
+   "source_px_per_m": 104.5,
+   "photo_coverage": 1.0,
+   "density_class": "mid",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 37202,
+   "png_bytes": 282664,
+   "embed_bytes": 37202,
+   "seam": {
+    "x": 1.02,
+    "y": 0.95
+   }
+  },
+  "br_park_fac": {
+   "width": 948,
+   "height": 360,
+   "real_m": [
+    7.4,
+    2.8
+   ],
+   "px_per_m": 128.3,
+   "wad_size": [
+    384,
+    144
+   ],
+   "wad_px_per_m": 51.7,
+   "source_px_per_m": 263.6,
+   "photo_coverage": 1.0,
+   "density_class": "far",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 171049,
+   "png_bytes": 875813,
+   "embed_bytes": 171049,
+   "seam": {
+    "x": 0.97
+   }
+  },
+  "br_paver": {
+   "width": 1228,
+   "height": 1228,
+   "real_m": [
+    4.8,
+    4.8
+   ],
+   "px_per_m": 255.8,
+   "wad_size": [
+    256,
+    256
+   ],
+   "wad_px_per_m": 53.3,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 328315,
+   "png_bytes": 1678669,
+   "embed_bytes": 328315,
+   "seam": {
+    "x": 0.04,
+    "y": 0.09
+   }
+  },
+  "br_pavers": {
+   "width": 616,
+   "height": 616,
+   "real_m": [
+    2.4,
+    2.4
+   ],
+   "px_per_m": 256.7,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 53.3,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 116513,
+   "png_bytes": 635334,
+   "embed_bytes": 116513,
+   "seam": {
+    "x": 0.67,
+    "y": 0.14
+   }
+  },
+  "br_peddoor": {
+   "width": 256,
+   "height": 564,
+   "real_m": [
+    1.0,
+    2.2
+   ],
+   "px_per_m": 256.2,
+   "wad_size": [
+    48,
+    96
+   ],
+   "wad_px_per_m": 45.8,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": false,
+   "est_bytes_jpeg_q85": 5273,
+   "png_bytes": 2587,
+   "embed_bytes": 5273
+  },
+  "br_pegboard": {
+   "width": 152,
+   "height": 152,
+   "real_m": [
+    0.6,
+    0.6
+   ],
+   "px_per_m": 253.3,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 106.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 9871,
+   "png_bytes": 24926,
+   "embed_bytes": 9871,
+   "seam": {
+    "x": 0.11,
+    "y": 0.1
+   }
+  },
+  "br_pinkpost": {
+   "width": 512,
+   "height": 204,
+   "real_m": [
+    2.0,
+    0.8
+   ],
+   "px_per_m": 255.5,
+   "wad_size": [
+    192,
+    80
+   ],
+   "wad_px_per_m": 98.0,
+   "source_px_per_m": 621.2,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 36809,
+   "png_bytes": 204236,
+   "embed_bytes": 36809
+  },
+  "br_pizzawin2": {
+   "width": 1152,
+   "height": 664,
+   "real_m": [
+    4.5,
+    2.6
+   ],
+   "px_per_m": 255.7,
+   "wad_size": [
+    224,
+    128
+   ],
+   "wad_px_per_m": 49.5,
+   "source_px_per_m": 336.4,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 169555,
+   "png_bytes": 1175776,
+   "embed_bytes": 169555
+  },
+  "br_plaster_e": {
+   "width": 820,
+   "height": 820,
+   "real_m": [
+    6.4,
+    6.4
+   ],
+   "px_per_m": 128.1,
+   "wad_size": [
+    256,
+    256
+   ],
+   "wad_px_per_m": 40.0,
+   "source_px_per_m": 104.5,
+   "photo_coverage": 1.0,
+   "density_class": "far",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 130151,
+   "png_bytes": 744222,
+   "embed_bytes": 130151,
+   "seam": {
+    "x": 0.95,
+    "y": 1.0
+   }
+  },
+  "br_plaster_n": {
+   "width": 820,
+   "height": 820,
+   "real_m": [
+    6.4,
+    6.4
+   ],
+   "px_per_m": 128.1,
+   "wad_size": [
+    256,
+    256
+   ],
+   "wad_px_per_m": 40.0,
+   "source_px_per_m": 104.5,
+   "photo_coverage": 1.0,
+   "density_class": "far",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 119842,
+   "png_bytes": 895791,
+   "embed_bytes": 119842,
+   "seam": {
+    "x": 0.84,
+    "y": 0.99
+   }
+  },
+  "br_plaster_s": {
+   "width": 820,
+   "height": 820,
+   "real_m": [
+    6.4,
+    6.4
+   ],
+   "px_per_m": 128.1,
+   "wad_size": [
+    256,
+    256
+   ],
+   "wad_px_per_m": 40.0,
+   "source_px_per_m": 104.5,
+   "photo_coverage": 1.0,
+   "density_class": "far",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 132227,
+   "png_bytes": 738369,
+   "embed_bytes": 132227,
+   "seam": {
+    "x": 1.16,
+    "y": 0.99
+   }
+  },
+  "br_plaster_w": {
+   "width": 820,
+   "height": 820,
+   "real_m": [
+    6.4,
+    6.4
+   ],
+   "px_per_m": 128.1,
+   "wad_size": [
+    256,
+    256
+   ],
+   "wad_px_per_m": 40.0,
+   "source_px_per_m": 104.5,
+   "photo_coverage": 1.0,
+   "density_class": "far",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 125411,
+   "png_bytes": 721028,
+   "embed_bytes": 125411,
+   "seam": {
+    "x": 0.98,
+    "y": 1.11
+   }
+  },
+  "br_poster_ar": {
+   "width": 252,
+   "height": 224,
+   "real_m": [
+    0.9,
+    0.8
+   ],
+   "px_per_m": 280.0,
+   "wad_size": [
+    128,
+    112
+   ],
+   "wad_px_per_m": 141.1,
+   "source_px_per_m": 258.2,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 15621,
+   "png_bytes": 94094,
+   "embed_bytes": 15621
+  },
+  "br_posters1": {
+   "width": 564,
+   "height": 424,
+   "real_m": [
+    2.2,
+    1.65
+   ],
+   "px_per_m": 256.7,
+   "wad_size": [
+    256,
+    192
+   ],
+   "wad_px_per_m": 116.4,
+   "source_px_per_m": 945.5,
+   "photo_coverage": 0.51,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 41929,
+   "png_bytes": 296949,
+   "embed_bytes": 41929
+  },
+  "br_posters2": {
+   "width": 256,
+   "height": 320,
+   "real_m": [
+    1.0,
+    1.25
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    128,
+    160
+   ],
+   "wad_px_per_m": 128.0,
+   "source_px_per_m": 318.6,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 35750,
+   "png_bytes": 185767,
+   "embed_bytes": 35750
+  },
+  "br_posters3": {
+   "width": 564,
+   "height": 472,
+   "real_m": [
+    2.2,
+    1.85
+   ],
+   "px_per_m": 255.7,
+   "wad_size": [
+    192,
+    160
+   ],
+   "wad_px_per_m": 86.9,
+   "source_px_per_m": 717.8,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 81098,
+   "png_bytes": 488932,
+   "embed_bytes": 81098
+  },
+  "br_price40": {
+   "width": 68,
+   "height": 60,
+   "real_m": [
+    0.25,
+    0.22
+   ],
+   "px_per_m": 272.4,
+   "wad_size": [
+    32,
+    32
+   ],
+   "wad_px_per_m": 136.4,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 1598,
+   "png_bytes": 2849,
+   "embed_bytes": 1598
+  },
+  "br_price50": {
+   "width": 68,
+   "height": 60,
+   "real_m": [
+    0.25,
+    0.22
+   ],
+   "px_per_m": 272.4,
+   "wad_size": [
+    32,
+    32
+   ],
+   "wad_px_per_m": 136.4,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 1704,
+   "png_bytes": 3328,
+   "embed_bytes": 1704
+  },
+  "br_price70": {
+   "width": 68,
+   "height": 60,
+   "real_m": [
+    0.25,
+    0.22
+   ],
+   "px_per_m": 272.4,
+   "wad_size": [
+    32,
+    32
+   ],
+   "wad_px_per_m": 136.4,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 1568,
+   "png_bytes": 2756,
+   "embed_bytes": 1568
+  },
+  "br_produce": {
+   "width": 460,
+   "height": 192,
+   "real_m": [
+    1.8,
+    0.75
+   ],
+   "px_per_m": 255.8,
+   "wad_size": [
+    128,
+    64
+   ],
+   "wad_px_per_m": 77.9,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 29992,
+   "png_bytes": 113829,
+   "embed_bytes": 29992
+  },
+  "br_records": {
+   "width": 384,
+   "height": 152,
+   "real_m": [
+    1.5,
+    0.6
+   ],
+   "px_per_m": 254.7,
+   "wad_size": [
+    128,
+    64
+   ],
+   "wad_px_per_m": 95.4,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 12570,
+   "png_bytes": 25567,
+   "embed_bytes": 12570,
+   "seam": {
+    "x": 0.09
+   }
+  },
+  "br_redbox": {
+   "width": 152,
+   "height": 332,
+   "real_m": [
+    0.6,
+    1.3
+   ],
+   "px_per_m": 254.4,
+   "wad_size": [
+    64,
+    144
+   ],
+   "wad_px_per_m": 108.7,
+   "source_px_per_m": 677.9,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 25823,
+   "png_bytes": 123566,
+   "embed_bytes": 25823
+  },
+  "br_redcab": {
+   "width": 108,
+   "height": 500,
+   "real_m": [
+    0.42,
+    1.95
+   ],
+   "px_per_m": 256.8,
+   "wad_size": [
+    32,
+    144
+   ],
+   "wad_px_per_m": 75.0,
+   "source_px_per_m": 339.6,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 22102,
+   "png_bytes": 112422,
+   "embed_bytes": 22102
+  },
+  "br_redpaint": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    0.5,
+    0.5
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    32,
+    32
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 1929,
+   "png_bytes": 15174,
+   "embed_bytes": 1929,
+   "seam": {
+    "x": 1.52,
+    "y": 1.46
+   }
+  },
+  "br_redpost": {
+   "width": 52,
+   "height": 744,
+   "real_m": [
+    0.2,
+    2.9
+   ],
+   "px_per_m": 258.3,
+   "wad_size": [
+    16,
+    128
+   ],
+   "wad_px_per_m": 59.4,
+   "source_px_per_m": 414.9,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 13533,
+   "png_bytes": 75208,
+   "embed_bytes": 13533,
+   "seam": {
+    "x": 1.23
+   }
+  },
+  "br_render": {
+   "width": 820,
+   "height": 820,
+   "real_m": [
+    3.2,
+    3.2
+   ],
+   "px_per_m": 256.2,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 40.0,
+   "source_px_per_m": 577.4,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 21454,
+   "png_bytes": 409229,
+   "embed_bytes": 21454,
+   "seam": {
+    "x": 1.06,
+    "y": 1.2
+   }
+  },
+  "br_road": {
+   "width": 1024,
+   "height": 1024,
+   "real_m": [
+    4.0,
+    4.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    256,
+    256
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": 691.7,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 155930,
+   "png_bytes": 1344634,
+   "embed_bytes": 155930,
+   "seam": {
+    "x": 1.07,
+    "y": 1.09
+   }
+  },
+  "br_road_y": {
+   "width": 1024,
+   "height": 1024,
+   "real_m": [
+    4.0,
+    4.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    256,
+    256
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": 691.7,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 163505,
+   "png_bytes": 1351871,
+   "embed_bytes": 163505,
+   "seam": {
+    "x": 1.93
+   }
+  },
+  "br_rollsh2": {
+   "width": 408,
+   "height": 664,
+   "real_m": [
+    1.6,
+    2.6
+   ],
+   "px_per_m": 255.2,
+   "wad_size": [
+    96,
+    160
+   ],
+   "wad_px_per_m": 60.8,
+   "source_px_per_m": 878.0,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 72938,
+   "png_bytes": 439286,
+   "embed_bytes": 72938
+  },
+  "br_rom_ac": {
+   "width": 268,
+   "height": 76,
+   "real_m": [
+    1.05,
+    0.3
+   ],
+   "px_per_m": 254.3,
+   "wad_size": [
+    96,
+    32
+   ],
+   "wad_px_per_m": 98.8,
+   "source_px_per_m": 927.0,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 3644,
+   "png_bytes": 22334,
+   "embed_bytes": 3644
+  },
+  "br_rom_cab": {
+   "width": 308,
+   "height": 256,
+   "real_m": [
+    1.2,
+    1.0
+   ],
+   "px_per_m": 256.3,
+   "wad_size": [
+    96,
+    80
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": 472.4,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 9029,
+   "png_bytes": 83431,
+   "embed_bytes": 9029
+  },
+  "br_rom_floor": {
+   "width": 408,
+   "height": 408,
+   "real_m": [
+    1.6,
+    1.6
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 17471,
+   "png_bytes": 37986,
+   "embed_bytes": 17471,
+   "seam": {
+    "x": 28.52,
+    "y": 2.94
+   }
+  },
+  "br_rom_frieze": {
+   "width": 704,
+   "height": 128,
+   "real_m": [
+    2.75,
+    0.5
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    224,
+    48
+   ],
+   "wad_px_per_m": 88.4,
+   "source_px_per_m": 448.8,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 25176,
+   "png_bytes": 161082,
+   "embed_bytes": 25176
+  },
+  "br_rom_gblock": {
+   "width": 320,
+   "height": 116,
+   "real_m": [
+    1.25,
+    0.45
+   ],
+   "px_per_m": 256.9,
+   "wad_size": [
+    96,
+    32
+   ],
+   "wad_px_per_m": 73.9,
+   "source_px_per_m": 485.6,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 9045,
+   "png_bytes": 57051,
+   "embed_bytes": 9045
+  },
+  "br_rom_lamp": {
+   "width": 360,
+   "height": 360,
+   "real_m": [
+    1.4,
+    1.4
+   ],
+   "px_per_m": 257.1,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 45.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 11894,
+   "png_bytes": 3779,
+   "embed_bytes": 11894
+  },
+  "br_rom_part": {
+   "width": 256,
+   "height": 768,
+   "real_m": [
+    1.0,
+    3.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    64,
+    192
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 13166,
+   "png_bytes": 126104,
+   "embed_bytes": 13166,
+   "seam": {
+    "x": 43.25
+   }
+  },
+  "br_rom_rules": {
+   "width": 244,
+   "height": 232,
+   "real_m": [
+    0.95,
+    0.9
+   ],
+   "px_per_m": 257.3,
+   "wad_size": [
+    112,
+    112
+   ],
+   "wad_px_per_m": 121.1,
+   "source_px_per_m": 1797.1,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 22722,
+   "png_bytes": 115755,
+   "embed_bytes": 22722
+  },
+  "br_rom_sign": {
+   "width": 320,
+   "height": 320,
+   "real_m": [
+    1.25,
+    1.25
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 102.4,
+   "source_px_per_m": 468.5,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 25463,
+   "png_bytes": 178504,
+   "embed_bytes": 25463
+  },
+  "br_rom_sofa": {
+   "width": 104,
+   "height": 104,
+   "real_m": [
+    0.4,
+    0.4
+   ],
+   "px_per_m": 260.0,
+   "wad_size": [
+    32,
+    32
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 2697,
+   "png_bytes": 5465,
+   "embed_bytes": 2697,
+   "seam": {
+    "x": 0.2,
+    "y": 0.21
+   }
+  },
+  "br_rom_store": {
+   "width": 216,
+   "height": 552,
+   "real_m": [
+    0.85,
+    2.15
+   ],
+   "px_per_m": 255.4,
+   "wad_size": [
+    64,
+    144
+   ],
+   "wad_px_per_m": 71.0,
+   "source_px_per_m": 526.9,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 27920,
+   "png_bytes": 191362,
+   "embed_bytes": 27920
+  },
+  "br_rom_wains": {
+   "width": 104,
+   "height": 244,
+   "real_m": [
+    0.4,
+    0.95
+   ],
+   "px_per_m": 258.4,
+   "wad_size": [
+    32,
+    64
+   ],
+   "wad_px_per_m": 73.4,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 2571,
+   "png_bytes": 3015,
+   "embed_bytes": 2571,
+   "seam": {
+    "x": 1.3
+   }
+  },
+  "br_rom_wcdoor": {
+   "width": 244,
+   "height": 552,
+   "real_m": [
+    0.95,
+    2.15
+   ],
+   "px_per_m": 256.8,
+   "wad_size": [
+    64,
+    144
+   ],
+   "wad_px_per_m": 67.2,
+   "source_px_per_m": 538.2,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 16419,
+   "png_bytes": 176825,
+   "embed_bytes": 16419
+  },
+  "br_rom_wcsign": {
+   "width": 152,
+   "height": 196,
+   "real_m": [
+    0.6,
+    0.76
+   ],
+   "px_per_m": 255.6,
+   "wad_size": [
+    64,
+    80
+   ],
+   "wad_px_per_m": 106.0,
+   "source_px_per_m": 433.8,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 8343,
+   "png_bytes": 48640,
+   "embed_bytes": 8343
+  },
+  "br_rom_win": {
+   "width": 692,
+   "height": 384,
+   "real_m": [
+    2.7,
+    1.5
+   ],
+   "px_per_m": 256.1,
+   "wad_size": [
+    192,
+    112
+   ],
+   "wad_px_per_m": 72.9,
+   "source_px_per_m": 693.4,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 43992,
+   "png_bytes": 364765,
+   "embed_bytes": 43992
+  },
+  "br_roof": {
+   "width": 308,
+   "height": 308,
+   "real_m": [
+    3.2,
+    3.2
+   ],
+   "px_per_m": 96.2,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 40.0,
+   "source_px_per_m": 262.1,
+   "photo_coverage": 1.0,
+   "density_class": "vfar",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 26376,
+   "png_bytes": 160922,
+   "embed_bytes": 26376,
+   "seam": {
+    "x": 1.07,
+    "y": 1.01
+   }
+  },
+  "br_rug_pink": {
+   "width": 512,
+   "height": 512,
+   "real_m": [
+    2.0,
+    2.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 77902,
+   "png_bytes": 404980,
+   "embed_bytes": 77902,
+   "seam": {
+    "x": 0.57,
+    "y": 0.58
+   }
+  },
+  "br_rug_white": {
+   "width": 256,
+   "height": 256,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 7785,
+   "png_bytes": 63900,
+   "embed_bytes": 7785,
+   "seam": {
+    "x": 1.46,
+    "y": 1.42
+   }
+  },
+  "br_rust": {
+   "width": 256,
+   "height": 256,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": false,
+   "est_bytes_jpeg_q85": 4029,
+   "png_bytes": 38946,
+   "embed_bytes": 4029,
+   "seam": {
+    "x": 1.59,
+    "y": 1.5
+   }
+  },
+  "br_sage": {
+   "width": 408,
+   "height": 408,
+   "real_m": [
+    1.6,
+    1.6
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 40.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": false,
+   "est_bytes_jpeg_q85": 10348,
+   "png_bytes": 106143,
+   "embed_bytes": 10348,
+   "seam": {
+    "x": 1.77,
+    "y": 1.75
+   }
+  },
+  "br_scissor": {
+   "width": 664,
+   "height": 588,
+   "real_m": [
+    2.6,
+    2.3
+   ],
+   "px_per_m": 255.5,
+   "wad_size": [
+    192,
+    160
+   ],
+   "wad_px_per_m": 71.7,
+   "source_px_per_m": 384.7,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 149980,
+   "png_bytes": 702178,
+   "embed_bytes": 149980
+  },
+  "br_se_sign": {
+   "width": 104,
+   "height": 164,
+   "real_m": [
+    0.4,
+    0.64
+   ],
+   "px_per_m": 258.1,
+   "wad_size": [
+    48,
+    80
+   ],
+   "wad_px_per_m": 122.5,
+   "source_px_per_m": 604.8,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 7321,
+   "png_bytes": 33486,
+   "embed_bytes": 7321
+  },
+  "br_sf_26": {
+   "width": 856,
+   "height": 632,
+   "real_m": [
+    3.35,
+    2.47
+   ],
+   "px_per_m": 255.7,
+   "wad_size": [
+    224,
+    160
+   ],
+   "wad_px_per_m": 65.8,
+   "source_px_per_m": 489.7,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 175909,
+   "png_bytes": 1026794,
+   "embed_bytes": 175909
+  },
+  "br_sf_cafe": {
+   "width": 872,
+   "height": 768,
+   "real_m": [
+    3.4,
+    3.0
+   ],
+   "px_per_m": 256.2,
+   "wad_size": [
+    256,
+    224
+   ],
+   "wad_px_per_m": 75.0,
+   "source_px_per_m": 559.0,
+   "photo_coverage": 0.75,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 142981,
+   "png_bytes": 740957,
+   "embed_bytes": 142981
+  },
+  "br_sf_clothes": {
+   "width": 872,
+   "height": 768,
+   "real_m": [
+    3.4,
+    3.0
+   ],
+   "px_per_m": 256.2,
+   "wad_size": [
+    256,
+    224
+   ],
+   "wad_px_per_m": 75.0,
+   "source_px_per_m": 624.0,
+   "photo_coverage": 0.75,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 152051,
+   "png_bytes": 723369,
+   "embed_bytes": 152051
+  },
+  "br_sf_dark": {
+   "width": 872,
+   "height": 768,
+   "real_m": [
+    3.4,
+    3.0
+   ],
+   "px_per_m": 256.2,
+   "wad_size": [
+    256,
+    224
+   ],
+   "wad_px_per_m": 75.0,
+   "source_px_per_m": 286.1,
+   "photo_coverage": 0.75,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 92845,
+   "png_bytes": 445101,
+   "embed_bytes": 92845
+  },
+  "br_sf_kohli": {
+   "width": 856,
+   "height": 652,
+   "real_m": [
+    3.35,
+    2.55
+   ],
+   "px_per_m": 255.6,
+   "wad_size": [
+    224,
+    176
+   ],
+   "wad_px_per_m": 67.9,
+   "source_px_per_m": 355.4,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 200784,
+   "png_bytes": 1148019,
+   "embed_bytes": 200784
+  },
+  "br_sf_manne": {
+   "width": 564,
+   "height": 664,
+   "real_m": [
+    2.2,
+    2.6
+   ],
+   "px_per_m": 255.9,
+   "wad_size": [
+    224,
+    224
+   ],
+   "wad_px_per_m": 93.7,
+   "source_px_per_m": 355.8,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 115380,
+   "png_bytes": 732906,
+   "embed_bytes": 115380
+  },
+  "br_sf_mizr25": {
+   "width": 856,
+   "height": 588,
+   "real_m": [
+    3.35,
+    2.3
+   ],
+   "px_per_m": 255.6,
+   "wad_size": [
+    224,
+    160
+   ],
+   "wad_px_per_m": 68.2,
+   "source_px_per_m": 577.2,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 181628,
+   "png_bytes": 1023304,
+   "embed_bytes": 181628
+  },
+  "br_sf_moshe": {
+   "width": 856,
+   "height": 628,
+   "real_m": [
+    3.35,
+    2.45
+   ],
+   "px_per_m": 255.9,
+   "wad_size": [
+    224,
+    160
+   ],
+   "wad_px_per_m": 66.1,
+   "source_px_per_m": 531.5,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 133032,
+   "png_bytes": 838919,
+   "embed_bytes": 133032
+  },
+  "br_sf_para": {
+   "width": 856,
+   "height": 664,
+   "real_m": [
+    3.35,
+    2.6
+   ],
+   "px_per_m": 255.5,
+   "wad_size": [
+    224,
+    176
+   ],
+   "wad_px_per_m": 67.3,
+   "source_px_per_m": 402.5,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 145634,
+   "png_bytes": 991096,
+   "embed_bytes": 145634
+  },
+  "br_sf_r22": {
+   "width": 856,
+   "height": 564,
+   "real_m": [
+    3.35,
+    2.2
+   ],
+   "px_per_m": 255.9,
+   "wad_size": [
+    224,
+    144
+   ],
+   "wad_px_per_m": 66.2,
+   "source_px_per_m": 525.3,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 178245,
+   "png_bytes": 992818,
+   "embed_bytes": 178245
+  },
+  "br_sf_records": {
+   "width": 872,
+   "height": 768,
+   "real_m": [
+    3.4,
+    3.0
+   ],
+   "px_per_m": 256.2,
+   "wad_size": [
+    256,
+    224
+   ],
+   "wad_px_per_m": 75.0,
+   "source_px_per_m": 400.9,
+   "photo_coverage": 0.75,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 143037,
+   "png_bytes": 712019,
+   "embed_bytes": 143037
+  },
+  "br_sf_store": {
+   "width": 872,
+   "height": 768,
+   "real_m": [
+    3.4,
+    3.0
+   ],
+   "px_per_m": 256.2,
+   "wad_size": [
+    256,
+    224
+   ],
+   "wad_px_per_m": 75.0,
+   "source_px_per_m": 309.4,
+   "photo_coverage": 0.75,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 101081,
+   "png_bytes": 553612,
+   "embed_bytes": 101081
+  },
+  "br_sf_timber": {
+   "width": 856,
+   "height": 856,
+   "real_m": [
+    3.35,
+    3.34
+   ],
+   "px_per_m": 255.9,
+   "wad_size": [
+    208,
+    208
+   ],
+   "wad_px_per_m": 62.2,
+   "source_px_per_m": 490.2,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 189625,
+   "png_bytes": 1315274,
+   "embed_bytes": 189625
+  },
+  "br_sf_triumph": {
+   "width": 768,
+   "height": 664,
+   "real_m": [
+    3.0,
+    2.6
+   ],
+   "px_per_m": 255.7,
+   "wad_size": [
+    256,
+    224
+   ],
+   "wad_px_per_m": 85.7,
+   "source_px_per_m": 583.1,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 70700,
+   "png_bytes": 477751,
+   "embed_bytes": 70700
+  },
+  "br_sg_22": {
+   "width": 672,
+   "height": 96,
+   "real_m": [
+    3.5,
+    0.5
+   ],
+   "px_per_m": 192.0,
+   "wad_size": [
+    256,
+    48
+   ],
+   "wad_px_per_m": 83.8,
+   "source_px_per_m": 516.9,
+   "photo_coverage": 1.0,
+   "density_class": "mid",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 26836,
+   "png_bytes": 132564,
+   "embed_bytes": 26836
+  },
+  "br_sg_70os": {
+   "width": 728,
+   "height": 268,
+   "real_m": [
+    3.8,
+    1.4
+   ],
+   "px_per_m": 191.5,
+   "wad_size": [
+    256,
+    112
+   ],
+   "wad_px_per_m": 73.4,
+   "source_px_per_m": 515.8,
+   "photo_coverage": 1.0,
+   "density_class": "mid",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 74163,
+   "png_bytes": 407327,
+   "embed_bytes": 74163
+  },
+  "br_sg_kohli": {
+   "width": 644,
+   "height": 248,
+   "real_m": [
+    3.35,
+    1.3
+   ],
+   "px_per_m": 191.5,
+   "wad_size": [
+    224,
+    96
+   ],
+   "wad_px_per_m": 70.3,
+   "source_px_per_m": 349.7,
+   "photo_coverage": 1.0,
+   "density_class": "mid",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 51555,
+   "png_bytes": 302777,
+   "embed_bytes": 51555
+  },
+  "br_sg_mizr": {
+   "width": 632,
+   "height": 96,
+   "real_m": [
+    3.3,
+    0.5
+   ],
+   "px_per_m": 191.8,
+   "wad_size": [
+    256,
+    48
+   ],
+   "wad_px_per_m": 86.3,
+   "source_px_per_m": 570.6,
+   "photo_coverage": 1.0,
+   "density_class": "mid",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 27015,
+   "png_bytes": 137139,
+   "embed_bytes": 27015
+  },
+  "br_sg_moshe": {
+   "width": 644,
+   "height": 136,
+   "real_m": [
+    3.35,
+    0.7
+   ],
+   "px_per_m": 193.3,
+   "wad_size": [
+    256,
+    64
+   ],
+   "wad_px_per_m": 83.6,
+   "source_px_per_m": 581.7,
+   "photo_coverage": 1.0,
+   "density_class": "mid",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 33604,
+   "png_bytes": 172592,
+   "embed_bytes": 33604
+  },
+  "br_sg_para": {
+   "width": 644,
+   "height": 144,
+   "real_m": [
+    3.35,
+    0.75
+   ],
+   "px_per_m": 192.1,
+   "wad_size": [
+    224,
+    48
+   ],
+   "wad_px_per_m": 65.4,
+   "source_px_per_m": 404.3,
+   "photo_coverage": 1.0,
+   "density_class": "mid",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 37871,
+   "png_bytes": 218183,
+   "embed_bytes": 37871
+  },
+  "br_shop_jaffa": {
+   "width": 1024,
+   "height": 768,
+   "real_m": [
+    4.0,
+    3.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    128,
+    96
+   ],
+   "wad_px_per_m": 32.0,
+   "source_px_per_m": 590.9,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 188662,
+   "png_bytes": 1349060,
+   "embed_bytes": 188662,
+   "seam": {
+    "x": 0.3
+   }
+  },
+  "br_shop_saffe": {
+   "width": 920,
+   "height": 576,
+   "real_m": [
+    3.6,
+    2.25
+   ],
+   "px_per_m": 255.8,
+   "wad_size": [
+    256,
+    160
+   ],
+   "wad_px_per_m": 71.1,
+   "source_px_per_m": 432.1,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 119452,
+   "png_bytes": 822689,
+   "embed_bytes": 119452
+  },
+  "br_shopglass": {
+   "width": 256,
+   "height": 320,
+   "real_m": [
+    0.85,
+    1.06
+   ],
+   "px_per_m": 301.5,
+   "wad_size": [
+    128,
+    160
+   ],
+   "wad_px_per_m": 150.8,
+   "source_px_per_m": 660.9,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 33228,
+   "png_bytes": 177872,
+   "embed_bytes": 33228,
+   "seam": {
+    "x": 1.03
+   }
+  },
+  "br_shut_blk": {
+   "width": 256,
+   "height": 256,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 7095,
+   "png_bytes": 3597,
+   "embed_bytes": 7095,
+   "seam": {
+    "x": 2.26,
+    "y": 0.0
+   }
+  },
+  "br_shut_blue": {
+   "width": 256,
+   "height": 256,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 9452,
+   "png_bytes": 6905,
+   "embed_bytes": 9452,
+   "seam": {
+    "x": 2.52,
+    "y": 0.04
+   }
+  },
+  "br_shutter": {
+   "width": 512,
+   "height": 512,
+   "real_m": [
+    2.0,
+    2.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 38112,
+   "png_bytes": 73065,
+   "embed_bytes": 38112,
+   "seam": {
+    "x": 1.19,
+    "y": 0.13
+   }
+  },
+  "br_shutter_g1": {
+   "width": 512,
+   "height": 512,
+   "real_m": [
+    2.0,
+    2.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": 848.6,
+   "photo_coverage": 0.55,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 49139,
+   "png_bytes": 203765,
+   "embed_bytes": 49139,
+   "seam": {
+    "x": 0.03
+   }
+  },
+  "br_shutter_g2": {
+   "width": 512,
+   "height": 512,
+   "real_m": [
+    2.0,
+    2.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": 397.9,
+   "photo_coverage": 0.41,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 45682,
+   "png_bytes": 157569,
+   "embed_bytes": 45682,
+   "seam": {
+    "x": 0.04
+   }
+  },
+  "br_sidewalk": {
+   "width": 408,
+   "height": 408,
+   "real_m": [
+    1.6,
+    1.6
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 34207,
+   "png_bytes": 200985,
+   "embed_bytes": 34207,
+   "seam": {
+    "x": 0.9,
+    "y": 1.0
+   }
+  },
+  "br_sidewalk_t": {
+   "width": 1024,
+   "height": 768,
+   "real_m": [
+    4.0,
+    3.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    256,
+    192
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": 262.1,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": false,
+   "est_bytes_jpeg_q85": 231441,
+   "png_bytes": 1418149,
+   "embed_bytes": 231441,
+   "seam": {
+    "x": 0.53
+   }
+  },
+  "br_sign_barak": {
+   "width": 820,
+   "height": 152,
+   "real_m": [
+    3.2,
+    0.6
+   ],
+   "px_per_m": 254.8,
+   "wad_size": [
+    256,
+    48
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": false,
+   "est_bytes_jpeg_q85": 10432,
+   "png_bytes": 27146,
+   "embed_bytes": 10432
+  },
+  "br_sign_kobi": {
+   "width": 820,
+   "height": 152,
+   "real_m": [
+    3.2,
+    0.6
+   ],
+   "px_per_m": 254.8,
+   "wad_size": [
+    256,
+    48
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": false,
+   "est_bytes_jpeg_q85": 14027,
+   "png_bytes": 32531,
+   "embed_bytes": 14027
+  },
+  "br_sign_mitpara": {
+   "width": 820,
+   "height": 152,
+   "real_m": [
+    3.2,
+    0.6
+   ],
+   "px_per_m": 254.8,
+   "wad_size": [
+    256,
+    48
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 10713,
+   "png_bytes": 29940,
+   "embed_bytes": 10713
+  },
+  "br_sign_nuw2": {
+   "width": 140,
+   "height": 140,
+   "real_m": [
+    0.55,
+    0.55
+   ],
+   "px_per_m": 254.5,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 116.4,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 4730,
+   "png_bytes": 6948,
+   "embed_bytes": 4730
+  },
+  "br_sign_odfim": {
+   "width": 820,
+   "height": 152,
+   "real_m": [
+    3.2,
+    0.6
+   ],
+   "px_per_m": 254.8,
+   "wad_size": [
+    256,
+    48
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 11860,
+   "png_bytes": 40027,
+   "embed_bytes": 11860
+  },
+  "br_sign_romano": {
+   "width": 512,
+   "height": 384,
+   "real_m": [
+    1.6,
+    1.2
+   ],
+   "px_per_m": 320.0,
+   "wad_size": [
+    256,
+    192
+   ],
+   "wad_px_per_m": 160.0,
+   "source_px_per_m": 577.5,
+   "photo_coverage": 0.58,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 42491,
+   "png_bytes": 288427,
+   "embed_bytes": 42491
+  },
+  "br_sign_tak": {
+   "width": 820,
+   "height": 152,
+   "real_m": [
+    3.2,
+    0.6
+   ],
+   "px_per_m": 254.8,
+   "wad_size": [
+    256,
+    48
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 10861,
+   "png_bytes": 23028,
+   "embed_bytes": 10861
+  },
+  "br_sign_teder2": {
+   "width": 332,
+   "height": 116,
+   "real_m": [
+    1.3,
+    0.45
+   ],
+   "px_per_m": 256.6,
+   "wad_size": [
+    128,
+    48
+   ],
+   "wad_px_per_m": 102.5,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 8824,
+   "png_bytes": 10329,
+   "embed_bytes": 8824
+  },
+  "br_sign_triumph": {
+   "width": 256,
+   "height": 192,
+   "real_m": [
+    0.9,
+    0.68
+   ],
+   "px_per_m": 283.4,
+   "wad_size": [
+    128,
+    96
+   ],
+   "wad_px_per_m": 141.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 5572,
+   "png_bytes": 13567,
+   "embed_bytes": 5572
+  },
+  "br_sign_vinyl": {
+   "width": 820,
+   "height": 152,
+   "real_m": [
+    3.2,
+    0.6
+   ],
+   "px_per_m": 254.8,
+   "wad_size": [
+    256,
+    48
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 12729,
+   "png_bytes": 20606,
+   "embed_bytes": 12729
+  },
+  "br_site_a": {
+   "width": 180,
+   "height": 180,
+   "real_m": [
+    0.7,
+    0.7
+   ],
+   "px_per_m": 257.1,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 91.4,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 7783,
+   "png_bytes": 11749,
+   "embed_bytes": 7783
+  },
+  "br_site_b": {
+   "width": 180,
+   "height": 180,
+   "real_m": [
+    0.7,
+    0.7
+   ],
+   "px_per_m": 257.1,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 91.4,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 7686,
+   "png_bytes": 11600,
+   "embed_bytes": 7686
+  },
+  "br_slatfence": {
+   "width": 408,
+   "height": 280,
+   "real_m": [
+    1.6,
+    1.1
+   ],
+   "px_per_m": 254.8,
+   "wad_size": [
+    128,
+    64
+   ],
+   "wad_px_per_m": 68.2,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 14152,
+   "png_bytes": 31117,
+   "embed_bytes": 14152,
+   "seam": {
+    "x": 0.08
+   }
+  },
+  "br_soffit": {
+   "width": 460,
+   "height": 460,
+   "real_m": [
+    2.4,
+    2.4
+   ],
+   "px_per_m": 191.7,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 53.3,
+   "source_px_per_m": 254.8,
+   "photo_coverage": 1.0,
+   "density_class": "mid",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 23675,
+   "png_bytes": 267530,
+   "embed_bytes": 23675,
+   "seam": {
+    "x": 1.1,
+    "y": 0.99
+   }
+  },
+  "br_speaker": {
+   "width": 152,
+   "height": 128,
+   "real_m": [
+    0.6,
+    0.5
+   ],
+   "px_per_m": 254.7,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 116.8,
+   "source_px_per_m": 531.7,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 5346,
+   "png_bytes": 34571,
+   "embed_bytes": 5346
+  },
+  "br_speaker_t": {
+   "width": 152,
+   "height": 268,
+   "real_m": [
+    0.6,
+    1.05
+   ],
+   "px_per_m": 254.3,
+   "wad_size": [
+    64,
+    112
+   ],
+   "wad_px_per_m": 106.7,
+   "source_px_per_m": 545.1,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 13015,
+   "png_bytes": 74271,
+   "embed_bytes": 13015
+  },
+  "br_stainglass": {
+   "width": 768,
+   "height": 448,
+   "real_m": [
+    3.0,
+    1.75
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    192,
+    112
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 36064,
+   "png_bytes": 133465,
+   "embed_bytes": 36064
+  },
+  "br_stair_dado": {
+   "width": 296,
+   "height": 296,
+   "real_m": [
+    1.15,
+    1.15
+   ],
+   "px_per_m": 257.4,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 111.3,
+   "source_px_per_m": 1013.2,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 28211,
+   "png_bytes": 182157,
+   "embed_bytes": 28211,
+   "seam": {
+    "x": 0.94
+   }
+  },
+  "br_stair_gg": {
+   "width": 820,
+   "height": 820,
+   "real_m": [
+    3.2,
+    3.2
+   ],
+   "px_per_m": 256.2,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 40.0,
+   "source_px_per_m": 593.3,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 14489,
+   "png_bytes": 330439,
+   "embed_bytes": 14489,
+   "seam": {
+    "x": 1.25,
+    "y": 1.3
+   }
+  },
+  "br_stair_land": {
+   "width": 308,
+   "height": 308,
+   "real_m": [
+    1.2,
+    1.2
+   ],
+   "px_per_m": 256.7,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 106.7,
+   "source_px_per_m": 723.7,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 53062,
+   "png_bytes": 258525,
+   "embed_bytes": 53062,
+   "seam": {
+    "x": 0.95,
+    "y": 1.03
+   }
+  },
+  "br_stair_paint": {
+   "width": 820,
+   "height": 820,
+   "real_m": [
+    3.2,
+    3.2
+   ],
+   "px_per_m": 256.2,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 40.0,
+   "source_px_per_m": 614.7,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 123881,
+   "png_bytes": 1038279,
+   "embed_bytes": 123881,
+   "seam": {
+    "x": 1.12,
+    "y": 1.06
+   }
+  },
+  "br_stair_riser": {
+   "width": 256,
+   "height": 84,
+   "real_m": [
+    1.0,
+    0.333
+   ],
+   "px_per_m": 254.1,
+   "wad_size": [
+    128,
+    32
+   ],
+   "wad_px_per_m": 110.9,
+   "source_px_per_m": 723.7,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 9848,
+   "png_bytes": 51622,
+   "embed_bytes": 9848,
+   "seam": {
+    "x": 1.12
+   }
+  },
+  "br_stair_tread": {
+   "width": 512,
+   "height": 256,
+   "real_m": [
+    1.333,
+    0.667
+   ],
+   "px_per_m": 384.0,
+   "wad_size": [
+    256,
+    128
+   ],
+   "wad_px_per_m": 192.0,
+   "source_px_per_m": 723.7,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 58147,
+   "png_bytes": 307038,
+   "embed_bytes": 58147,
+   "seam": {
+    "x": 0.74
+   }
+  },
+  "br_stair_wall": {
+   "width": 820,
+   "height": 820,
+   "real_m": [
+    3.2,
+    3.2
+   ],
+   "px_per_m": 256.2,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 40.0,
+   "source_px_per_m": 577.4,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 19682,
+   "png_bytes": 402365,
+   "embed_bytes": 19682,
+   "seam": {
+    "x": 1.06,
+    "y": 0.97
+   }
+  },
+  "br_stairpost": {
+   "width": 684,
+   "height": 340,
+   "real_m": [
+    2.67,
+    1.33
+   ],
+   "px_per_m": 255.9,
+   "wad_size": [
+    224,
+    112
+   ],
+   "wad_px_per_m": 84.1,
+   "source_px_per_m": 582.8,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 63967,
+   "png_bytes": 432685,
+   "embed_bytes": 63967
+  },
+  "br_steel": {
+   "width": 204,
+   "height": 204,
+   "real_m": [
+    0.8,
+    0.8
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 7651,
+   "png_bytes": 13506,
+   "embed_bytes": 7651,
+   "seam": {
+    "x": 1.49,
+    "y": 1.1
+   }
+  },
+  "br_studio": {
+   "width": 768,
+   "height": 512,
+   "real_m": [
+    3.0,
+    2.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    256,
+    176
+   ],
+   "wad_px_per_m": 86.7,
+   "source_px_per_m": 882.5,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 87988,
+   "png_bytes": 660085,
+   "embed_bytes": 87988
+  },
+  "br_tapstn": {
+   "width": 332,
+   "height": 744,
+   "real_m": [
+    1.3,
+    2.9
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    80,
+    176
+   ],
+   "wad_px_per_m": 61.1,
+   "source_px_per_m": 772.2,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 50617,
+   "png_bytes": 367875,
+   "embed_bytes": 50617
+  },
+  "br_tarp": {
+   "width": 512,
+   "height": 512,
+   "real_m": [
+    2.0,
+    2.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 13527,
+   "png_bytes": 32851,
+   "embed_bytes": 13527,
+   "seam": {
+    "x": 0.16,
+    "y": 1.46
+   }
+  },
+  "br_tederfm": {
+   "width": 1024,
+   "height": 128,
+   "real_m": [
+    4.0,
+    0.5
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    512,
+    64
+   ],
+   "wad_px_per_m": 128.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "mid",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 13559,
+   "png_bytes": 24705,
+   "embed_bytes": 13559
+  },
+  "br_tederfm_lit": {
+   "width": 1024,
+   "height": 128,
+   "real_m": [
+    4.0,
+    0.5
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    512,
+    64
+   ],
+   "wad_px_per_m": 128.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "mid",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 15234,
+   "png_bytes": 32637,
+   "embed_bytes": 15234
+  },
+  "br_terrazzo": {
+   "width": 512,
+   "height": 512,
+   "real_m": [
+    2.0,
+    2.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 141453,
+   "png_bytes": 673923,
+   "embed_bytes": 141453,
+   "seam": {
+    "x": 0.84,
+    "y": 0.87
+   }
+  },
+  "br_tile_gal_s": {
+   "width": 616,
+   "height": 616,
+   "real_m": [
+    2.4,
+    2.4
+   ],
+   "px_per_m": 256.7,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 53.3,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 96118,
+   "png_bytes": 544798,
+   "embed_bytes": 96118,
+   "seam": {
+    "x": 0.37,
+    "y": 0.37
+   }
+  },
+  "br_tile_gallery": {
+   "width": 580,
+   "height": 580,
+   "real_m": [
+    2.2627,
+    2.2627
+   ],
+   "px_per_m": 256.3,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 56.6,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 100714,
+   "png_bytes": 531774,
+   "embed_bytes": 100714,
+   "seam": {
+    "x": 0.66,
+    "y": 0.52
+   }
+  },
+  "br_tile_kit": {
+   "width": 204,
+   "height": 204,
+   "real_m": [
+    0.8,
+    0.8
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 5769,
+   "png_bytes": 8726,
+   "embed_bytes": 5769,
+   "seam": {
+    "x": 5.29,
+    "y": 2.51
+   }
+  },
+  "br_tile_walk": {
+   "width": 408,
+   "height": 408,
+   "real_m": [
+    1.6,
+    1.6
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 25219,
+   "png_bytes": 172777,
+   "embed_bytes": 25219,
+   "seam": {
+    "x": 0.87,
+    "y": 1.01
+   }
+  },
+  "br_tile_wcfl": {
+   "width": 308,
+   "height": 308,
+   "real_m": [
+    1.2,
+    1.2
+   ],
+   "px_per_m": 256.7,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 53.3,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": false,
+   "est_bytes_jpeg_q85": 7374,
+   "png_bytes": 2582,
+   "embed_bytes": 7374,
+   "seam": {
+    "x": 0.73,
+    "y": 0.79
+   }
+  },
+  "br_trellis": {
+   "width": 564,
+   "height": 360,
+   "real_m": [
+    2.2,
+    1.4
+   ],
+   "px_per_m": 256.8,
+   "wad_size": [
+    192,
+    128
+   ],
+   "wad_px_per_m": 89.3,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 45091,
+   "png_bytes": 234427,
+   "embed_bytes": 45091
+  },
+  "br_velvet": {
+   "width": 104,
+   "height": 104,
+   "real_m": [
+    0.4,
+    0.4
+   ],
+   "px_per_m": 260.0,
+   "wad_size": [
+    32,
+    32
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": false,
+   "est_bytes_jpeg_q85": 1282,
+   "png_bytes": 7396,
+   "embed_bytes": 1282,
+   "seam": {
+    "x": 1.67,
+    "y": 1.16
+   }
+  },
+  "br_vinylwall": {
+   "width": 180,
+   "height": 308,
+   "real_m": [
+    0.7,
+    1.2
+   ],
+   "px_per_m": 256.9,
+   "wad_size": [
+    64,
+    112
+   ],
+   "wad_px_per_m": 92.4,
+   "source_px_per_m": 575.6,
+   "photo_coverage": 0.64,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 19531,
+   "png_bytes": 86815,
+   "embed_bytes": 19531,
+   "seam": {
+    "x": 0.62,
+    "y": 0.57
+   }
+  },
+  "br_wastecnt": {
+   "width": 664,
+   "height": 280,
+   "real_m": [
+    2.6,
+    1.1
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    192,
+    80
+   ],
+   "wad_px_per_m": 73.3,
+   "source_px_per_m": 859.2,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 41925,
+   "png_bytes": 305401,
+   "embed_bytes": 41925
+  },
+  "br_wc_bdoor": {
+   "width": 204,
+   "height": 524,
+   "real_m": [
+    0.8,
+    2.05
+   ],
+   "px_per_m": 255.3,
+   "wad_size": [
+    64,
+    128
+   ],
+   "wad_px_per_m": 70.7,
+   "source_px_per_m": 966.8,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 32267,
+   "png_bytes": 198519,
+   "embed_bytes": 32267
+  },
+  "br_wc_blue": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    0.5,
+    0.5
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    32,
+    32
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 1053,
+   "png_bytes": 4249,
+   "embed_bytes": 1053,
+   "seam": {
+    "x": 2.21,
+    "y": 2.64
+   }
+  },
+  "br_wc_louvre": {
+   "width": 296,
+   "height": 184,
+   "real_m": [
+    1.15,
+    0.72
+   ],
+   "px_per_m": 256.5,
+   "wad_size": [
+    128,
+    64
+   ],
+   "wad_px_per_m": 99.5,
+   "source_px_per_m": 1653.5,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 14776,
+   "png_bytes": 78800,
+   "embed_bytes": 14776
+  },
+  "br_wc_sign": {
+   "width": 256,
+   "height": 96,
+   "real_m": [
+    1.0,
+    0.38
+   ],
+   "px_per_m": 254.3,
+   "wad_size": [
+    128,
+    48
+   ],
+   "wad_px_per_m": 127.2,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": false,
+   "est_bytes_jpeg_q85": 5930,
+   "png_bytes": 9788,
+   "embed_bytes": 5930
+  },
+  "br_wc_wall": {
+   "width": 408,
+   "height": 408,
+   "real_m": [
+    1.6,
+    1.6
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": 1252.9,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 58880,
+   "png_bytes": 361894,
+   "embed_bytes": 58880,
+   "seam": {
+    "x": 1.12,
+    "y": 1.21
+   }
+  },
+  "br_wcdoor": {
+   "width": 192,
+   "height": 512,
+   "real_m": [
+    0.75,
+    2.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    64,
+    128
+   ],
+   "wad_px_per_m": 73.9,
+   "source_px_per_m": 1530.7,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 45130,
+   "png_bytes": 219740,
+   "embed_bytes": 45130
+  },
+  "br_win_bars": {
+   "width": 256,
+   "height": 512,
+   "real_m": [
+    1.0,
+    2.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    64,
+    128
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 13017,
+   "png_bytes": 18546,
+   "embed_bytes": 13017,
+   "seam": {
+    "x": 0.38
+   }
+  },
+  "br_window_dk": {
+   "width": 256,
+   "height": 256,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 6238,
+   "png_bytes": 9569,
+   "embed_bytes": 6238,
+   "seam": {
+    "x": 0.0,
+    "y": 0.0
+   }
+  },
+  "br_wleaf": {
+   "width": 512,
+   "height": 972,
+   "real_m": [
+    2.0,
+    3.8
+   ],
+   "px_per_m": 255.9,
+   "wad_size": [
+    64,
+    128
+   ],
+   "wad_px_per_m": 32.8,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": false,
+   "est_bytes_jpeg_q85": 19323,
+   "png_bytes": 53295,
+   "embed_bytes": 19323
+  },
+  "br_wood_dark": {
+   "width": 308,
+   "height": 308,
+   "real_m": [
+    1.2,
+    1.2
+   ],
+   "px_per_m": 256.7,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 106.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 11466,
+   "png_bytes": 73748,
+   "embed_bytes": 11466,
+   "seam": {
+    "x": 1.65,
+    "y": 0.74
+   }
+  },
+  "br_wood_grey": {
+   "width": 308,
+   "height": 308,
+   "real_m": [
+    1.2,
+    1.2
+   ],
+   "px_per_m": 256.7,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 106.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 24042,
+   "png_bytes": 149486,
+   "embed_bytes": 24042,
+   "seam": {
+    "x": 2.12,
+    "y": 1.45
+   }
+  },
+  "br_wood_light": {
+   "width": 308,
+   "height": 308,
+   "real_m": [
+    1.2,
+    1.2
+   ],
+   "px_per_m": 256.7,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 106.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 19930,
+   "png_bytes": 121604,
+   "embed_bytes": 19930,
+   "seam": {
+    "x": 3.37,
+    "y": 2.04
+   }
+  },
+  "br_wood_orng": {
+   "width": 256,
+   "height": 256,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 6245,
+   "png_bytes": 27574,
+   "embed_bytes": 6245,
+   "seam": {
+    "x": 1.67,
+    "y": 2.34
+   }
+  },
+  "br_wood_slat": {
+   "width": 512,
+   "height": 256,
+   "real_m": [
+    2.0,
+    1.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    256,
+    128
+   ],
+   "wad_px_per_m": 128.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 26571,
+   "png_bytes": 160378,
+   "embed_bytes": 26571,
+   "seam": {
+    "x": 0.09
+   }
+  },
+  "br_yard": {
+   "width": 1188,
+   "height": 1188,
+   "real_m": [
+    4.633,
+    4.633
+   ],
+   "px_per_m": 256.4,
+   "wad_size": [
+    256,
+    256
+   ],
+   "wad_px_per_m": 55.3,
+   "source_px_per_m": 262.1,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 292252,
+   "png_bytes": 2024172,
+   "embed_bytes": 292252,
+   "seam": {
+    "x": 0.15,
+    "y": 0.29
+   }
+  },
+  "br_yard_far": {
+   "width": 280,
+   "height": 360,
+   "real_m": [
+    2.2,
+    2.8
+   ],
+   "px_per_m": 127.9,
+   "wad_size": [
+    112,
+    144
+   ],
+   "wad_px_per_m": 51.2,
+   "source_px_per_m": 319.8,
+   "photo_coverage": 1.0,
+   "density_class": "far",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 33191,
+   "png_bytes": 192585,
+   "embed_bytes": 33191
+  },
+  "br_yardgraf": {
+   "width": 768,
+   "height": 256,
+   "real_m": [
+    3.0,
+    1.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    192,
+    64
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": 527.4,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 45033,
+   "png_bytes": 329601,
+   "embed_bytes": 45033
+  },
+  "br_yardpav": {
+   "width": 408,
+   "height": 408,
+   "real_m": [
+    1.6,
+    1.6
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 65347,
+   "png_bytes": 333997,
+   "embed_bytes": 65347,
+   "seam": {
+    "x": 0.51,
+    "y": 0.18
+   }
+  },
+  "br_yardroof": {
+   "width": 152,
+   "height": 152,
+   "real_m": [
+    1.2,
+    1.2
+   ],
+   "px_per_m": 126.7,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 53.3,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "far",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 4206,
+   "png_bytes": 5078,
+   "embed_bytes": 4206,
+   "seam": {
+    "x": 0.21,
+    "y": 0.05
+   }
+  },
+  "br_yardwall": {
+   "width": 616,
+   "height": 616,
+   "real_m": [
+    2.4,
+    2.4
+   ],
+   "px_per_m": 256.7,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 53.3,
+   "source_px_per_m": 582.6,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 50302,
+   "png_bytes": 445114,
+   "embed_bytes": 50302,
+   "seam": {
+    "x": 0.45,
+    "y": 1.14
+   }
+  },
+  "br_ybox_glass": {
+   "width": 204,
+   "height": 664,
+   "real_m": [
+    0.8,
+    2.6
+   ],
+   "px_per_m": 255.2,
+   "wad_size": [
+    32,
+    128
+   ],
+   "wad_px_per_m": 44.4,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 5215,
+   "png_bytes": 26521,
+   "embed_bytes": 5215,
+   "seam": {
+    "x": 5.44
+   }
+  },
+  "br_ybox_sign": {
+   "width": 384,
+   "height": 164,
+   "real_m": [
+    1.5,
+    0.64
+   ],
+   "px_per_m": 256.1,
+   "wad_size": [
+    96,
+    48
+   ],
+   "wad_px_per_m": 69.3,
+   "source_px_per_m": 462.9,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 11121,
+   "png_bytes": 89251,
+   "embed_bytes": 11121
+  },
+  "br_ybox_vinyl": {
+   "width": 360,
+   "height": 664,
+   "real_m": [
+    1.4,
+    2.6
+   ],
+   "px_per_m": 256.3,
+   "wad_size": [
+    112,
+    208
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": 867.5,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": false,
+   "used_in_map": true,
+   "est_bytes_jpeg_q85": 42221,
+   "png_bytes": 284356,
+   "embed_bytes": 42221
+  },
+  "{br_balust": {
+   "width": 308,
+   "height": 232,
+   "real_m": [
+    1.2,
+    0.9
+   ],
+   "px_per_m": 257.2,
+   "wad_size": [
+    128,
+    96
+   ],
+   "wad_px_per_m": 106.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "BLEND",
+   "soft_alpha_share": 0.381,
+   "alphaCutoff": null,
+   "alpha_kind": "drawn",
+   "png_bytes": 39466,
+   "embed_bytes": 39466,
+   "seam": {
+    "x": 0.55
+   }
+  },
+  "{br_balust_w": {
+   "width": 308,
+   "height": 232,
+   "real_m": [
+    1.2,
+    0.9
+   ],
+   "px_per_m": 257.2,
+   "wad_size": [
+    128,
+    96
+   ],
+   "wad_px_per_m": 106.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "BLEND",
+   "soft_alpha_share": 0.359,
+   "alphaCutoff": null,
+   "alpha_kind": "drawn",
+   "png_bytes": 35261,
+   "embed_bytes": 35261,
+   "seam": {
+    "x": 3.06
+   }
+  },
+  "{br_bar_stop": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    0.5,
+    0.5
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    32,
+    32
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.027,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 3314,
+   "embed_bytes": 3314
+  },
+  "{br_bchair_b": {
+   "width": 140,
+   "height": 216,
+   "real_m": [
+    0.55,
+    0.85
+   ],
+   "px_per_m": 254.3,
+   "wad_size": [
+    64,
+    96
+   ],
+   "wad_px_per_m": 114.6,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.146,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 10729,
+   "embed_bytes": 10729
+  },
+  "{br_bchair_g": {
+   "width": 140,
+   "height": 216,
+   "real_m": [
+    0.55,
+    0.85
+   ],
+   "px_per_m": 254.3,
+   "wad_size": [
+    64,
+    96
+   ],
+   "wad_px_per_m": 114.6,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.146,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 10751,
+   "embed_bytes": 10751
+  },
+  "{br_bchair_p": {
+   "width": 140,
+   "height": 216,
+   "real_m": [
+    0.55,
+    0.85
+   ],
+   "px_per_m": 254.3,
+   "wad_size": [
+    64,
+    96
+   ],
+   "wad_px_per_m": 114.6,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.146,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 10693,
+   "embed_bytes": 10693
+  },
+  "{br_cables": {
+   "width": 512,
+   "height": 128,
+   "real_m": [
+    4.0,
+    1.0
+   ],
+   "px_per_m": 128.0,
+   "wad_size": [
+    256,
+    64
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "far",
+   "tile": "x",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.229,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 61640,
+   "embed_bytes": 61640,
+   "seam": {
+    "x": 4.5
+   }
+  },
+  "{br_cagelamp": {
+   "width": 88,
+   "height": 180,
+   "real_m": [
+    0.35,
+    0.7
+   ],
+   "px_per_m": 254.3,
+   "wad_size": [
+    32,
+    64
+   ],
+   "wad_px_per_m": 91.4,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "BLEND",
+   "soft_alpha_share": 0.221,
+   "alphaCutoff": null,
+   "alpha_kind": "glow",
+   "png_bytes": 19119,
+   "embed_bytes": 19119
+  },
+  "{br_cassata": {
+   "width": 308,
+   "height": 76,
+   "real_m": [
+    1.2,
+    0.3
+   ],
+   "px_per_m": 255.0,
+   "wad_size": [
+    128,
+    32
+   ],
+   "wad_px_per_m": 106.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.082,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 22037,
+   "embed_bytes": 22037,
+   "seam": {
+    "x": 1.97
+   }
+  },
+  "{br_ceilfan": {
+   "width": 332,
+   "height": 332,
+   "real_m": [
+    1.3,
+    1.3
+   ],
+   "px_per_m": 255.4,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 49.2,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.068,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 95554,
+   "embed_bytes": 95554
+  },
+  "{br_chair": {
+   "width": 128,
+   "height": 256,
+   "real_m": [
+    0.5,
+    1.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    64,
+    128
+   ],
+   "wad_px_per_m": 128.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.236,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 29234,
+   "embed_bytes": 29234
+  },
+  "{br_crown": {
+   "width": 960,
+   "height": 960,
+   "real_m": [
+    5.0,
+    5.0
+   ],
+   "px_per_m": 192.0,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 25.6,
+   "source_px_per_m": 156.5,
+   "photo_coverage": 0.7,
+   "density_class": "mid",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.464,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "keyed",
+   "png_bytes": 2074543,
+   "embed_bytes": 2074543
+  },
+  "{br_crown2": {
+   "width": 960,
+   "height": 960,
+   "real_m": [
+    5.0,
+    5.0
+   ],
+   "px_per_m": 192.0,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 25.6,
+   "source_px_per_m": 156.5,
+   "photo_coverage": 0.7,
+   "density_class": "mid",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.462,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "keyed",
+   "png_bytes": 1942369,
+   "embed_bytes": 1942369
+  },
+  "{br_cypress": {
+   "width": 308,
+   "height": 1228,
+   "real_m": [
+    1.6,
+    6.4
+   ],
+   "px_per_m": 192.2,
+   "wad_size": [
+    32,
+    128
+   ],
+   "wad_px_per_m": 20.0,
+   "source_px_per_m": 265.9,
+   "photo_coverage": 1.0,
+   "density_class": "mid",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.18,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "keyed",
+   "png_bytes": 702813,
+   "embed_bytes": 702813
+  },
+  "{br_fan": {
+   "width": 180,
+   "height": 180,
+   "real_m": [
+    0.7,
+    0.7
+   ],
+   "px_per_m": 257.1,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 91.4,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.025,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 35963,
+   "embed_bytes": 35963
+  },
+  "{br_fchair": {
+   "width": 116,
+   "height": 216,
+   "real_m": [
+    0.45,
+    0.85
+   ],
+   "px_per_m": 255.9,
+   "wad_size": [
+    64,
+    96
+   ],
+   "wad_px_per_m": 126.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.179,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 12444,
+   "embed_bytes": 12444
+  },
+  "{br_fernwall": {
+   "width": 488,
+   "height": 664,
+   "real_m": [
+    1.9,
+    2.6
+   ],
+   "px_per_m": 256.1,
+   "wad_size": [
+    144,
+    192
+   ],
+   "wad_px_per_m": 74.8,
+   "source_px_per_m": 434.5,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.046,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "keyed",
+   "png_bytes": 782288,
+   "embed_bytes": 782288
+  },
+  "{br_festoon": {
+   "width": 1024,
+   "height": 128,
+   "real_m": [
+    4.0,
+    0.5
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    256,
+    32
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "BLEND",
+   "soft_alpha_share": 0.242,
+   "alphaCutoff": null,
+   "alpha_kind": "glow",
+   "png_bytes": 23587,
+   "embed_bytes": 23587,
+   "seam": {
+    "x": 0.0
+   }
+  },
+  "{br_festoon2": {
+   "width": 1024,
+   "height": 128,
+   "real_m": [
+    4.0,
+    0.5
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    256,
+    32
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "BLEND",
+   "soft_alpha_share": 0.23,
+   "alphaCutoff": null,
+   "alpha_kind": "glow",
+   "png_bytes": 18139,
+   "embed_bytes": 18139,
+   "seam": {
+    "x": 0.0
+   }
+  },
+  "{br_flowers": {
+   "width": 180,
+   "height": 128,
+   "real_m": [
+    0.7,
+    0.5
+   ],
+   "px_per_m": 256.6,
+   "wad_size": [
+    64,
+    48
+   ],
+   "wad_px_per_m": 93.7,
+   "source_px_per_m": 500.0,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.165,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "keyed",
+   "png_bytes": 54312,
+   "embed_bytes": 54312
+  },
+  "{br_flowers2": {
+   "width": 204,
+   "height": 140,
+   "real_m": [
+    0.8,
+    0.55
+   ],
+   "px_per_m": 254.8,
+   "wad_size": [
+    64,
+    48
+   ],
+   "wad_px_per_m": 83.6,
+   "source_px_per_m": 500.0,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.141,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "keyed",
+   "png_bytes": 69799,
+   "embed_bytes": 69799
+  },
+  "{br_globes": {
+   "width": 152,
+   "height": 152,
+   "real_m": [
+    0.6,
+    0.6
+   ],
+   "px_per_m": 253.3,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 106.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "BLEND",
+   "soft_alpha_share": 0.183,
+   "alphaCutoff": null,
+   "alpha_kind": "glow",
+   "png_bytes": 21512,
+   "embed_bytes": 21512
+  },
+  "{br_ivy": {
+   "width": 1016,
+   "height": 808,
+   "real_m": [
+    5.3,
+    4.2
+   ],
+   "px_per_m": 192.0,
+   "wad_size": [
+    256,
+    208
+   ],
+   "wad_px_per_m": 48.9,
+   "source_px_per_m": 189.6,
+   "photo_coverage": 1.0,
+   "density_class": "mid",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.294,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "keyed",
+   "png_bytes": 1694724,
+   "embed_bytes": 1694724
+  },
+  "{br_lantern_r": {
+   "width": 128,
+   "height": 224,
+   "real_m": [
+    0.45,
+    0.78
+   ],
+   "px_per_m": 285.8,
+   "wad_size": [
+    64,
+    112
+   ],
+   "wad_px_per_m": 142.9,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.037,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 33284,
+   "embed_bytes": 33284
+  },
+  "{br_lantern_w": {
+   "width": 128,
+   "height": 224,
+   "real_m": [
+    0.45,
+    0.78
+   ],
+   "px_per_m": 285.8,
+   "wad_size": [
+    64,
+    112
+   ],
+   "wad_px_per_m": 142.9,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.037,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 30345,
+   "embed_bytes": 30345
+  },
+  "{br_leaves": {
+   "width": 512,
+   "height": 512,
+   "real_m": [
+    2.0,
+    2.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "both",
+   "alpha": true,
+   "used_in_map": false,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.123,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 566515,
+   "embed_bytes": 566515,
+   "seam": {
+    "x": 0.79,
+    "y": 0.92
+   }
+  },
+  "{br_mintrail": {
+   "width": 512,
+   "height": 280,
+   "real_m": [
+    2.0,
+    1.1
+   ],
+   "px_per_m": 255.3,
+   "wad_size": [
+    128,
+    64
+   ],
+   "wad_px_per_m": 61.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.142,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 20937,
+   "embed_bytes": 20937,
+   "seam": {
+    "x": 0.0
+   }
+  },
+  "{br_moto": {
+   "width": 512,
+   "height": 280,
+   "real_m": [
+    2.0,
+    1.1
+   ],
+   "px_per_m": 255.3,
+   "wad_size": [
+    128,
+    64
+   ],
+   "wad_px_per_m": 61.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.042,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 79194,
+   "embed_bytes": 79194
+  },
+  "{br_moto_f": {
+   "width": 180,
+   "height": 280,
+   "real_m": [
+    0.7,
+    1.1
+   ],
+   "px_per_m": 255.8,
+   "wad_size": [
+    32,
+    64
+   ],
+   "wad_px_per_m": 51.6,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.108,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 21690,
+   "embed_bytes": 21690
+  },
+  "{br_ochairs": {
+   "width": 460,
+   "height": 216,
+   "real_m": [
+    1.8,
+    0.85
+   ],
+   "px_per_m": 254.8,
+   "wad_size": [
+    128,
+    64
+   ],
+   "wad_px_per_m": 73.2,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.104,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 19028,
+   "embed_bytes": 19028
+  },
+  "{br_oven": {
+   "width": 512,
+   "height": 460,
+   "real_m": [
+    2.0,
+    1.8
+   ],
+   "px_per_m": 255.8,
+   "wad_size": [
+    160,
+    144
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.008,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 92127,
+   "embed_bytes": 92127
+  },
+  "{br_palm": {
+   "width": 332,
+   "height": 384,
+   "real_m": [
+    1.3,
+    1.5
+   ],
+   "px_per_m": 255.7,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 91.7,
+   "source_px_per_m": 692.8,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.25,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "keyed",
+   "png_bytes": 300166,
+   "embed_bytes": 300166
+  },
+  "{br_pendant": {
+   "width": 128,
+   "height": 256,
+   "real_m": [
+    0.5,
+    1.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    32,
+    64
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "BLEND",
+   "soft_alpha_share": 0.2,
+   "alphaCutoff": null,
+   "alpha_kind": "glow",
+   "png_bytes": 16693,
+   "embed_bytes": 16693
+  },
+  "{br_pizzasign": {
+   "width": 152,
+   "height": 152,
+   "real_m": [
+    0.6,
+    0.6
+   ],
+   "px_per_m": 253.3,
+   "wad_size": [
+    64,
+    64
+   ],
+   "wad_px_per_m": 106.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.022,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 23189,
+   "embed_bytes": 23189
+  },
+  "{br_plants": {
+   "width": 460,
+   "height": 460,
+   "real_m": [
+    2.4,
+    2.4
+   ],
+   "px_per_m": 191.7,
+   "wad_size": [
+    224,
+    224
+   ],
+   "wad_px_per_m": 93.3,
+   "source_px_per_m": 577.1,
+   "photo_coverage": 0.89,
+   "density_class": "mid",
+   "tile": "x",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.443,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "keyed",
+   "png_bytes": 467994,
+   "embed_bytes": 467994,
+   "seam": {
+    "x": 0.38
+   }
+  },
+  "{br_plants2": {
+   "width": 576,
+   "height": 288,
+   "real_m": [
+    3.0,
+    1.5
+   ],
+   "px_per_m": 192.0,
+   "wad_size": [
+    256,
+    128
+   ],
+   "wad_px_per_m": 85.3,
+   "source_px_per_m": 616.0,
+   "photo_coverage": 1.0,
+   "density_class": "mid",
+   "tile": "x",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.184,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "keyed",
+   "png_bytes": 349245,
+   "embed_bytes": 349245,
+   "seam": {
+    "x": 0.8
+   }
+  },
+  "{br_pothos": {
+   "width": 408,
+   "height": 716,
+   "real_m": [
+    1.6,
+    2.8
+   ],
+   "px_per_m": 255.4,
+   "wad_size": [
+    128,
+    224
+   ],
+   "wad_px_per_m": 80.0,
+   "source_px_per_m": 368.6,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.23,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "keyed",
+   "png_bytes": 675114,
+   "embed_bytes": 675114,
+   "seam": {
+    "x": 1.12
+   }
+  },
+  "{br_pstool": {
+   "width": 96,
+   "height": 116,
+   "real_m": [
+    0.38,
+    0.46
+   ],
+   "px_per_m": 252.4,
+   "wad_size": [
+    32,
+    48
+   ],
+   "wad_px_per_m": 93.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.05,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 6966,
+   "embed_bytes": 6966
+  },
+  "{br_rail": {
+   "width": 308,
+   "height": 168,
+   "real_m": [
+    1.2,
+    0.65
+   ],
+   "px_per_m": 257.6,
+   "wad_size": [
+    128,
+    64
+   ],
+   "wad_px_per_m": 102.5,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "BLEND",
+   "soft_alpha_share": 0.338,
+   "alphaCutoff": null,
+   "alpha_kind": "drawn",
+   "png_bytes": 30339,
+   "embed_bytes": 30339,
+   "seam": {
+    "x": 0.88
+   }
+  },
+  "{br_redgate": {
+   "width": 512,
+   "height": 972,
+   "real_m": [
+    2.0,
+    3.8
+   ],
+   "px_per_m": 255.9,
+   "wad_size": [
+    128,
+    256
+   ],
+   "wad_px_per_m": 65.7,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.242,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 27473,
+   "embed_bytes": 27473
+  },
+  "{br_rustgate": {
+   "width": 332,
+   "height": 664,
+   "real_m": [
+    1.3,
+    2.6
+   ],
+   "px_per_m": 255.4,
+   "wad_size": [
+    64,
+    128
+   ],
+   "wad_px_per_m": 49.2,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": false,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.241,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 12821,
+   "embed_bytes": 12821
+  },
+  "{br_scheff": {
+   "width": 616,
+   "height": 1048,
+   "real_m": [
+    2.4,
+    4.1
+   ],
+   "px_per_m": 256.1,
+   "wad_size": [
+    128,
+    192
+   ],
+   "wad_px_per_m": 50.0,
+   "source_px_per_m": 272.0,
+   "photo_coverage": 1.0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.09,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "keyed",
+   "png_bytes": 1193420,
+   "embed_bytes": 1193420
+  },
+  "{br_site_a": {
+   "width": 616,
+   "height": 616,
+   "real_m": [
+    2.4,
+    2.4
+   ],
+   "px_per_m": 256.7,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 53.3,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.044,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 321322,
+   "embed_bytes": 321322
+  },
+  "{br_site_b": {
+   "width": 616,
+   "height": 616,
+   "real_m": [
+    2.4,
+    2.4
+   ],
+   "px_per_m": 256.7,
+   "wad_size": [
+    128,
+    128
+   ],
+   "wad_px_per_m": 53.3,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.04,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 303733,
+   "embed_bytes": 303733
+  },
+  "{br_stairlift": {
+   "width": 512,
+   "height": 256,
+   "real_m": [
+    2.0,
+    1.0
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    128,
+    64
+   ],
+   "wad_px_per_m": 64.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "x",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.131,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 12525,
+   "embed_bytes": 12525,
+   "seam": {
+    "x": 4.15
+   }
+  },
+  "{br_stool": {
+   "width": 128,
+   "height": 192,
+   "real_m": [
+    0.5,
+    0.75
+   ],
+   "px_per_m": 256.0,
+   "wad_size": [
+    64,
+    96
+   ],
+   "wad_px_per_m": 128.0,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.206,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 14359,
+   "embed_bytes": 14359
+  },
+  "{br_wchair": {
+   "width": 128,
+   "height": 216,
+   "real_m": [
+    0.5,
+    0.85
+   ],
+   "px_per_m": 255.1,
+   "wad_size": [
+    64,
+    96
+   ],
+   "wad_px_per_m": 120.2,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "MASK",
+   "soft_alpha_share": 0.191,
+   "alphaCutoff": 0.5,
+   "alpha_kind": "drawn",
+   "png_bytes": 8043,
+   "embed_bytes": 8043
+  },
+  "{br_yardgate": {
+   "width": 364,
+   "height": 744,
+   "real_m": [
+    1.42,
+    2.9
+   ],
+   "px_per_m": 256.4,
+   "wad_size": [
+    64,
+    128
+   ],
+   "wad_px_per_m": 44.6,
+   "source_px_per_m": null,
+   "photo_coverage": 0,
+   "density_class": "near",
+   "tile": "none",
+   "alpha": true,
+   "used_in_map": true,
+   "alphaMode": "BLEND",
+   "soft_alpha_share": 0.286,
+   "alphaCutoff": null,
+   "alpha_kind": "drawn",
+   "png_bytes": 11349,
+   "embed_bytes": 11349
+  }
+ },
+ "totals": {
+  "count": 341,
+  "alpha": 48,
+  "embed_bytes": 29499669,
+  "embed_mb": 28.13,
+  "embed_bytes_used_in_map": 28314669,
+  "embed_mb_used_in_map": 27.0,
+  "used_in_map": 317,
+  "png_mb": 115.57,
+  "megapixels": 108.8
+ },
+ "rules": {
+  "density_px_per_m": {
+   "near": 256,
+   "mid": 192,
+   "far": 128,
+   "vfar": 96
+  },
+  "classes": [
+   [
+    "vfar",
+    "^br_roof"
+   ],
+   [
+    "far",
+    "^br_plaster_[wesn]$|^br_jaffa_(plas|upper)$|^br_fac_(bay|win)$|^br_nb_|^br_op_|^br_park_fac$|^br_beam|^br_yard_far$|^br_p_orange$|^br_canopy|^br_louvre|^\\{br_cables|^br_yardroof$|^br_corrugated$|^_"
+   ],
+   [
+    "mid",
+    "^br_parapet|^\\{br_ivy$|^br_p_wall$|^br_lintel$|^br_graf_ybox$|^br_soffit|^br_ceil|^\\{br_crown|^\\{br_cypress|^\\{br_plants|^br_tederfm|^br_sg_"
+   ]
+  ],
+  "max_side": 2048,
+  "min_wad_factor": 2.0,
+  "src_headroom": 1.25,
+  "photo_dominant": 0.35,
+  "photo_mixed": 0.1,
+  "embed": "JPEG q85 for opaque (estimate), PNG for alpha",
+  "units_per_m": 48,
+  "graffiti_panels": "br_g_<stair>_<wall>: re-composed from the original photos by tools/textures/hires_graffiti.py; target 512 px/m, <= 1.25x the photo density of the panel's chunks, <= 2048 px per side, >= 240 px/m"
+ }
+}

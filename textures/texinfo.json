@@ -1,0 +1,5121 @@
+{
+ "units_per_m": 48,
+ "wad": "textures/teder.wad",
+ "textures": {
+  "br_tile_walk": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    1.6,
+    1.6
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "covered walkway / N passage floor (red-brown 20x20 tiles)"
+  },
+  "br_terrazzo": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    2.0,
+    2.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "inner corridor floor (granito terrazzo, white w/ black+red chips)"
+  },
+  "br_plaster_w": {
+   "width": 256,
+   "height": 256,
+   "real_m": [
+    6.4,
+    6.4
+   ],
+   "scale": [
+    1.2,
+    1.2
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "courtyard facade plain plaster, W wing (warm beige, soot streaks)"
+  },
+  "br_plaster_e": {
+   "width": 256,
+   "height": 256,
+   "real_m": [
+    6.4,
+    6.4
+   ],
+   "scale": [
+    1.2,
+    1.2
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "courtyard facade plain plaster, E wing (ochre-beige)"
+  },
+  "br_plaster_s": {
+   "width": 256,
+   "height": 256,
+   "real_m": [
+    6.4,
+    6.4
+   ],
+   "scale": [
+    1.2,
+    1.2
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "courtyard facade plain plaster, street wing courtyard face (lighter sand)"
+  },
+  "br_fac_bay": {
+   "width": 224,
+   "height": 224,
+   "real_m": [
+    3.95,
+    3.3
+   ],
+   "scale": [
+    0.8464,
+    0.7071
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "courtyard upper facade, 1 bay (3.95 m) x 1 storey (3.3 m): 2 windows, AC unit"
+  },
+  "br_fac_win": {
+   "width": 112,
+   "height": 224,
+   "real_m": [
+    1.975,
+    3.3
+   ],
+   "scale": [
+    0.8464,
+    0.7071
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "courtyard upper facade, half bay (1.975 m) x 1 storey: 1 window w/ roller-shutter box"
+  },
+  "br_jaffa_upper": {
+   "width": 224,
+   "height": 224,
+   "real_m": [
+    3.95,
+    3.3
+   ],
+   "scale": [
+    0.8464,
+    0.7071
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "Jaffa Rd facade 2F/3F: 1 bay x 1 storey, 2 punched windows + AC unit"
+  },
+  "br_jaffa_plas": {
+   "width": 256,
+   "height": 256,
+   "real_m": [
+    6.4,
+    6.4
+   ],
+   "scale": [
+    1.2,
+    1.2
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "Jaffa Rd facade plain plaster (ochre, sooty)"
+  },
+  "br_canopy_fas": {
+   "width": 256,
+   "height": 16,
+   "real_m": [
+    8.0,
+    0.5
+   ],
+   "scale": [
+    1.5,
+    1.5
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "Jaffa Rd street-canopy fascia (front edge, ~0.45 m)"
+  },
+  "br_lintel": {
+   "width": 256,
+   "height": 48,
+   "real_m": [
+    4.1,
+    0.75
+   ],
+   "scale": [
+    0.7687,
+    0.75
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "gate-passage lintel beam face / dark sign band above shopfronts (rust-brown stained concrete)"
+  },
+  "br_graf_ybox": {
+   "width": 512,
+   "height": 64,
+   "real_m": [
+    7.0,
+    0.875
+   ],
+   "scale": [
+    0.6562,
+    0.6562
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "gate lintel with the graffiti mural, street side"
+  },
+  "br_shutter": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    2.0,
+    2.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "shop roller shutter, galvanised (plain)"
+  },
+  "br_shutter_g1": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    2.0,
+    2.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "shop roller shutter with a green graffiti piece"
+  },
+  "br_shutter_g2": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    2.0,
+    2.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "shop roller shutter with tags/stickers (courtyard/Jaffa)"
+  },
+  "br_gate": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    2.0,
+    2.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "courtyard gate leaves, dark maroon/aubergine ribbed steel"
+  },
+  "br_sign_romano": {
+   "width": 256,
+   "height": 192,
+   "real_m": [
+    1.6,
+    1.2
+   ],
+   "scale": [
+    0.3,
+    0.3
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "black sign board in the gate passage: Romano sign, Pizza Teder disc, sandwich menu, no-parking sign"
+  },
+  "br_posters1": {
+   "width": 256,
+   "height": 192,
+   "real_m": [
+    2.2,
+    1.65
+   ],
+   "scale": [
+    0.4125,
+    0.4125
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "stair-hall wall: framed Egyptian film poster + white cabinet on sage-green paint over marble dado"
+  },
+  "br_posters2": {
+   "width": 128,
+   "height": 160,
+   "real_m": [
+    1.0,
+    1.25
+   ],
+   "scale": [
+    0.375,
+    0.375
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "poster-covered door/wall (gig posters, stickers)"
+  },
+  "br_tederfm": {
+   "width": 512,
+   "height": 64,
+   "real_m": [
+    4.0,
+    0.5
+   ],
+   "scale": [
+    0.375,
+    0.375
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "WWW.TEDER.FM sign band over N colonnade bay (day: black, white letters)"
+  },
+  "br_tederfm_lit": {
+   "width": 512,
+   "height": 64,
+   "real_m": [
+    4.0,
+    0.5
+   ],
+   "scale": [
+    0.375,
+    0.375
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "WWW.TEDER.FM sign, night (pink-red lit letters) - use as texlight"
+  },
+  "{br_lantern_r": {
+   "width": 64,
+   "height": 112,
+   "real_m": [
+    0.45,
+    0.78
+   ],
+   "scale": [
+    0.3375,
+    0.3343
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "Jazz Kissa red paper lantern (card / box sides)"
+  },
+  "{br_lantern_w": {
+   "width": 64,
+   "height": 112,
+   "real_m": [
+    0.45,
+    0.78
+   ],
+   "scale": [
+    0.3375,
+    0.3343
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "Jazz Kissa white paper lantern"
+  },
+  "{br_cassata": {
+   "width": 128,
+   "height": 32,
+   "real_m": [
+    1.2,
+    0.3
+   ],
+   "scale": [
+    0.45,
+    0.45
+   ],
+   "tile": "x",
+   "alpha": true,
+   "surface": "Cassata cart awning valance (white canvas, green scalloped edge)"
+  },
+  "br_colbase_r": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "column base near Teder bar, terracotta-red paint"
+  },
+  "br_col1": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "scale": [
+    0.375,
+    0.375
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "gallery-level column, grey granite-chip render"
+  },
+  "br_beam": {
+   "width": 128,
+   "height": 32,
+   "real_m": [
+    2.0,
+    0.5
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "steel beams across courtyard (light-grey painted), also E-wing rail"
+  },
+  "br_rust": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "rusty steel (old canopy brackets E wing, misc)"
+  },
+  "br_louvre": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "W-wing louvred aluminium awning cassette (grey slats), underside/top"
+  },
+  "br_paint_blue": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "blue-painted metal edge rail / blue-grey cornice band"
+  },
+  "br_parapet": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    3.2,
+    3.2
+   ],
+   "scale": [
+    1.2,
+    1.2
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "gallery parapet concrete upstand + slab-edge fascia (cream)"
+  },
+  "{br_rail": {
+   "width": 128,
+   "height": 64,
+   "real_m": [
+    1.2,
+    0.65
+   ],
+   "scale": [
+    0.45,
+    0.4875
+   ],
+   "tile": "x",
+   "alpha": true,
+   "surface": "gallery railing (white/grey steel, vertical bars) - on 2u brush/func_wall rendermode 4"
+  },
+  "{br_balust": {
+   "width": 128,
+   "height": 96,
+   "real_m": [
+    1.2,
+    0.9
+   ],
+   "scale": [
+    0.45,
+    0.45
+   ],
+   "tile": "x",
+   "alpha": true,
+   "surface": "stair balustrade: wrought-iron bars pinched into elongated oval loops, timber top rail"
+  },
+  "{br_plants": {
+   "width": 224,
+   "height": 224,
+   "real_m": [
+    2.4,
+    2.4
+   ],
+   "scale": [
+    0.5143,
+    0.5143
+   ],
+   "tile": "x",
+   "alpha": true,
+   "surface": "cascading plants / hanging vine card (gallery parapet, planters)"
+  },
+  "{br_plants2": {
+   "width": 256,
+   "height": 128,
+   "real_m": [
+    3.0,
+    1.5
+   ],
+   "scale": [
+    0.5625,
+    0.5625
+   ],
+   "tile": "x",
+   "alpha": true,
+   "surface": "dense planter greenery on gallery rail (troughs, ferns, pothos)"
+  },
+  "{br_leaves": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    2.0,
+    2.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": true,
+   "surface": "tree foliage card (park trees, courtyard ficus/schefflera)"
+  },
+  "br_bark": {
+   "width": 64,
+   "height": 128,
+   "real_m": [
+    0.6,
+    1.2
+   ],
+   "scale": [
+    0.45,
+    0.45
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "tree trunk bark"
+  },
+  "br_stair_paint": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    3.2,
+    3.2
+   ],
+   "scale": [
+    1.2,
+    1.2
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "stair-hall wall above dado: pale grey-blue paint peeling to cream"
+  },
+  "br_road": {
+   "width": 256,
+   "height": 256,
+   "real_m": [
+    4.0,
+    4.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "street asphalt (Derech Yafo, Simtat), dark"
+  },
+  "br_road_y": {
+   "width": 256,
+   "height": 256,
+   "real_m": [
+    4.0,
+    4.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "street asphalt with double yellow centre line (along U, centred)"
+  },
+  "br_kerb_rw": {
+   "width": 128,
+   "height": 32,
+   "real_m": [
+    2.0,
+    0.5
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "street kerb painted red/white (face + top), 1 m segments"
+  },
+  "br_kerb": {
+   "width": 64,
+   "height": 32,
+   "real_m": [
+    1.0,
+    0.5
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "concrete kerb / step edge / arcade kerb (grey)"
+  },
+  "br_kerb_dark": {
+   "width": 64,
+   "height": 32,
+   "real_m": [
+    1.0,
+    0.5
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "dark stone kerb along courtyard void edge (arcade +0.1-0.15 m)"
+  },
+  "br_grass": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    2.0,
+    2.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "park lawn (Park HaMesila)"
+  },
+  "br_roof": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    3.2,
+    3.2
+   ],
+   "scale": [
+    1.2,
+    1.2
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "flat roofs (grey bitumen / whitewash, patched)"
+  },
+  "br_wood_dark": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    1.2,
+    1.2
+   ],
+   "scale": [
+    0.45,
+    0.45
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "dark-stained wooden planter boxes / bench boxes (courtyard)"
+  },
+  "br_wood_light": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    1.2,
+    1.2
+   ],
+   "scale": [
+    0.45,
+    0.45
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "light timber: picnic-table tops, benches, counter ledges"
+  },
+  "br_wood_slat": {
+   "width": 256,
+   "height": 128,
+   "real_m": [
+    2.0,
+    1.0
+   ],
+   "scale": [
+    0.375,
+    0.375
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "weathered slatted wood w/ red graffiti (round planter bench)"
+  },
+  "br_metal_blk": {
+   "width": 32,
+   "height": 32,
+   "real_m": [
+    0.5,
+    0.5
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "black steel (table frames, stools, speaker boxes, gate frames)"
+  },
+  "br_ac": {
+   "width": 64,
+   "height": 48,
+   "real_m": [
+    0.8,
+    0.6
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "split AC outdoor unit (front) - for prop boxes on facades"
+  },
+  "br_park_fac": {
+   "width": 384,
+   "height": 144,
+   "real_m": [
+    7.4,
+    2.8
+   ],
+   "scale": [
+    0.925,
+    0.9333
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "park-side (N) facade storey: barred windows, AC units, ivy on stained render"
+  },
+  "br_plaster_n": {
+   "width": 256,
+   "height": 256,
+   "real_m": [
+    6.4,
+    6.4
+   ],
+   "scale": [
+    1.2,
+    1.2
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "park-side (N) facade plain plaster (darker, stained)"
+  },
+  "br_nb_white": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    3.95,
+    3.3
+   ],
+   "scale": [
+    1.4813,
+    1.2375
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "neighbour building facade, white renovated render w/ windows (backdrops)"
+  },
+  "br_nb_ochre": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    3.95,
+    3.3
+   ],
+   "scale": [
+    1.4813,
+    1.2375
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "neighbour building facade, ochre render w/ windows + AC units (backdrops, Jaffa Rd neighbours)"
+  },
+  "br_shop_saffe": {
+   "width": 256,
+   "height": 160,
+   "real_m": [
+    3.6,
+    2.25
+   ],
+   "scale": [
+    0.675,
+    0.675
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "glazed shop front in a black steel frame: door with fanlight + big window (W arcade, site 060)"
+  },
+  "br_shopglass": {
+   "width": 128,
+   "height": 160,
+   "real_m": [
+    0.85,
+    1.06
+   ],
+   "scale": [
+    0.3187,
+    0.318
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "lit glass display cabinet: timber niches with record covers, figurines, a toy record player (Nuweiba, site 057)"
+  },
+  "br_window_dk": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "generic dark window pane w/ aluminium frame (unlit glazing, upper floors)"
+  },
+  "br_win_bars": {
+   "width": 64,
+   "height": 128,
+   "real_m": [
+    1.0,
+    2.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "tall barred window (Romano terrace / park side): dark glass + black steel bars"
+  },
+  "br_drain": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    0.6,
+    0.6
+   ],
+   "scale": [
+    0.45,
+    0.45
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "drain grate / manhole cover on courtyard centre line"
+  },
+  "br_mesh": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    0.905,
+    0.905
+   ],
+   "scale": [
+    0.3394,
+    0.3394
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "steel mesh transom grille above arcade shopfronts / mesh shutters"
+  },
+  "br_shop_jaffa": {
+   "width": 128,
+   "height": 96,
+   "real_m": [
+    4.0,
+    3.0
+   ],
+   "scale": [
+    1.5,
+    1.5
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "Jaffa Rd shopfront (glazing w/ display, stone band above, poster pier)"
+  },
+  "br_exit": {
+   "width": 64,
+   "height": 32,
+   "real_m": [
+    0.4,
+    0.2
+   ],
+   "scale": [
+    0.3,
+    0.3
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "green exit lightbox '\u05d9\u05e6\u05d9\u05d0\u05d4' (texlight)"
+  },
+  "br_bulb": {
+   "width": 16,
+   "height": 16,
+   "real_m": [
+    0.1,
+    0.1
+   ],
+   "scale": [
+    0.3,
+    0.3
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "festoon bulb / lamp glass (texlight, warm 2200-2700K)"
+  },
+  "br_fluor": {
+   "width": 64,
+   "height": 16,
+   "real_m": [
+    1.2,
+    0.1
+   ],
+   "scale": [
+    0.9,
+    0.3
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "fluorescent tube batten (canopy / gate passage, texlight cool white)"
+  },
+  "br_cable": {
+   "width": 16,
+   "height": 16,
+   "real_m": [
+    0.1,
+    0.1
+   ],
+   "scale": [
+    0.3,
+    0.3
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "black cable / wire (festoon strings, 1u func_illusionary strips)"
+  },
+  "{br_festoon": {
+   "width": 256,
+   "height": 32,
+   "real_m": [
+    4.0,
+    0.5
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "x",
+   "alpha": true,
+   "surface": "festoon string: black cable + warm globe bulbs every 1 m (alpha card, func_illusionary)"
+  },
+  "{br_crown": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    5.0,
+    5.0
+   ],
+   "scale": [
+    1.875,
+    1.875
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "broadleaf tree crown billboard (park trees)"
+  },
+  "{br_crown2": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    5.0,
+    5.0
+   ],
+   "scale": [
+    1.875,
+    1.875
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "broadleaf tree crown billboard, denser/darker variant"
+  },
+  "{br_cypress": {
+   "width": 32,
+   "height": 128,
+   "real_m": [
+    1.6,
+    6.4
+   ],
+   "scale": [
+    2.4,
+    2.4
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "cypress crown billboard (tall narrow)"
+  },
+  "{br_chair": {
+   "width": 64,
+   "height": 128,
+   "real_m": [
+    0.5,
+    1.0
+   ],
+   "scale": [
+    0.375,
+    0.375
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "bentwood bistro chair silhouette (Romano / bars, photos 44/45)"
+  },
+  "br_hifi": {
+   "width": 256,
+   "height": 112,
+   "real_m": [
+    3.6,
+    1.5
+   ],
+   "scale": [
+    0.675,
+    0.6429
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "Romano hi-fi wall: timber cabinet, two monitor speakers, lit niche with records, amp shelf (site 154 + 055)"
+  },
+  "br_djfront": {
+   "width": 256,
+   "height": 64,
+   "real_m": [
+    2.4,
+    0.6
+   ],
+   "scale": [
+    0.45,
+    0.45
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "DJ booth front: vertical red-brown timber slats (Romano booth, site 153 / 154)"
+  },
+  "br_djtop": {
+   "width": 128,
+   "height": 64,
+   "real_m": [
+    1.6,
+    0.8
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "DJ booth top from above: two turntables + mixer on a dark timber top"
+  },
+  "br_speaker": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    0.6,
+    0.5
+   ],
+   "scale": [
+    0.45,
+    0.375
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "PA speaker front: black box, horn over a woofer (W arcade column, site 069)"
+  },
+  "br_speaker_t": {
+   "width": 64,
+   "height": 112,
+   "real_m": [
+    0.6,
+    1.05
+   ],
+   "scale": [
+    0.45,
+    0.45
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "tall vintage speaker: plywood woofer cabinet with a horn box on top (Nuweiba hi-fi wall, site 055)"
+  },
+  "br_poster_ar": {
+   "width": 128,
+   "height": 112,
+   "real_m": [
+    0.9,
+    0.8
+   ],
+   "scale": [
+    0.3375,
+    0.3429
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "framed film poster on the Romano north wall (site 156)"
+  },
+  "br_backbar": {
+   "width": 256,
+   "height": 112,
+   "real_m": [
+    3.4,
+    1.5
+   ],
+   "scale": [
+    0.6375,
+    0.6429
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "back-bar shelves: bottles + records (Nuweiba 056), wine glasses (Romano bar 156), LP shelves with a tube amp (Nuweiba 055)"
+  },
+  "br_records": {
+   "width": 128,
+   "height": 64,
+   "real_m": [
+    1.5,
+    0.6
+   ],
+   "scale": [
+    0.5625,
+    0.45
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "shelf of vinyl record spines (photo 46)"
+  },
+  "br_vinylwall": {
+   "width": 64,
+   "height": 112,
+   "real_m": [
+    0.7,
+    1.2
+   ],
+   "scale": [
+    0.525,
+    0.5143
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "record covers on timber boards with ledges (covers of the Nuweiba display, site 057)"
+  },
+  "br_pegboard": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    0.6,
+    0.6
+   ],
+   "scale": [
+    0.45,
+    0.45
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "perforated acoustic board, pale cream (Teder radio booth walls, site 045)"
+  },
+  "br_studio": {
+   "width": 256,
+   "height": 176,
+   "real_m": [
+    3.0,
+    2.0
+   ],
+   "scale": [
+    0.5625,
+    0.5455
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "Teder radio booth front: cream wall, studio window (perforated walls, speaker, decks), posters, bench cushion (site 045)"
+  },
+  "br_velvet": {
+   "width": 32,
+   "height": 32,
+   "real_m": [
+    0.4,
+    0.4
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "rust velvet upholstery (Romano bar stools, photo 44)"
+  },
+  "br_steel": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    0.8,
+    0.8
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "brushed stainless steel (kitchen counters, fridges)"
+  },
+  "br_counter_top": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    0.8,
+    0.8
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "dark speckled granite bar top (Romano, photo 44)"
+  },
+  "br_menu": {
+   "width": 128,
+   "height": 96,
+   "real_m": [
+    1.2,
+    0.9
+   ],
+   "scale": [
+    0.45,
+    0.45
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "chalk menu board (Teder pizza / bar)"
+  },
+  "br_boxes": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    0.8,
+    0.8
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "stacked cardboard boxes / stock (shops, back rooms)"
+  },
+  "br_clothes": {
+   "width": 128,
+   "height": 64,
+   "real_m": [
+    1.6,
+    0.8
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "clothes rack / shelf of folded garments (Jaffa shops, photo 38/26)"
+  },
+  "{br_stool": {
+   "width": 64,
+   "height": 96,
+   "real_m": [
+    0.5,
+    0.75
+   ],
+   "scale": [
+    0.375,
+    0.375
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "bar stool silhouette: velvet seat, chrome pole, foot ring (Romano, photo 44)"
+  },
+  "{br_pendant": {
+   "width": 32,
+   "height": 64,
+   "real_m": [
+    0.5,
+    1.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "pendant lamp: cord, black cone shade, warm bulb (photos 43-45)"
+  },
+  "br_colfull_r": {
+   "width": 64,
+   "height": 128,
+   "real_m": [
+    1.0,
+    3.83
+   ],
+   "scale": [
+    0.75,
+    1.4363
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "GF column by the Teder bar: terracotta base (lower 1.2 m) + cream shaft"
+  },
+  "br_site_a": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    0.7,
+    0.7
+   ],
+   "scale": [
+    0.525,
+    0.525
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "bomb site A marker board (blade signs on columns, wall boards)"
+  },
+  "{br_site_a": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    2.4,
+    2.4
+   ],
+   "scale": [
+    0.9,
+    0.9
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "bomb site A floor marking: red paint ring + letter (alpha)"
+  },
+  "br_site_b": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    0.7,
+    0.7
+   ],
+   "scale": [
+    0.525,
+    0.525
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "bomb site B marker board (blade signs on columns, wall boards)"
+  },
+  "{br_site_b": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    2.4,
+    2.4
+   ],
+   "scale": [
+    0.9,
+    0.9
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "bomb site B floor marking: red paint ring + letter (alpha)"
+  },
+  "br_dir_a_r": {
+   "width": 128,
+   "height": 64,
+   "real_m": [
+    1.2,
+    0.6
+   ],
+   "scale": [
+    0.45,
+    0.45
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "direction board: bomb site A, arrow right"
+  },
+  "br_dir_a_l": {
+   "width": 128,
+   "height": 64,
+   "real_m": [
+    1.2,
+    0.6
+   ],
+   "scale": [
+    0.45,
+    0.45
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "direction board: bomb site A, arrow left"
+  },
+  "br_dir_b_r": {
+   "width": 128,
+   "height": 64,
+   "real_m": [
+    1.2,
+    0.6
+   ],
+   "scale": [
+    0.45,
+    0.45
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "direction board: bomb site B, arrow right"
+  },
+  "br_dir_b_l": {
+   "width": 128,
+   "height": 64,
+   "real_m": [
+    1.2,
+    0.6
+   ],
+   "scale": [
+    0.45,
+    0.45
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "direction board: bomb site B, arrow left"
+  },
+  "br_dir_bu_r": {
+   "width": 128,
+   "height": 64,
+   "real_m": [
+    1.2,
+    0.6
+   ],
+   "scale": [
+    0.45,
+    0.45
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "direction board: bomb site B (upstairs), arrow right"
+  },
+  "br_dir_bu_l": {
+   "width": 128,
+   "height": 64,
+   "real_m": [
+    1.2,
+    0.6
+   ],
+   "scale": [
+    0.45,
+    0.45
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "direction board: bomb site B (upstairs), arrow left"
+  },
+  "{br_oven": {
+   "width": 160,
+   "height": 144,
+   "real_m": [
+    2.0,
+    1.8
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "pizza oven front, copper tiles; the arched mouth is TRANSPARENT (real cavity + fire behind)"
+  },
+  "br_oven_in": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    0.8,
+    0.8
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "pizza oven interior: sooty fire brick"
+  },
+  "{br_pothos": {
+   "width": 128,
+   "height": 224,
+   "real_m": [
+    1.6,
+    2.8
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "x",
+   "alpha": true,
+   "surface": "long pothos curtain hanging from the gallery slab edge (alpha)"
+  },
+  "{br_palm": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    1.3,
+    1.5
+   ],
+   "scale": [
+    0.4875,
+    0.5625
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "potted palm / bamboo-palm fronds (alpha), pot is a separate box"
+  },
+  "{br_festoon2": {
+   "width": 256,
+   "height": 32,
+   "real_m": [
+    4.0,
+    0.5
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "x",
+   "alpha": true,
+   "surface": "festoon string along the gallery edge: bulbs every 0.5 m (alpha)"
+  },
+  "{br_bchair_b": {
+   "width": 64,
+   "height": 96,
+   "real_m": [
+    0.55,
+    0.85
+   ],
+   "scale": [
+    0.4125,
+    0.425
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "folding aluminium beach chair, striped fabric (courtyard, video t273/t300)"
+  },
+  "{br_bchair_p": {
+   "width": 64,
+   "height": 96,
+   "real_m": [
+    0.55,
+    0.85
+   ],
+   "scale": [
+    0.4125,
+    0.425
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "folding aluminium beach chair, striped fabric (courtyard, video t273/t300)"
+  },
+  "{br_bchair_g": {
+   "width": 64,
+   "height": 96,
+   "real_m": [
+    0.55,
+    0.85
+   ],
+   "scale": [
+    0.4125,
+    0.425
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "folding aluminium beach chair, striped fabric (courtyard, video t273/t300)"
+  },
+  "{br_pstool": {
+   "width": 32,
+   "height": 48,
+   "real_m": [
+    0.38,
+    0.46
+   ],
+   "scale": [
+    0.57,
+    0.46
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "navy plastic stool (courtyard, video t405/t417)"
+  },
+  "{br_wchair": {
+   "width": 64,
+   "height": 96,
+   "real_m": [
+    0.5,
+    0.85
+   ],
+   "scale": [
+    0.375,
+    0.425
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "white plastic chair (courtyard, video t273)"
+  },
+  "br_gingham": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    0.5,
+    0.5
+   ],
+   "scale": [
+    0.375,
+    0.375
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "red/white gingham tablecloth (DJ tables, video t273/t411)"
+  },
+  "br_rug_pink": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    2.0,
+    2.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "mauve patterned outdoor rug (nested diamonds)"
+  },
+  "br_rug_white": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "off-white outdoor rug (video t273/t411)"
+  },
+  "br_cushion": {
+   "width": 32,
+   "height": 32,
+   "real_m": [
+    0.5,
+    0.5
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "black leatherette seat cushions (bleacher, video t417)"
+  },
+  "br_paint_green": {
+   "width": 32,
+   "height": 32,
+   "real_m": [
+    0.5,
+    0.5
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "dark green painted steel (bleacher frame, video t420)"
+  },
+  "br_cargo": {
+   "width": 128,
+   "height": 64,
+   "real_m": [
+    1.6,
+    0.8
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "red neon 'Cargo' sign on a dark shop transom (E arcade, video t273)"
+  },
+  "{br_fan": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    0.7,
+    0.7
+   ],
+   "scale": [
+    0.525,
+    0.525
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "black industrial wall fan on a column (video t258/t405/t420)"
+  },
+  "br_boxfan": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    0.75,
+    0.75
+   ],
+   "scale": [
+    0.5625,
+    0.5625
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "square box fan hanging from the N gallery fascia (video t417)"
+  },
+  "br_heater": {
+   "width": 32,
+   "height": 64,
+   "real_m": [
+    0.22,
+    0.7
+   ],
+   "scale": [
+    0.33,
+    0.525
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "black infrared patio heater panel on a column (video t420)"
+  },
+  "br_redpaint": {
+   "width": 32,
+   "height": 32,
+   "real_m": [
+    0.5,
+    0.5
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "red painted steel: fire standpipes, fire cabinet sides (video t300/t312)"
+  },
+  "br_firebox": {
+   "width": 64,
+   "height": 96,
+   "real_m": [
+    0.9,
+    1.4
+   ],
+   "scale": [
+    0.675,
+    0.7
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "red fire-hose cabinets (two stacked boxes) with stickers and tags"
+  },
+  "br_dumpster": {
+   "width": 64,
+   "height": 48,
+   "real_m": [
+    1.8,
+    1.3
+   ],
+   "scale": [
+    1.35,
+    1.3
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "green 1100 l dumpster (front/sides)"
+  },
+  "br_dumpster_t": {
+   "width": 32,
+   "height": 32,
+   "real_m": [
+    0.6,
+    0.6
+   ],
+   "scale": [
+    0.9,
+    0.9
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "green dumpster lid"
+  },
+  "{br_redgate": {
+   "width": 128,
+   "height": 256,
+   "real_m": [
+    2.0,
+    3.8
+   ],
+   "scale": [
+    0.75,
+    0.7125
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "red barred courtyard gate leaf with no-entry sign (alpha, video t312/t361)"
+  },
+  "br_wleaf": {
+   "width": 64,
+   "height": 128,
+   "real_m": [
+    2.0,
+    3.8
+   ],
+   "scale": [
+    1.5,
+    1.425
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "white painted steel gate leaf, folded open (courtyard side, video t312)"
+  },
+  "br_peddoor": {
+   "width": 48,
+   "height": 96,
+   "real_m": [
+    1.0,
+    2.2
+   ],
+   "scale": [
+    1.0,
+    1.1
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "pedestrian side door in the gate pier, open to the street (video t312)"
+  },
+  "{br_pizzasign": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    0.6,
+    0.6
+   ],
+   "scale": [
+    0.45,
+    0.45
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "round hanging 'PIZZA TEDER' sign (alpha, video t255/t426)"
+  },
+  "{br_globes": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    0.6,
+    0.6
+   ],
+   "scale": [
+    0.45,
+    0.45
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "cluster of 3 amber globe pendant lamps (N passage vine canopy, video t249/t426)"
+  },
+  "br_tarp": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    2.0,
+    2.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "white tarp hung on the E wall of the north passage (video t252/t426)"
+  },
+  "{br_cables": {
+   "width": 256,
+   "height": 64,
+   "real_m": [
+    4.0,
+    1.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "x",
+   "alpha": true,
+   "surface": "bundle of AC pipes / cables strung along the park facade (alpha, video t243)"
+  },
+  "br_corrugated": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "corrugated sheet roof of the Jazz Kissa terrace awning (video t228)"
+  },
+  "{br_flowers": {
+   "width": 64,
+   "height": 48,
+   "real_m": [
+    0.7,
+    0.5
+   ],
+   "scale": [
+    0.525,
+    0.5
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "bunch of white-and-green foliage with small white blossoms in a bucket (flower market card)"
+  },
+  "{br_flowers2": {
+   "width": 64,
+   "height": 48,
+   "real_m": [
+    0.8,
+    0.55
+   ],
+   "scale": [
+    0.6,
+    0.55
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "mixed bunch: fern-like foliage with orange pointed blooms (flower market card)"
+  },
+  "br_produce": {
+   "width": 128,
+   "height": 64,
+   "real_m": [
+    1.8,
+    0.75
+   ],
+   "scale": [
+    0.675,
+    0.5625
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "market table top seen from above: crates of fruit and vegetables"
+  },
+  "br_gingham_b": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    0.5,
+    0.5
+   ],
+   "scale": [
+    0.375,
+    0.375
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "blue/white checked tablecloth (market tables, video t288/t396)"
+  },
+  "br_price40": {
+   "width": 32,
+   "height": 32,
+   "real_m": [
+    0.25,
+    0.22
+   ],
+   "scale": [
+    0.375,
+    0.33
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "hand-written price card 40 (flower buckets, video t309)"
+  },
+  "br_price50": {
+   "width": 32,
+   "height": 32,
+   "real_m": [
+    0.25,
+    0.22
+   ],
+   "scale": [
+    0.375,
+    0.33
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "hand-written price card 50 (flower buckets, video t309)"
+  },
+  "br_price70": {
+   "width": 32,
+   "height": 32,
+   "real_m": [
+    0.25,
+    0.22
+   ],
+   "scale": [
+    0.375,
+    0.33
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "hand-written price card 70 (flower buckets, video t309)"
+  },
+  "{br_moto": {
+   "width": 128,
+   "height": 64,
+   "real_m": [
+    2.0,
+    1.1
+   ],
+   "scale": [
+    0.75,
+    0.825
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "black naked motorcycle, side view (S end, video t309/t381)"
+  },
+  "{br_moto_f": {
+   "width": 32,
+   "height": 64,
+   "real_m": [
+    0.7,
+    1.1
+   ],
+   "scale": [
+    1.05,
+    0.825
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "motorcycle seen from the front (crossed card)"
+  },
+  "br_fridge": {
+   "width": 32,
+   "height": 64,
+   "real_m": [
+    0.6,
+    1.6
+   ],
+   "scale": [
+    0.9,
+    1.2
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "white fridge with handle (S end, video t309)"
+  },
+  "br_desk": {
+   "width": 32,
+   "height": 32,
+   "real_m": [
+    0.6,
+    0.6
+   ],
+   "scale": [
+    0.9,
+    0.9
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "orange-brown laminate desk (S end, video t309)"
+  },
+  "br_crates": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    0.45,
+    0.32
+   ],
+   "scale": [
+    0.3375,
+    0.24
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "stacked black plastic crates (courtyard, video t285)"
+  },
+  "br_sf_clothes": {
+   "width": 256,
+   "height": 224,
+   "real_m": [
+    3.4,
+    3.0
+   ],
+   "scale": [
+    0.6375,
+    0.6429
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "arcade shop: clothing store glazing, trousers + shirts on racks (own video 1 t65)"
+  },
+  "br_sf_records": {
+   "width": 256,
+   "height": 224,
+   "real_m": [
+    3.4,
+    3.0
+   ],
+   "scale": [
+    0.6375,
+    0.6429
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "arcade shop: record store glazing, LP shelves, hi-fi, bar (site 055, Nuweiba)"
+  },
+  "br_sf_cafe": {
+   "width": 256,
+   "height": 224,
+   "real_m": [
+    3.4,
+    3.0
+   ],
+   "scale": [
+    0.6375,
+    0.6429
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "arcade shop / corridor: lit bar-cafe glazing, counter + stools + bottle shelves (site 056)"
+  },
+  "br_sf_dark": {
+   "width": 256,
+   "height": 224,
+   "real_m": [
+    3.4,
+    3.0
+   ],
+   "scale": [
+    0.6375,
+    0.6429
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "arcade shop: dark glazing with a notice, glass doors, black frame (own video 1 t63.5)"
+  },
+  "br_sf_store": {
+   "width": 256,
+   "height": 224,
+   "real_m": [
+    3.4,
+    3.0
+   ],
+   "scale": [
+    0.6375,
+    0.6429
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "W corridor shop: storage behind glass, machinery + cardboard boxes (site 018)"
+  },
+  "br_sign_kobi": {
+   "width": 256,
+   "height": 48,
+   "real_m": [
+    3.2,
+    0.6
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "red fascia sign 'Ahim Kobi' (E arcade, video2 t56/t64)"
+  },
+  "br_sign_barak": {
+   "width": 256,
+   "height": 48,
+   "real_m": [
+    3.2,
+    0.6
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "beige fascia sign 'Barak' (video1 t279)"
+  },
+  "br_sign_odfim": {
+   "width": 256,
+   "height": 48,
+   "real_m": [
+    3.2,
+    0.6
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "beige/yellow sign 'odfim' surplus textiles (video2 t38)"
+  },
+  "br_sign_tak": {
+   "width": 256,
+   "height": 48,
+   "real_m": [
+    3.2,
+    0.6
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "black fascia sign with white lettering"
+  },
+  "br_sign_mitpara": {
+   "width": 256,
+   "height": 48,
+   "real_m": [
+    3.2,
+    0.6
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "blue fascia sign 'mitpara' (sewing)"
+  },
+  "br_sign_vinyl": {
+   "width": 256,
+   "height": 48,
+   "real_m": [
+    3.2,
+    0.6
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "black sign 'records' over the record store"
+  },
+  "br_sf_triumph": {
+   "width": 256,
+   "height": 224,
+   "real_m": [
+    3.0,
+    2.6
+   ],
+   "scale": [
+    0.5625,
+    0.5571
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "lingerie shop window (Miss Rosy / Triumph): lit white interior, mannequin (own video 1 t136.7)"
+  },
+  "br_sf_manne": {
+   "width": 224,
+   "height": 224,
+   "real_m": [
+    2.2,
+    2.6
+   ],
+   "scale": [
+    0.4714,
+    0.5571
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "shop window full of mannequins and shoe boxes (site 150, vintage shop)"
+  },
+  "br_sign_triumph": {
+   "width": 128,
+   "height": 96,
+   "real_m": [
+    0.9,
+    0.68
+   ],
+   "scale": [
+    0.3375,
+    0.34
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "black hanging sign 'Triumph' + Hebrew (video2 t190)"
+  },
+  "br_neon_sale": {
+   "width": 128,
+   "height": 32,
+   "real_m": [
+    1.4,
+    0.35
+   ],
+   "scale": [
+    0.525,
+    0.525
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "pink neon 'SALE -50%' in the lingerie window (video2 t190)"
+  },
+  "br_sign_nuw2": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    0.55,
+    0.55
+   ],
+   "scale": [
+    0.4125,
+    0.4125
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "yellow projecting lightbox 'NUWEIBA' (video2 t192/t194)"
+  },
+  "br_sign_teder2": {
+   "width": 128,
+   "height": 48,
+   "real_m": [
+    1.3,
+    0.45
+   ],
+   "scale": [
+    0.4875,
+    0.45
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "white box sign 'TEDER' over the south door of the passage (video2 t192)"
+  },
+  "br_posters3": {
+   "width": 192,
+   "height": 160,
+   "real_m": [
+    2.2,
+    1.85
+   ],
+   "scale": [
+    0.55,
+    0.555
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "poster-covered wall, south side of the Nuweiba passage (radio-booth niche, site 042)"
+  },
+  "br_cush_pat": {
+   "width": 128,
+   "height": 32,
+   "real_m": [
+    2.4,
+    0.5
+   ],
+   "scale": [
+    0.9,
+    0.75
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "patterned floral seat cushions on the passage bench (video2 t194/t197)"
+  },
+  "br_nuw_back": {
+   "width": 256,
+   "height": 64,
+   "real_m": [
+    4.4,
+    1.1
+   ],
+   "scale": [
+    0.825,
+    0.825
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "Nuweiba back wall above the bar: LP shelves, tube amps, bottle shelves (site 055 / 057)"
+  },
+  "br_nuw_bins": {
+   "width": 128,
+   "height": 64,
+   "real_m": [
+    1.2,
+    0.6
+   ],
+   "scale": [
+    0.45,
+    0.45
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "Nuweiba record bin from the front: LP spines in a timber crate (site 055)"
+  },
+  "br_glass": {
+   "width": 32,
+   "height": 32,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "scale": [
+    1.5,
+    1.5
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "shop glazing (see-through, func_wall rendermode texture)"
+  },
+  "{br_ochairs": {
+   "width": 128,
+   "height": 64,
+   "real_m": [
+    1.8,
+    0.85
+   ],
+   "scale": [
+    0.675,
+    0.6375
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "row of 3 orange leatherette waiting chairs on a steel frame (video2 t198)"
+  },
+  "br_ceil_dark": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    1.2,
+    1.2
+   ],
+   "scale": [
+    0.9,
+    0.9
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "dark painted ceiling with black beams and ducts (Nuweiba, video2 t200)"
+  },
+  "br_door_graf": {
+   "width": 64,
+   "height": 160,
+   "real_m": [
+    1.0,
+    2.4
+   ],
+   "scale": [
+    0.75,
+    0.72
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "white door leaf of the passage's east opening, posters + tags (site 048)"
+  },
+  "br_mesh_win": {
+   "width": 96,
+   "height": 160,
+   "real_m": [
+    1.6,
+    2.4
+   ],
+   "scale": [
+    0.8,
+    0.72
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "shop window (curtains, site 068) behind a white diamond-mesh grille (drawn)"
+  },
+  "br_scissor": {
+   "width": 192,
+   "height": 160,
+   "real_m": [
+    2.6,
+    2.3
+   ],
+   "scale": [
+    0.65,
+    0.69
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "black scissor gate (drawn) in front of a shop window (site 149, vintage shop)"
+  },
+  "br_rollsh2": {
+   "width": 96,
+   "height": 160,
+   "real_m": [
+    1.6,
+    2.6
+   ],
+   "scale": [
+    0.8,
+    0.78
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "grey roller shutter, plain slats (tag-free top part of the site 137 shutter)"
+  },
+  "br_alu_door": {
+   "width": 96,
+   "height": 160,
+   "real_m": [
+    1.6,
+    2.5
+   ],
+   "scale": [
+    0.8,
+    0.75
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "aluminium-framed glass double door (glass panes site 019, W corridor; frame drawn)"
+  },
+  "br_gal_win": {
+   "width": 224,
+   "height": 160,
+   "real_m": [
+    3.2,
+    2.0
+   ],
+   "scale": [
+    0.6857,
+    0.6
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "lit window: display cabinets with record sleeves + LP bins (site 057, Nuweiba)"
+  },
+  "br_trellis": {
+   "width": 192,
+   "height": 128,
+   "real_m": [
+    2.2,
+    1.4
+   ],
+   "scale": [
+    0.55,
+    0.525
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "wooden lattice trellis with pinned postcards (procedural)"
+  },
+  "br_stainglass": {
+   "width": 192,
+   "height": 112,
+   "real_m": [
+    3.0,
+    1.75
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "leaded-glass transom over the corridor exit, 'Beit HaBad 3' (procedural)"
+  },
+  "{br_cagelamp": {
+   "width": 32,
+   "height": 64,
+   "real_m": [
+    0.35,
+    0.7
+   ],
+   "scale": [
+    0.525,
+    0.525
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "cage pendant lamp with Edison bulb (corridor, video2 t208)"
+  },
+  "br_mailbox": {
+   "width": 32,
+   "height": 32,
+   "real_m": [
+    0.4,
+    0.4
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "grey steel mailboxes (corridor, video2 t216)"
+  },
+  "br_lane_wall": {
+   "width": 256,
+   "height": 112,
+   "real_m": [
+    5.0,
+    2.2
+   ],
+   "scale": [
+    0.9375,
+    0.9429
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "beige back wall with barred windows, pipes, AC condensers, creeper (site 009, N facade)"
+  },
+  "br_col_posters": {
+   "width": 64,
+   "height": 128,
+   "real_m": [
+    0.5,
+    1.2
+   ],
+   "scale": [
+    0.375,
+    0.45
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "column wrapped in gig posters (site 045, radio-booth column)"
+  },
+  "br_lane_bar": {
+   "width": 128,
+   "height": 160,
+   "real_m": [
+    2.2,
+    2.7
+   ],
+   "scale": [
+    0.825,
+    0.81
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "bar shop front: timber-framed glazed doors (site 063, front of the Teder bar)"
+  },
+  "br_graf_sh": {
+   "width": 192,
+   "height": 160,
+   "real_m": [
+    3.6,
+    3.0
+   ],
+   "scale": [
+    0.9,
+    0.9
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "roller shutter with a big black-and-white graffiti piece (site 137, desaturated)"
+  },
+  "{br_fchair": {
+   "width": 64,
+   "height": 96,
+   "real_m": [
+    0.45,
+    0.85
+   ],
+   "scale": [
+    0.3375,
+    0.425
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "black wooden folding chair (lane bar, video2 t222)"
+  },
+  "br_tile_wcfl": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    1.2,
+    1.2
+   ],
+   "scale": [
+    0.9,
+    0.9
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "public toilets: grey anti-slip floor tiles"
+  },
+  "br_wc_sign": {
+   "width": 128,
+   "height": 48,
+   "real_m": [
+    1.0,
+    0.38
+   ],
+   "scale": [
+    0.375,
+    0.38
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "toilets sign: man/woman pictograms + 'sherutim' (Hebrew)"
+  },
+  "br_ceramic": {
+   "width": 32,
+   "height": 32,
+   "real_m": [
+    0.5,
+    0.5
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "white ceramic (toilet bowls, sinks, urinals)"
+  },
+  "br_mirror": {
+   "width": 128,
+   "height": 64,
+   "real_m": [
+    2.4,
+    1.0
+   ],
+   "scale": [
+    0.9,
+    0.75
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "mirror over the toilet sinks (sticker-covered frame)"
+  },
+  "br_wcdoor": {
+   "width": 64,
+   "height": 128,
+   "real_m": [
+    0.75,
+    2.0
+   ],
+   "scale": [
+    0.5625,
+    0.75
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "sticker-covered double door, black frame (radio booth door, site 043)"
+  },
+  "br_tile_kit": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    0.8,
+    0.8
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "kitchen wall: white 10x20 subway tiles"
+  },
+  "br_kit_shelf": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    1.6,
+    1.6
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "pizza kitchen through its window: steel hood, white tiles, deck oven, utensils (video 2)"
+  },
+  "br_dough": {
+   "width": 64,
+   "height": 32,
+   "real_m": [
+    1.6,
+    0.8
+   ],
+   "scale": [
+    1.2,
+    1.2
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "pizza prep counter top: flour-dusted steel with dough balls + pizza boxes"
+  },
+  "br_curtain": {
+   "width": 64,
+   "height": 128,
+   "real_m": [
+    1.0,
+    2.8
+   ],
+   "scale": [
+    0.75,
+    1.05
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "heavy dark-plum velvet curtain (park mouth of the north passage, video2 t170)"
+  },
+  "{br_rustgate": {
+   "width": 64,
+   "height": 128,
+   "real_m": [
+    1.3,
+    2.6
+   ],
+   "scale": [
+    0.975,
+    0.975
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "rusty barred gate leaf with a tagged sign (park mouth, video2 t170)"
+  },
+  "br_yard": {
+   "width": 256,
+   "height": 256,
+   "real_m": [
+    4.633,
+    4.633
+   ],
+   "scale": [
+    0.8687,
+    0.8687
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "courtyard + gate passage floor: pale grey concrete slabs, joints, stains, water marks"
+  },
+  "br_paver": {
+   "width": 256,
+   "height": 256,
+   "real_m": [
+    4.8,
+    4.8
+   ],
+   "scale": [
+    0.9,
+    0.9
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "GF arcade + passage floor: 20 cm square concrete pavers, grey with runs of red-brown ones"
+  },
+  "br_col": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "scale": [
+    0.375,
+    0.375
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "column shaft: white / cream rough render (GF above the base, and 1F columns)"
+  },
+  "br_colbase": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "GF column base: BLACK rough (pebble-dash) paint, lower ~1.15 m"
+  },
+  "br_colfull": {
+   "width": 64,
+   "height": 128,
+   "real_m": [
+    1.0,
+    3.83
+   ],
+   "scale": [
+    0.75,
+    1.4363
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "GF column, whole height: black base (lower 1.15 m) + white shaft (one face per side)"
+  },
+  "br_stair_land": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    1.2,
+    1.2
+   ],
+   "scale": [
+    0.45,
+    0.45
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "stair landings, core floors, step sides: cream terrazzo with dark chips"
+  },
+  "br_stair_tread": {
+   "width": 256,
+   "height": 128,
+   "real_m": [
+    1.333,
+    0.667
+   ],
+   "scale": [
+    0.2499,
+    0.2501
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "stair tread top: cream terrazzo, one black anti-slip strip near the nosing (= top edge)"
+  },
+  "br_stair_riser": {
+   "width": 128,
+   "height": 32,
+   "real_m": [
+    1.0,
+    0.333
+   ],
+   "scale": [
+    0.375,
+    0.4995
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "stair riser: cream terrazzo, dirtier at the foot"
+  },
+  "br_stair_dado": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    1.15,
+    1.15
+   ],
+   "scale": [
+    0.4312,
+    0.4312
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "stair-hall marble dado (pink-beige slabs, pink cap strip, dark skirting), 1.15 m"
+  },
+  "br_stair_wall": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    3.2,
+    3.2
+   ],
+   "scale": [
+    1.2,
+    1.2
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "stair-hall wall above the dado: white painted plaster"
+  },
+  "br_tile_gallery": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    2.2627,
+    2.2627
+   ],
+   "scale": [
+    0.8485,
+    0.8485
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "1F gallery / terrace / walkway floor: cream terrazzo tiles ~30 cm, laid diagonally, dark joints"
+  },
+  "br_tile_gal_s": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    2.4,
+    2.4
+   ],
+   "scale": [
+    0.9,
+    0.9
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "1F east gallery floor: the same cream ~30 cm tiles laid straight (parallel to the walkway)"
+  },
+  "br_ceiltile": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    2.4,
+    2.4
+   ],
+   "scale": [
+    0.9,
+    0.9
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "suspended ceiling boards 60 x 120 cm, staggered, off-white (1F gallery / terrace, Romano)"
+  },
+  "br_floor_dark": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    1.6,
+    1.6
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "dark worn timber floorboards ~8 cm (Romano; also Nuweiba)"
+  },
+  "br_soffit": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    2.4,
+    2.4
+   ],
+   "scale": [
+    0.9,
+    0.9
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "arcade / gallery / gate-passage / canopy soffit: off-white painted plaster"
+  },
+  "br_render": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    3.2,
+    3.2
+   ],
+   "scale": [
+    1.2,
+    1.2
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "arcade / passage / gallery wall render: off-white cream stucco, lightly soiled"
+  },
+  "br_sidewalk_t": {
+   "width": 256,
+   "height": 192,
+   "real_m": [
+    4.0,
+    3.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "Jaffa Rd sidewalk in front of Beit Romano, full 3 m depth: pink / grey terrazzo band at the building, concrete to the kerb"
+  },
+  "br_sidewalk": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    1.6,
+    1.6
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "Jaffa Rd sidewalk away from Beit Romano: dark grey 10 x 20 cm pavers, running bond"
+  },
+  "br_pavers": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    2.4,
+    2.4
+   ],
+   "scale": [
+    0.9,
+    0.9
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "park paving: beige-grey concrete slab pavers ~40 x 60 cm with dark speckles"
+  },
+  "br_bikelane": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    2.0,
+    2.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "green-painted bike lane in the park (worn)"
+  },
+  "br_mural": {
+   "width": 208,
+   "height": 224,
+   "real_m": [
+    2.83,
+    3.0
+   ],
+   "scale": [
+    0.6531,
+    0.6429
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "west corridor end wall: black / white 'Egyptian' mural (whole wall, 0.5-3.5 m)"
+  },
+  "br_cor_blue": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    1.6,
+    1.6
+   ],
+   "scale": [
+    1.2,
+    1.2
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "west corridor walls + beams: dusky blue-grey paint"
+  },
+  "br_cor_cab": {
+   "width": 48,
+   "height": 96,
+   "real_m": [
+    0.9,
+    1.8
+   ],
+   "scale": [
+    0.9,
+    0.9
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "west corridor S wall: sticker-covered service cabinets"
+  },
+  "br_blkdoor": {
+   "width": 64,
+   "height": 128,
+   "real_m": [
+    0.9,
+    2.1
+   ],
+   "scale": [
+    0.675,
+    0.7875
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "black steel door leaf covered in posters + tags (corridor -> service yard)"
+  },
+  "br_yardwall": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    2.4,
+    2.4
+   ],
+   "scale": [
+    0.9,
+    0.9
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "service yard W wall: board-marked fair-faced concrete"
+  },
+  "br_yardgraf": {
+   "width": 192,
+   "height": 64,
+   "real_m": [
+    3.0,
+    1.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "service yard W wall: blue spray tag high on the concrete"
+  },
+  "br_pinkpost": {
+   "width": 192,
+   "height": 80,
+   "real_m": [
+    2.0,
+    0.8
+   ],
+   "scale": [
+    0.5,
+    0.48
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "row of 4 pink 'Sima Noon' gig posters (service yard W wall)"
+  },
+  "br_yardpav": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    1.6,
+    1.6
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "service yard floor: grey 10 x 20 cm concrete brick pavers, running bond"
+  },
+  "br_yardroof": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    1.2,
+    1.2
+   ],
+   "scale": [
+    0.9,
+    0.9
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "service yard roof: white corrugated sheets on white steel purlins (texlight = daylight)"
+  },
+  "br_yard_far": {
+   "width": 112,
+   "height": 144,
+   "real_m": [
+    2.2,
+    2.8
+   ],
+   "scale": [
+    0.9429,
+    0.9333
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "backdrop behind the service-yard gate: the light well with green dumpsters"
+  },
+  "{br_yardgate": {
+   "width": 64,
+   "height": 128,
+   "real_m": [
+    1.42,
+    2.9
+   ],
+   "scale": [
+    1.065,
+    1.0875
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "closed black steel grille gate at the S end of the service yard (alpha)"
+  },
+  "br_wc_bdoor": {
+   "width": 64,
+   "height": 128,
+   "real_m": [
+    0.8,
+    2.05
+   ],
+   "scale": [
+    0.6,
+    0.7687
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "toilet door: blue steel leaf with posters, stickers and tags"
+  },
+  "br_wc_wall": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    1.6,
+    1.6
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "toilet wall of the yard + cubicle walls: grey-beige washed pebble-dash render"
+  },
+  "br_wc_louvre": {
+   "width": 128,
+   "height": 64,
+   "real_m": [
+    1.15,
+    0.72
+   ],
+   "scale": [
+    0.4312,
+    0.54
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "white louvre vent panel above the trough sinks"
+  },
+  "br_wc_blue": {
+   "width": 32,
+   "height": 32,
+   "real_m": [
+    0.5,
+    0.5
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "blue-painted toilet door frames / door edges"
+  },
+  "br_stair_gg": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    3.2,
+    3.2
+   ],
+   "scale": [
+    1.2,
+    1.2
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "Romano (NW) stair walls above the dado: grey-green (sage) painted plaster"
+  },
+  "br_stairpost": {
+   "width": 224,
+   "height": 112,
+   "real_m": [
+    2.67,
+    1.33
+   ],
+   "scale": [
+    0.5721,
+    0.57
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "Romano stair, S wall of the first flight: pasted gig posters (pink 'Sima Noon' row under black / orange ones)"
+  },
+  "br_rom_sign": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    1.25,
+    1.25
+   ],
+   "scale": [
+    0.4688,
+    0.4688
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "'Romano' sign: black board, copper line frame + Hebrew lettering (stair landing)"
+  },
+  "br_rom_cab": {
+   "width": 96,
+   "height": 80,
+   "real_m": [
+    1.2,
+    1.0
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "white service cabinet with grey triangle / trapezoid cut-outs above the Romano sign"
+  },
+  "br_rom_win": {
+   "width": 192,
+   "height": 112,
+   "real_m": [
+    2.7,
+    1.5
+   ],
+   "scale": [
+    0.675,
+    0.6429
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "glazed wall of Romano beside the last stair flight (stacked chairs inside)"
+  },
+  "br_blkdoor2": {
+   "width": 64,
+   "height": 128,
+   "real_m": [
+    0.95,
+    2.05
+   ],
+   "scale": [
+    0.7125,
+    0.7687
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "plain black security door in a marble frame (terrace, by the stair top)"
+  },
+  "br_film79": {
+   "width": 64,
+   "height": 128,
+   "real_m": [
+    0.75,
+    1.45
+   ],
+   "scale": [
+    0.5625,
+    0.5437
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "framed Egyptian film poster 'Al-Khataya' on the terrace wall"
+  },
+  "br_tapstn": {
+   "width": 80,
+   "height": 176,
+   "real_m": [
+    1.3,
+    2.9
+   ],
+   "scale": [
+    0.78,
+    0.7909
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "terrace beer-tap station: black cabinet, tap column, drip sink, marble pier"
+  },
+  "{br_balust_w": {
+   "width": 128,
+   "height": 96,
+   "real_m": [
+    1.2,
+    0.9
+   ],
+   "scale": [
+    0.45,
+    0.45
+   ],
+   "tile": "x",
+   "alpha": true,
+   "surface": "NE stair balustrade: WHITE steel bars pinched into oval loops, timber top rail (alpha)"
+  },
+  "br_graf_ne1": {
+   "width": 192,
+   "height": 96,
+   "real_m": [
+    2.4,
+    1.2
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "NE stair wall graffiti: black line drawing of a fish + frames on white plaster"
+  },
+  "br_graf_ne2": {
+   "width": 144,
+   "height": 96,
+   "real_m": [
+    1.7,
+    1.0
+   ],
+   "scale": [
+    0.5667,
+    0.5
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "NE stair wall graffiti: red-brown tag + sun face on white plaster"
+  },
+  "br_ne_door": {
+   "width": 64,
+   "height": 128,
+   "real_m": [
+    0.9,
+    2.0
+   ],
+   "scale": [
+    0.675,
+    0.75
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "NE stair first landing: grey steel door covered in tags"
+  },
+  "br_g_ne_n1": {
+   "width": 272,
+   "height": 176,
+   "real_m": [
+    2.75,
+    1.8333
+   ],
+   "scale": [
+    0.4853,
+    0.5
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "graffiti panel, wall 'ne_n' (src/graffiti.py)"
+  },
+  "br_g_ne_n2": {
+   "width": 352,
+   "height": 304,
+   "real_m": [
+    3.5833,
+    3.1667
+   ],
+   "scale": [
+    0.4886,
+    0.5
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "graffiti panel, wall 'ne_n' (src/graffiti.py)"
+  },
+  "br_g_ne_e": {
+   "width": 448,
+   "height": 304,
+   "real_m": [
+    4.6667,
+    3.1667
+   ],
+   "scale": [
+    0.5,
+    0.5
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "graffiti panel, wall 'ne_e' (src/graffiti.py)"
+  },
+  "br_g_ne_s1": {
+   "width": 224,
+   "height": 304,
+   "real_m": [
+    2.3333,
+    3.1667
+   ],
+   "scale": [
+    0.5,
+    0.5
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "graffiti panel, wall 'ne_s' (src/graffiti.py)"
+  },
+  "br_g_ne_s2": {
+   "width": 384,
+   "height": 464,
+   "real_m": [
+    4.0,
+    4.8333
+   ],
+   "scale": [
+    0.5,
+    0.5
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "graffiti panel, wall 'ne_s' (src/graffiti.py)"
+  },
+  "br_g_ne_ed": {
+   "width": 448,
+   "height": 112,
+   "real_m": [
+    4.6667,
+    1.1667
+   ],
+   "scale": [
+    0.5,
+    0.5
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "graffiti panel, wall 'ne_e_d' (src/graffiti.py)"
+  },
+  "br_g_ne_sd": {
+   "width": 224,
+   "height": 112,
+   "real_m": [
+    2.3333,
+    1.1667
+   ],
+   "scale": [
+    0.5,
+    0.5
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "graffiti panel, wall 'ne_s_d' (src/graffiti.py)"
+  },
+  "br_g_ne_w1": {
+   "width": 208,
+   "height": 336,
+   "real_m": [
+    2.1667,
+    3.5
+   ],
+   "scale": [
+    0.5,
+    0.5
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "graffiti panel, wall 'ne_w' (src/graffiti.py)"
+  },
+  "br_g_ne_w2": {
+   "width": 240,
+   "height": 144,
+   "real_m": [
+    2.5,
+    1.5
+   ],
+   "scale": [
+    0.5,
+    0.5
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "graffiti panel, wall 'ne_w' (src/graffiti.py)"
+  },
+  "br_g_ne_pk1": {
+   "width": 208,
+   "height": 160,
+   "real_m": [
+    2.1667,
+    1.6667
+   ],
+   "scale": [
+    0.5,
+    0.5
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "graffiti panel, wall 'ne_pk1' (src/graffiti.py)"
+  },
+  "br_g_ne_pk2": {
+   "width": 208,
+   "height": 96,
+   "real_m": [
+    2.1667,
+    1.0
+   ],
+   "scale": [
+    0.5,
+    0.5
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "graffiti panel, wall 'ne_pk2' (src/graffiti.py)"
+  },
+  "br_g_ne_tn": {
+   "width": 128,
+   "height": 336,
+   "real_m": [
+    1.3333,
+    3.5
+   ],
+   "scale": [
+    0.5,
+    0.5
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "graffiti panel, wall 'ne_tn' (src/graffiti.py)"
+  },
+  "br_g_ne_ts": {
+   "width": 128,
+   "height": 336,
+   "real_m": [
+    1.3333,
+    3.5
+   ],
+   "scale": [
+    0.5,
+    0.5
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "graffiti panel, wall 'ne_ts' (src/graffiti.py)"
+  },
+  "br_g_sw_s1": {
+   "width": 208,
+   "height": 368,
+   "real_m": [
+    2.1667,
+    3.75
+   ],
+   "scale": [
+    0.5,
+    0.4891
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "graffiti panel, wall 'sw_s' (src/graffiti.py)"
+  },
+  "br_g_sw_s2": {
+   "width": 464,
+   "height": 512,
+   "real_m": [
+    5.3333,
+    6.0
+   ],
+   "scale": [
+    0.5517,
+    0.5625
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "graffiti panel, wall 'sw_s' (src/graffiti.py)"
+  },
+  "br_g_sw_w": {
+   "width": 432,
+   "height": 368,
+   "real_m": [
+    4.5,
+    3.75
+   ],
+   "scale": [
+    0.5,
+    0.4891
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "graffiti panel, wall 'sw_w' (src/graffiti.py)"
+  },
+  "br_g_sw_n": {
+   "width": 416,
+   "height": 368,
+   "real_m": [
+    4.25,
+    3.75
+   ],
+   "scale": [
+    0.4904,
+    0.4891
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "graffiti panel, wall 'sw_n' (src/graffiti.py)"
+  },
+  "br_g_sw_c": {
+   "width": 208,
+   "height": 320,
+   "real_m": [
+    2.0833,
+    3.3333
+   ],
+   "scale": [
+    0.4808,
+    0.5
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "graffiti panel, wall 'sw_c' (src/graffiti.py)"
+  },
+  "br_g_se_s": {
+   "width": 208,
+   "height": 208,
+   "real_m": [
+    2.1667,
+    2.0833
+   ],
+   "scale": [
+    0.5,
+    0.4808
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "graffiti panel, wall 'se_s' (src/graffiti.py)"
+  },
+  "br_g_se_e": {
+   "width": 432,
+   "height": 192,
+   "real_m": [
+    4.5,
+    2.0
+   ],
+   "scale": [
+    0.5,
+    0.5
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "graffiti panel, wall 'se_e' (src/graffiti.py)"
+  },
+  "br_g_se_n": {
+   "width": 256,
+   "height": 224,
+   "real_m": [
+    2.6667,
+    2.25
+   ],
+   "scale": [
+    0.5,
+    0.4821
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "graffiti panel, wall 'se_n' (src/graffiti.py)"
+  },
+  "br_g_shut137": {
+   "width": 256,
+   "height": 256,
+   "real_m": [
+    3.0,
+    3.2
+   ],
+   "scale": [
+    0.5625,
+    0.6
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "Jaffa Rd roller shutter west of the gate: silver + yellow throw-ups"
+  },
+  "br_g_peddoor": {
+   "width": 96,
+   "height": 160,
+   "real_m": [
+    1.1,
+    2.2
+   ],
+   "scale": [
+    0.55,
+    0.66
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "white double door in the gate pier with gig posters and a painted X"
+  },
+  "br_g_wleaf": {
+   "width": 208,
+   "height": 352,
+   "real_m": [
+    2.1,
+    3.5
+   ],
+   "scale": [
+    0.4846,
+    0.4773
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "gate: east white steel leaf, west face ('Emergency Door' notice, panic bar, tags)"
+  },
+  "br_g_wleaf2": {
+   "width": 128,
+   "height": 352,
+   "real_m": [
+    2.1,
+    3.5
+   ],
+   "scale": [
+    0.7875,
+    0.4773
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "gate: west white steel leaf, east face (black scribbles, small posters)"
+  },
+  "br_g_part": {
+   "width": 128,
+   "height": 336,
+   "real_m": [
+    1.6,
+    3.5
+   ],
+   "scale": [
+    0.6,
+    0.5
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "gate: white fixed partition with the pedestrian double door, posters, green exit box (courtyard side)"
+  },
+  "br_g_wpier": {
+   "width": 96,
+   "height": 256,
+   "real_m": [
+    1.06,
+    3.7
+   ],
+   "scale": [
+    0.53,
+    0.6938
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "gate: white fixed panel W of the opening, street side (no-parking sign, food poster, black tag)"
+  },
+  "br_g_shut152": {
+   "width": 144,
+   "height": 160,
+   "real_m": [
+    2.4,
+    2.5
+   ],
+   "scale": [
+    0.8,
+    0.75
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "gate passage W wall: second roller shutter (orange / blue / silver piece)"
+  },
+  "br_g_vshop": {
+   "width": 256,
+   "height": 208,
+   "real_m": [
+    3.9,
+    3.2
+   ],
+   "scale": [
+    0.7312,
+    0.7385
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "gate passage E wall: the vintage shop's big window in a beige stone surround (reflections of the street)"
+  },
+  "br_g_ewall": {
+   "width": 160,
+   "height": 208,
+   "real_m": [
+    2.6,
+    3.3
+   ],
+   "scale": [
+    0.78,
+    0.7615
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "gate passage E wall by the gate: sticker strip, wall fan, frosted glass panel, poster pier"
+  },
+  "br_gate_asph": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    3.2,
+    3.2
+   ],
+   "scale": [
+    1.2,
+    1.2
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "gate passage driveway: worn grey asphalt / concrete, stains"
+  },
+  "br_gate_trz": {
+   "width": 128,
+   "height": 96,
+   "real_m": [
+    2.0,
+    1.4
+   ],
+   "scale": [
+    0.75,
+    0.7
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "gate passage side strips: pink terrazzo with grey triangles, grey border, concrete kerb"
+  },
+  "br_bar_arm": {
+   "width": 128,
+   "height": 16,
+   "real_m": [
+    1.6,
+    0.12
+   ],
+   "scale": [
+    0.6,
+    0.36
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "barrier arm: white tube with red reflective stripes"
+  },
+  "br_bar_box": {
+   "width": 48,
+   "height": 112,
+   "real_m": [
+    0.45,
+    1.1
+   ],
+   "scale": [
+    0.45,
+    0.4714
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "barrier drive cabinet: dark grey steel, pale lid, warning sticker"
+  },
+  "{br_bar_stop": {
+   "width": 32,
+   "height": 32,
+   "real_m": [
+    0.5,
+    0.5
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "round red STOP board on the barrier arm (alpha)"
+  },
+  "br_awn_burg": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "burgundy: canvas shop awnings on Jaffa Rd, gate posts + lintel"
+  },
+  "br_g_white": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    1.6,
+    1.6
+   ],
+   "scale": [
+    1.2,
+    1.2
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "white-painted steel / render, grimy (gate panels, octagon sign rims, park planter walls)"
+  },
+  "br_op_golb": {
+   "width": 304,
+   "height": 320,
+   "real_m": [
+    7.5,
+    7.8
+   ],
+   "scale": [
+    1.1842,
+    1.17
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "opposite side of Jaffa Rd: GOLBARY outlet + the bay-window house (GF + 1F)"
+  },
+  "br_op_green": {
+   "width": 240,
+   "height": 336,
+   "real_m": [
+    5.7,
+    8.3
+   ],
+   "scale": [
+    1.14,
+    1.1857
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "opposite side of Jaffa Rd: house with the green glazed balcony + mannequin shop (GF + 1F)"
+  },
+  "br_op_corner": {
+   "width": 160,
+   "height": 336,
+   "real_m": [
+    3.8,
+    8.3
+   ],
+   "scale": [
+    1.14,
+    1.1857
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "opposite side of Jaffa Rd: curved-balcony corner house (brown shutters, tiled GF shop)"
+  },
+  "br_op_bauh": {
+   "width": 208,
+   "height": 288,
+   "real_m": [
+    7.1,
+    9.55
+   ],
+   "scale": [
+    1.6385,
+    1.5917
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "opposite side of Jaffa Rd: white Bauhaus corner building (curved balconies, graffiti at street level)"
+  },
+  "{br_ivy": {
+   "width": 256,
+   "height": 208,
+   "real_m": [
+    5.3,
+    4.2
+   ],
+   "scale": [
+    0.9937,
+    0.9692
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "north facade: ivy (Virginia creeper) overlay, alpha"
+  },
+  "br_p_leafw": {
+   "width": 112,
+   "height": 176,
+   "real_m": [
+    1.75,
+    2.65
+   ],
+   "scale": [
+    0.75,
+    0.7227
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "park entrance of the north passage: pair of white door leaves with green / purple graffiti + posters"
+  },
+  "br_p_leafb": {
+   "width": 48,
+   "height": 176,
+   "real_m": [
+    0.7,
+    2.6
+   ],
+   "scale": [
+    0.7,
+    0.7091
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "park entrance of the north passage: black door leaf with torn posters"
+  },
+  "br_p_cond": {
+   "width": 160,
+   "height": 64,
+   "real_m": [
+    3.0,
+    1.17
+   ],
+   "scale": [
+    0.9,
+    0.8775
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "two big tagged condenser units on a white panel over the park door of the north passage"
+  },
+  "br_p_wall": {
+   "width": 224,
+   "height": 208,
+   "real_m": [
+    4.8,
+    4.5
+   ],
+   "scale": [
+    1.0286,
+    1.0385
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "north facade E of the passage door, GF: beige render with cables, pipes, an AC unit, rusty panel, meter boxes"
+  },
+  "{br_scheff": {
+   "width": 128,
+   "height": 192,
+   "real_m": [
+    2.4,
+    4.1
+   ],
+   "scale": [
+    0.9,
+    1.025
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "big schefflera / monstera plants in the white planter W of the park door (alpha)"
+  },
+  "br_p_orange": {
+   "width": 208,
+   "height": 224,
+   "real_m": [
+    3.4,
+    3.7
+   ],
+   "scale": [
+    0.7846,
+    0.7929
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "backdrop: the arcade with ORANGE columns, globe lamps and timber benches at the NE corner by the park"
+  },
+  "br_p_ocol": {
+   "width": 32,
+   "height": 32,
+   "real_m": [
+    0.6,
+    0.6
+   ],
+   "scale": [
+    0.9,
+    0.9
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "orange rough-rendered column of the NE arcade"
+  },
+  "br_oct_32": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    1.1,
+    1.1
+   ],
+   "scale": [
+    0.825,
+    0.825
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "north arcade kiosk: octagonal box sign face '32'"
+  },
+  "br_oct_34": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    1.1,
+    1.1
+   ],
+   "scale": [
+    0.825,
+    0.825
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "north arcade kiosk: octagonal box sign face '34'"
+  },
+  "br_oct_c": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    1.1,
+    1.1
+   ],
+   "scale": [
+    0.825,
+    0.825
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "north arcade kiosk: octagonal box sign face"
+  },
+  "br_shut_blue": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "north arcade kiosks: blue roller shutter"
+  },
+  "br_sf_r22": {
+   "width": 224,
+   "height": 144,
+   "real_m": [
+    3.35,
+    2.2
+   ],
+   "scale": [
+    0.7179,
+    0.7333
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "W arcade shop 22 (Ofnat Rashel): open front with knitwear on mannequins, floor to sign"
+  },
+  "br_sg_22": {
+   "width": 256,
+   "height": 48,
+   "real_m": [
+    3.5,
+    0.5
+   ],
+   "scale": [
+    0.6562,
+    0.5
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "W arcade box sign: yellow 'Ofnat Rashel 22'"
+  },
+  "br_sf_moshe": {
+   "width": 224,
+   "height": 160,
+   "real_m": [
+    3.35,
+    2.45
+   ],
+   "scale": [
+    0.7179,
+    0.735
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "W arcade shop 'Moshe Mol' (sewing supplies): timber-framed window + door, stone riser"
+  },
+  "br_sg_moshe": {
+   "width": 256,
+   "height": 64,
+   "real_m": [
+    3.35,
+    0.7
+   ],
+   "scale": [
+    0.6281,
+    0.525
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "W arcade box sign: white / green / yellow 'Moshe Mol'"
+  },
+  "br_sf_kohli": {
+   "width": 224,
+   "height": 176,
+   "real_m": [
+    3.35,
+    2.55
+   ],
+   "scale": [
+    0.7179,
+    0.6955
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "E arcade shop 12 (Achim Kohli / Natan): window with jackets, clothes rail in front"
+  },
+  "br_sg_kohli": {
+   "width": 224,
+   "height": 96,
+   "real_m": [
+    3.35,
+    1.3
+   ],
+   "scale": [
+    0.7179,
+    0.65
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "E arcade box sign: red 'Natan | Achim Kohli 12'"
+  },
+  "br_sf_para": {
+   "width": 224,
+   "height": 176,
+   "real_m": [
+    3.35,
+    2.6
+   ],
+   "scale": [
+    0.7179,
+    0.7091
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "E arcade shop with the purple frame (children's wear): window + glazed door"
+  },
+  "br_sg_para": {
+   "width": 224,
+   "height": 48,
+   "real_m": [
+    3.35,
+    0.75
+   ],
+   "scale": [
+    0.7179,
+    0.75
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "E arcade box sign: silver with purple script letters"
+  },
+  "br_sf_26": {
+   "width": 224,
+   "height": 160,
+   "real_m": [
+    3.35,
+    2.47
+   ],
+   "scale": [
+    0.7179,
+    0.741
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "W arcade shop 26 ('Beit Romano 26', uniforms): two show windows + open door"
+  },
+  "br_sg_70os": {
+   "width": 256,
+   "height": 112,
+   "real_m": [
+    3.8,
+    1.4
+   ],
+   "scale": [
+    0.7125,
+    0.6
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "W arcade: big white box sign with two wall fans over shop 26"
+  },
+  "br_sf_mizr25": {
+   "width": 224,
+   "height": 160,
+   "real_m": [
+    3.35,
+    2.3
+   ],
+   "scale": [
+    0.7179,
+    0.69
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "W arcade shop 25 (Y. Mizrahi, stationery): white bar grille, stock boxes"
+  },
+  "br_sg_mizr": {
+   "width": 256,
+   "height": 48,
+   "real_m": [
+    3.3,
+    0.5
+   ],
+   "scale": [
+    0.6187,
+    0.5
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "W arcade box sign: yellow 'Y. Mizrahi 25'"
+  },
+  "br_sf_timber": {
+   "width": 208,
+   "height": 208,
+   "real_m": [
+    3.35,
+    3.34
+   ],
+   "scale": [
+    0.7731,
+    0.7708
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "W arcade: timber-framed glazed doors with a transom (front of the Teder bar)"
+  },
+  "br_paint_mint": {
+   "width": 32,
+   "height": 32,
+   "real_m": [
+    0.5,
+    0.5
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "mint-green painted steel (courtyard bleachers)"
+  },
+  "{br_mintrail": {
+   "width": 128,
+   "height": 64,
+   "real_m": [
+    2.0,
+    1.1
+   ],
+   "scale": [
+    0.75,
+    0.825
+   ],
+   "tile": "x",
+   "alpha": true,
+   "surface": "mint-green steel railing / frame of the courtyard bleachers (alpha)"
+  },
+  "br_wood_grey": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    1.2,
+    1.2
+   ],
+   "scale": [
+    0.45,
+    0.45
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "weathered grey-brown timber: picnic tables, bleacher decks, round bench"
+  },
+  "br_wood_orng": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "orange-painted beer-garden table / bench tops, worn"
+  },
+  "br_wastecnt": {
+   "width": 192,
+   "height": 80,
+   "real_m": [
+    2.6,
+    1.1
+   ],
+   "scale": [
+    0.65,
+    0.66
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "wood waste-sorting counter (north strip): timber doors, bin openings, black steel frame"
+  },
+  "br_pizzawin2": {
+   "width": 224,
+   "height": 128,
+   "real_m": [
+    4.5,
+    2.6
+   ],
+   "scale": [
+    0.9643,
+    0.975
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "pizza kitchen front at the mouth of the west corridor: blue steel glazing, amber clerestory, stickers"
+  },
+  "br_cabletray": {
+   "width": 256,
+   "height": 32,
+   "real_m": [
+    3.6,
+    0.5
+   ],
+   "scale": [
+    0.675,
+    0.75
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "bundles of red / green / black cables under the soffit (corridor mouth, north arcade)"
+  },
+  "br_gal_wall": {
+   "width": 64,
+   "height": 192,
+   "real_m": [
+    1.15,
+    3.0
+   ],
+   "scale": [
+    0.8625,
+    0.75
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "1F terrace walls, whole storey: pink-beige marble dado 1.15 m + sage-green paint above"
+  },
+  "br_gal_pier": {
+   "width": 64,
+   "height": 192,
+   "real_m": [
+    1.15,
+    3.0
+   ],
+   "scale": [
+    0.8625,
+    0.75
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "1F side galleries: marble-clad shopfront piers to the lintel (2.33 m), sage band above"
+  },
+  "br_sage": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    1.6,
+    1.6
+   ],
+   "scale": [
+    1.2,
+    1.2
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "sage-green painted plaster (terrace pieces, boxes, plates)"
+  },
+  "br_slatfence": {
+   "width": 128,
+   "height": 64,
+   "real_m": [
+    1.6,
+    1.1
+   ],
+   "scale": [
+    0.6,
+    0.825
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "timber-slat planter fence along the gallery void edge (dark-stained vertical boards)"
+  },
+  "{br_ceilfan": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    1.3,
+    1.3
+   ],
+   "scale": [
+    0.975,
+    0.975
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "ceiling fan seen from below: 5 dark blades, black hub, cream light dome (alpha)"
+  },
+  "{br_fernwall": {
+   "width": 144,
+   "height": 192,
+   "real_m": [
+    1.9,
+    2.6
+   ],
+   "scale": [
+    0.6333,
+    0.65
+   ],
+   "tile": "none",
+   "alpha": true,
+   "surface": "terrace plant wall: hanging Boston ferns + pothos (alpha)"
+  },
+  "br_rom_rules": {
+   "width": 112,
+   "height": 112,
+   "real_m": [
+    0.95,
+    0.9
+   ],
+   "scale": [
+    0.4071,
+    0.3857
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "Romano terrace wall: three black rule plaques with gold Hebrew text on the sage wall"
+  },
+  "br_redcab": {
+   "width": 32,
+   "height": 144,
+   "real_m": [
+    0.42,
+    1.95
+   ],
+   "scale": [
+    0.63,
+    0.65
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "terrace: red fire-hose cabinet (two stacked boxes) covered in stickers"
+  },
+  "br_shut_blk": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    1.0,
+    1.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "black roller shutter (Romano service hatch on the terrace)"
+  },
+  "br_grille": {
+   "width": 192,
+   "height": 128,
+   "real_m": [
+    3.35,
+    2.33
+   ],
+   "scale": [
+    0.8375,
+    0.8738
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "1F gallery shopfront: rust-brown scissor grille over a stone sill, mesh transom"
+  },
+  "br_ybox_vinyl": {
+   "width": 112,
+   "height": 208,
+   "real_m": [
+    1.4,
+    2.6
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "S walkway gallery unit: glass front with the exhibition vinyl ('Soul of Salt')"
+  },
+  "br_ybox_glass": {
+   "width": 32,
+   "height": 128,
+   "real_m": [
+    0.8,
+    2.6
+   ],
+   "scale": [
+    1.2,
+    0.975
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "S walkway gallery unit: plain glass front, white room behind, pale timber floor"
+  },
+  "br_ybox_sign": {
+   "width": 96,
+   "height": 48,
+   "real_m": [
+    1.5,
+    0.64
+   ],
+   "scale": [
+    0.75,
+    0.64
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "S walkway: black 'YBOX' letters on the white wall"
+  },
+  "br_rom_frieze": {
+   "width": 224,
+   "height": 48,
+   "real_m": [
+    2.75,
+    0.5
+   ],
+   "scale": [
+    0.5893,
+    0.5
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "Romano: black beam frieze with the gold arrows and 'Romano' in Hebrew"
+  },
+  "br_rom_floor": {
+   "width": 128,
+   "height": 128,
+   "real_m": [
+    1.6,
+    1.6
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "Romano floor: dark chocolate-brown timber boards, worn satin"
+  },
+  "br_rom_gblock": {
+   "width": 96,
+   "height": 32,
+   "real_m": [
+    1.25,
+    0.45
+   ],
+   "scale": [
+    0.625,
+    0.675
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "Romano north wall: strip window of glass blocks in a dark frame"
+  },
+  "br_rom_wcdoor": {
+   "width": 64,
+   "height": 144,
+   "real_m": [
+    0.95,
+    2.15
+   ],
+   "scale": [
+    0.7125,
+    0.7167
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "Romano: brown steel WC door with a yellow notice"
+  },
+  "br_rom_store": {
+   "width": 64,
+   "height": 144,
+   "real_m": [
+    0.85,
+    2.15
+   ],
+   "scale": [
+    0.6375,
+    0.7167
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "Romano: barred gate of the store beside the WC door"
+  },
+  "br_rom_part": {
+   "width": 64,
+   "height": 192,
+   "real_m": [
+    1.0,
+    3.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "Romano east wall: timber-framed partition, hardboard panels below, dark glazing above"
+  },
+  "br_rom_wains": {
+   "width": 32,
+   "height": 64,
+   "real_m": [
+    0.4,
+    0.95
+   ],
+   "scale": [
+    0.6,
+    0.7125
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "Romano: dark green beadboard wainscot with a cap rail, 0.95 m"
+  },
+  "br_rom_wcsign": {
+   "width": 64,
+   "height": 80,
+   "real_m": [
+    0.6,
+    0.76
+   ],
+   "scale": [
+    0.45,
+    0.456
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "Romano: cream panel with the white WC sign (figures + arrow)"
+  },
+  "br_rom_ac": {
+   "width": 96,
+   "height": 32,
+   "real_m": [
+    1.05,
+    0.3
+   ],
+   "scale": [
+    0.525,
+    0.45
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "Romano: white split air-conditioner on the north wall"
+  },
+  "br_rom_lamp": {
+   "width": 64,
+   "height": 64,
+   "real_m": [
+    1.4,
+    1.4
+   ],
+   "scale": [
+    1.05,
+    1.05
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "Romano: square timber-framed ceiling lantern, lit paper panels (texlight)"
+  },
+  "br_rom_sofa": {
+   "width": 32,
+   "height": 32,
+   "real_m": [
+    0.4,
+    0.4
+   ],
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "tile": "both",
+   "alpha": false,
+   "surface": "Romano: sofa fabric, navy with a cream check"
+  },
+  "br_redpost": {
+   "width": 16,
+   "height": 128,
+   "real_m": [
+    0.2,
+    2.9
+   ],
+   "scale": [
+    0.6,
+    1.0875
+   ],
+   "tile": "x",
+   "alpha": false,
+   "surface": "SE stair entrance: red steel prop covered in stickers"
+  },
+  "br_redbox": {
+   "width": 64,
+   "height": 144,
+   "real_m": [
+    0.6,
+    1.3
+   ],
+   "scale": [
+    0.45,
+    0.4333
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "SE stair entrance: red fire-hose cabinet with stickers and tags"
+  },
+  "br_se_sign": {
+   "width": 48,
+   "height": 80,
+   "real_m": [
+    0.4,
+    0.64
+   ],
+   "scale": [
+    0.4,
+    0.384
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "SE stair entrance: green / red poster with the arrow on the column"
+  },
+  "br_liftdoor": {
+   "width": 48,
+   "height": 128,
+   "real_m": [
+    0.8,
+    2.3
+   ],
+   "scale": [
+    0.8,
+    0.8625
+   ],
+   "tile": "none",
+   "alpha": false,
+   "surface": "SE stair entrance: brown lift door with a narrow window, stone surround"
+  },
+  "{br_stairlift": {
+   "width": 128,
+   "height": 64,
+   "real_m": [
+    2.0,
+    1.0
+   ],
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "tile": "x",
+   "alpha": true,
+   "surface": "SE stair: white tubular stairlift rails on posts (alpha)"
+  }
+ }
+}

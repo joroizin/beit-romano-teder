@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<link rel="icon" href="data:,">
+<title>Beit Romano / Teder: walk-through</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #1b1d22; color: #f2efe8;
+    font: 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  canvas { display: block; touch-action: none; }
+  body.touch { touch-action: none; overscroll-behavior: none; -webkit-user-select: none; user-select: none; }
+  body.touch #help, body.touch #placesBtn, body.touch #hud { display: none !important; }
+  #toast { position: fixed; left: 50%; top: max(10px, env(safe-area-inset-top)); transform: translateX(-50%);
+    padding: 4px 12px; border-radius: 999px; background: rgba(20, 22, 27, 0.55); color: #f2efe8;
+    font: 600 13px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    pointer-events: none; opacity: 0; transition: opacity .5s; white-space: nowrap; z-index: 4; }
+  #toast.show { opacity: 1; }
+  body.touch #places { touch-action: pan-y; top: 10px; bottom: 10px; right: 76px; width: min(260px, 60vw); }
+  @media (max-width: 760px), (max-height: 480px) {
+    #hud { min-width: 0; padding: 6px 9px; font-size: 12px; left: 8px; top: 8px; }
+    #hud .where { font-size: 13px; }
+    #hud .coords { display: none; }
+    #overlay .box { margin: 0 14px; padding: 18px 18px; }
+  }
+  .panel { position: fixed; background: rgba(20, 22, 27, 0.78); border-radius: 8px; padding: 10px 12px;
+    backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+  #hud { left: 12px; top: 12px; min-width: 230px; pointer-events: none; }
+  #hud .where { font-weight: 600; font-size: 15px; }
+  #hud .coords, #hud .mode { color: #b9b4aa; font-variant-numeric: tabular-nums; }
+  #help { left: 12px; bottom: 12px; color: #d6d1c6; font-size: 13px; }
+  #help kbd { display: inline-block; min-width: 18px; padding: 0 5px; margin: 0 1px; border-radius: 4px;
+    background: #3a3d45; color: #fff; font: 12px/18px ui-monospace, Menlo, monospace; text-align: center; }
+  #places { right: 12px; top: 12px; bottom: 12px; width: 260px; overflow-y: auto; display: none; }
+  #places h3 { margin: 10px 0 4px; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: #e6b25c; }
+  #places h3:first-child { margin-top: 0; }
+  #places button { display: block; width: 100%; text-align: left; margin: 2px 0; padding: 5px 8px; border: 0;
+    border-radius: 5px; background: #2c2f36; color: #f2efe8; font: inherit; cursor: pointer; }
+  #places button:hover { background: #4a4e58; }
+  #placesBtn { right: 12px; top: 12px; padding: 6px 10px; cursor: pointer; border: 0; color: #f2efe8; font: inherit; }
+  #overlay { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+    background: rgba(15, 16, 20, 0.55); cursor: pointer; }
+  #overlay .box { text-align: center; max-width: 460px; padding: 24px 28px; background: rgba(20, 22, 27, 0.9);
+    border-radius: 10px; }
+  #overlay h1 { margin: 0 0 6px; font-size: 22px; }
+  #overlay .sub { color: #b9b4aa; margin-bottom: 14px; }
+  #bar { height: 6px; background: #33363d; border-radius: 3px; overflow: hidden; margin: 12px 0 8px; }
+  #bar div { height: 100%; width: 0; background: #e6b25c; transition: width .15s; }
+  #status { color: #d6d1c6; }
+  .hidden { display: none !important; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="hud" class="panel hidden">
+  <div class="where" id="where">-</div>
+  <div class="coords" id="coords"></div>
+  <div class="mode" id="mode"></div>
+</div>
+<div id="toast"></div>
+<div id="help" class="panel hidden">
+  <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> walk &nbsp; <kbd>Shift</kbd> run &nbsp; <kbd>Space</kbd> jump &nbsp; mouse: look &nbsp; wheel: zoom<br>
+  <kbd>V</kbd> first / third person &nbsp; <kbd>F</kbd> fly (no collision; <kbd>Space</kbd>/<kbd>C</kbd> up/down)
+  &nbsp; <kbd>T</kbd> places &nbsp; <kbd>L</kbd> baked / live light &nbsp; <kbd>Esc</kbd> free the mouse
+</div>
+<button id="placesBtn" class="panel hidden">Places (T)</button>
+<div id="places" class="panel"></div>
+<div id="overlay">
+  <div class="box">
+    <h1>Beit Romano / Teder</h1>
+    <div class="sub">Derech Yafo 9, Tel Aviv: a walk-through of the glTF model</div>
+    <div id="bar"><div></div></div>
+    <div id="status">Loading the model…</div>
+  </div>
+</div>
+<script type="module" src="./viewer.js"></script>
+</body>
+</html>

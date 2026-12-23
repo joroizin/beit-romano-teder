@@ -1,0 +1,10 @@
+// Game: Half-Life
+// Format: Valve
+// Hand-made detail (TrenchBroom). Merged into maps/de_teder.map by src/build_map.py:
+//  - brushes inside this worldspawn are appended to the generated worldspawn
+//  - every other entity (func_detail, lights, props...) is appended verbatim
+// Work in the same map units/origin as the generated map (load de_teder.map as reference).
+{
+"classname" "worldspawn"
+"mapversion" "220"
+}
