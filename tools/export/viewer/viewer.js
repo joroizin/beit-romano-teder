@@ -386,6 +386,40 @@ function sampleLight(dt) {
   character.setLightLevel(lightLevel);
 }
 
+// The lightmap is one large image (4096 x 4096, 64 MB decoded). GLTFLoader decodes it with createImageBitmap and
+// returns null when the browser refuses (seen in the field on a Windows Chrome: low memory is the usual reason).
+// Then: decode it once more through an <img> element; if that fails as well the viewer runs on live light.
+const lmRetry = new Map();
+function lightmapTexture(gltf, index) {
+  return gltf.parser.getDependency('texture', index).then((t) => {
+    if (t) return t;
+    if (!lmRetry.has(index)) lmRetry.set(index, decodeTextureViaImg(gltf, index).catch((e) => {
+      console.warn('baked lighting unavailable (lightmap image could not be decoded), using live light:', e.message || e);
+      return null;
+    }));
+    return lmRetry.get(index);
+  });
+}
+async function decodeTextureViaImg(gltf, index) {
+  const json = gltf.parser.json, def = json.textures[index], image = json.images[def.source];
+  if (image.bufferView === undefined) throw new Error('lightmap image is not embedded');
+  const buf = await gltf.parser.getDependency('bufferView', image.bufferView);
+  const url = URL.createObjectURL(new Blob([buf], { type: image.mimeType || 'image/png' }));
+  try {
+    const img = new Image();
+    await new Promise((res, rej) => { img.onload = res; img.onerror = () => rej(new Error('image decode failed')); img.src = url; });
+    // half size: a quarter of the memory, and still 10-50 cm per lightmap texel
+    const S = Math.min(2048, img.naturalWidth), c = document.createElement('canvas');
+    c.width = S; c.height = Math.round(S * img.naturalHeight / img.naturalWidth);
+    c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+    const t = new THREE.CanvasTexture(c);
+    t.flipY = false;               // glTF convention; colour space, channel and wrap are set by the caller
+    t.name = def.name || 'lightmap';
+    console.warn('lightmap decoded through <img> at ' + c.width + ' px after createImageBitmap failed');
+    return t;
+  } finally { URL.revokeObjectURL(url); }
+}
+
 async function wireLightmaps(gltf) {
   const jobs = [];
   gltf.scenes.forEach((s) => s.traverse((o) => {
@@ -394,7 +428,8 @@ async function wireLightmaps(gltf) {
       const lm = m.userData?.lightmap;
       if (!lm || m.userData.__lm) continue;
       m.userData.__lm = true;
-      jobs.push(gltf.parser.getDependency('texture', lm.texture).then((t) => {
+      jobs.push(lightmapTexture(gltf, lm.texture).then((t) => {
+        if (!t) return;            // lightmap image unusable in this browser: this material stays on live light
         if (!t.userData.__lmReady) {
           t.colorSpace = THREE.SRGBColorSpace;
           t.channel = lm.texCoord ?? 1;
@@ -565,8 +600,8 @@ document.addEventListener('pointerlockchange', () => {
 
 load().catch((e) => {
   console.error(e);
-  setStatus('Could not load the model: ' + (e.message || e) +
-            '. Serve the repo over http (tools/export/viewer/serve.sh) and build the .glb first (tools/export/export.sh).');
+  setStatus('Could not load the model: ' + (e.message || e) + (MANIFEST ? '. Try reloading the page.'
+            : '. Serve the repo over http (tools/export/viewer/serve.sh) and build the .glb first (tools/export/export.sh).'));
 });
 
 // ---------------------------------------------------------------- loop
